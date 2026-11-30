@@ -69,7 +69,7 @@ describe('shared full-screen practice slots', () => {
       expect(exerciseLayout({ kind, mode: 'typed' }, false)).toBe('adaptive')
     }
     for (const [kind, mode] of [['translate-production', 'choice'], ['sentence-write', 'typed'], ['sentence-typed', 'typed'], ['inflect', 'typed'], ['pronunciation', 'typed'], ['reading-choice', 'choice'], ['spelling', 'assemble'], ['listen-choice', 'choice']]) {
-      expect(exerciseLayout({ kind, mode }, true)).toBe('adaptive')
+      expect(exerciseLayout({ kind, mode }, true)).toBe(mode === 'choice' || mode === 'assemble' || kind === 'pronunciation' ? 'bottom-actions' : 'adaptive')
     }
     expect(exerciseLayout({ kind: 'translate-production', mode: 'typed', baseForm: 'test' }, true)).toBe('adaptive')
     const fixed = render(ExercisePromptArea, { practice: true, layout: 'fixed-input' }, expected)
@@ -164,6 +164,17 @@ describe('next action after validation', () => {
   it('renders no button or placeholder until an exercise is complete', () => {
     expect(render(PracticeNextAction, { visible: false, label: 'Dalej', disabled: true })).toBe('')
     expect(render(PracticeNextAction, { visible: false, label: 'Dalej', busyLabel: 'Saving' })).toBe('')
+  })
+  it('reserves an actual disabled button only for full-screen word practice', () => {
+    const before = render(PracticeNextAction, { visible: false, reserve: true, label: 'Dalej' })
+    const after = render(PracticeNextAction, { visible: true, reserve: true, label: 'Dalej' })
+    for (const markup of [before, after]) {
+      expect(markup).toContain('data-practice-next')
+      expect(markup).toContain('min-h-14')
+      expect(markup).toContain('Dalej')
+    }
+    expect(before).toContain('disabled=""')
+    expect(after).not.toContain('disabled=""')
   })
   it('renders a usable next action after a final answer', () => {
     const markup = render(PracticeNextAction, { visible: true, label: 'Dalej' })

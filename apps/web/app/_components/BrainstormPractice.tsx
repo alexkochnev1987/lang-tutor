@@ -14,6 +14,7 @@ import { ExerciseView, SpeakIcon } from './ExerciseView'
 import { ExerciseCard, ExercisePromptArea } from './exercise/ExerciseCard'
 import { WeeklyGoalCredit } from './WeeklyGoal'
 import { WordPracticeFooter } from './WordPracticeFooter'
+import { WordSaveIndicator } from './WordSaveIndicator'
 import { WordPracticeScreen } from './WordPracticeScreen'
 
 const STORAGE_KEY = 'brainstorm-progress'
@@ -170,7 +171,8 @@ export function BrainstormPractice({ id, words, pool, dayNumber, reviewFormats, 
             <AppIcon name="back" className="size-4 shrink-0" />
             {t('back')}
           </Button>
-          <span className="text-sm text-muted">{t('brainstorm')} · {t('batchWords', { count: words.length })}</span>
+          <span className="min-w-0 flex-1 text-right text-sm text-muted">{t('brainstorm')} · {t('batchWords', { count: words.length })}</span>
+          <WordSaveIndicator compact reserveSpace />
         </Row>
       </header>
       <main ref={main} className="mx-auto w-full max-w-2xl flex-1 px-4 pb-2">

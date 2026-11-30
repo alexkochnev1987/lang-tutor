@@ -132,7 +132,7 @@ export function PronunciationExercise({ mode = 'word', prompt, expected, matches
   }, [])
 
   return (
-    <ExerciseCard practice={!isPhrase} tone={finished ? (feedback?.correct ? 'correct' : 'wrong') : 'neutral'}>
+    <ExerciseCard practice={!isPhrase} layout={isPhrase ? 'adaptive' : 'bottom-actions'} tone={finished ? (feedback?.correct ? 'correct' : 'wrong') : 'neutral'}>
       <ExerciseContent compact practice={!isPhrase}>
         <ExercisePromptArea practice={!isPhrase}>
           <p className="text-center text-sm text-muted">{isPhrase ? phrase('say') : t('instruction')}</p>
@@ -168,7 +168,7 @@ export function PronunciationExercise({ mode = 'word', prompt, expected, matches
             </>
           )}
         </ExerciseFeedback>
-        <ExerciseActions finished={finished} completed={
+        <ExerciseActions bottom={!isPhrase} finished={finished} completed={
           <Stack gap="sm">
             <Row gap="sm"><p>{t('answer')} <strong lang="pl">{expected}</strong></p><SpeakIcon text={expected} size="compact" ariaLabel={t('playAnswer')} /></Row>
             {isPhrase && onSkip && <Button type="button" onClick={onSkip}>{phrase('showDialogue')}</Button>}

@@ -14,6 +14,7 @@ export function WordPracticeScreen({ children, enabled = true }: { children: Rea
     const viewport = window.visualViewport
     if (!enabled || !screen || !viewport) return
     let frame = 0
+    let resumed = false
     let lastHeight = 0
     let appliedOffset = 0
     let width = viewport.width
@@ -27,6 +28,9 @@ export function WordPracticeScreen({ children, enabled = true }: { children: Rea
     captureSafeTop()
     const sync = () => {
       frame = 0
+      if (document.visibilityState === 'hidden') return
+      const resumedNow = resumed
+      resumed = false
       if (viewport.scale !== 1 || viewport.height <= 0) {
         screen.removeAttribute('data-keyboard-occluded')
         screen.style.removeProperty('--study-viewport-offset')
@@ -49,15 +53,15 @@ export function WordPracticeScreen({ children, enabled = true }: { children: Rea
         screen.style.setProperty('--study-viewport-height', `${height}px`)
       }
       if (touch) {
-        const { blocked, settling } = trackKeyboard(height, layoutHeight())
+        const field = document.activeElement
+        const focused = field instanceof HTMLElement && field.matches('input:not(:disabled):not([readonly]), textarea:not(:disabled):not([readonly])') && screen.contains(field)
+        const { blocked, settling } = trackKeyboard(height, layoutHeight(), focused, resumedNow)
         screen.toggleAttribute('data-keyboard-occluded', blocked)
         // Safari may pan the visual viewport without scrolling the main region.
         // Keep short exercises anchored; leave native panning alone when a
         // field genuinely needs the space (e.g. a long exercise or landscape).
         let offset = 0
         if (blocked) {
-          const field = document.activeElement
-          const focused = field instanceof HTMLElement && field.matches('input, textarea') && screen.contains(field)
           const rect = focused ? field.getBoundingClientRect() : null
           const rootTop = screen.getBoundingClientRect().top + window.scrollY - appliedOffset
           const fieldOrigin = rootTop + appliedOffset - window.scrollY
@@ -74,11 +78,29 @@ export function WordPracticeScreen({ children, enabled = true }: { children: Rea
     const schedule = () => {
       if (!frame) frame = window.requestAnimationFrame(sync)
     }
+    const resume = () => {
+      if (document.visibilityState === 'hidden') return
+      resumed = true
+      // An animation frame queued before backgrounding may never have executed.
+      if (frame) window.cancelAnimationFrame(frame)
+      frame = 0
+      schedule()
+    }
     sync()
+    document.addEventListener('visibilitychange', resume)
+    window.addEventListener('focus', resume)
+    window.addEventListener('pageshow', resume)
+    screen.addEventListener('focusin', schedule)
+    screen.addEventListener('focusout', schedule)
     viewport.addEventListener('resize', schedule)
     viewport.addEventListener('scroll', schedule)
     window.addEventListener('scroll', schedule, { passive: true })
     return () => {
+      document.removeEventListener('visibilitychange', resume)
+      window.removeEventListener('focus', resume)
+      window.removeEventListener('pageshow', resume)
+      screen.removeEventListener('focusin', schedule)
+      screen.removeEventListener('focusout', schedule)
       viewport.removeEventListener('resize', schedule)
       viewport.removeEventListener('scroll', schedule)
       window.removeEventListener('scroll', schedule)

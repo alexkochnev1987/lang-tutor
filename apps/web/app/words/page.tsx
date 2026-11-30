@@ -261,12 +261,13 @@ function WordPractice({ initialList, initialFormat }: { initialList?: DailyWordL
               <AppIcon name="back" className="size-4 shrink-0" />
               {t('back')}
             </Button>
-            <span className="text-sm text-muted">{t(session.format)} {word && `· ${session.index + 1} / ${session.words.length}`}</span>
+            <span className="min-w-0 flex-1 text-right text-sm text-muted">{t(session.format)} {word && `· ${session.index + 1} / ${session.words.length}`}</span>
+            <WordSaveIndicator compact reserveSpace />
           </Row>
         </header>
         <main ref={main} className="mx-auto w-full max-w-2xl flex-1 px-4 pb-2">
           {exercise ? (
-            <Stack gap="xs">
+            <Stack gap="xs" className="flex-1">
               {exercise.kind === 'pronunciation' && exercise.mode === 'typed' ? (
                 <PronunciationExercise key={exercise.id} prompt={exercise.prompt} expected={exercise.accepted[0]!}
                   onAnswered={answer} onSkip={status === 'ready' ? advance : undefined} />

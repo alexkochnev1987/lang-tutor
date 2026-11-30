@@ -650,7 +650,7 @@ export default function LessonPage() {
         )}
 
         {slot?.kind === "step" && slot.step.kind === "exercise" && (
-          <Stack gap={wordStudyExercise ? "xs" : "md"}>
+          <Stack gap={wordStudyExercise ? "xs" : "md"} className={wordStudyExercise ? "flex-1" : undefined}>
             {!wordStudyExercise && slot.kind === "step" && slot.batchProgress ? (
               <div className="mx-auto w-full max-w-(--container-exercise)">
                 <div className="mb-2 flex items-start justify-between gap-3">
@@ -760,9 +760,7 @@ export default function LessonPage() {
                   onMarkedKnown={skipWord} />
               </details>
             )}
-            <Row gap="sm" justify="center">
-              {slot.step.rule && <RuleSheet rule={slot.step.rule} />}
-            </Row>
+            {slot.step.rule && <Row gap="sm" justify="center"><RuleSheet rule={slot.step.rule} /></Row>}
             {!wordScreen && <PracticeNextAction
               visible={canAdvance || (grammarExerciseIndex !== 1 && Boolean(restoredResult)) || lessonSave.status === "saving"}
               label={i + 1 < slots.length ? "Dalej" : "Zakończ"}
@@ -785,7 +783,7 @@ function LessonLayout({ children, status, progress, wordScreen = false, footer, 
     <header className="mx-auto w-full max-w-2xl px-4 py-3">
       <Row justify="between">
         <Link href="/" className="inline-flex min-h-10 items-center text-sm text-muted hover:text-ink">← Wyjdź</Link>
-        <Row gap="sm">{status}</Row>
+        <Row gap="sm" className="min-w-0">{status}{wordScreen && <WordSaveIndicator compact reserveSpace />}</Row>
       </Row>
       <div className={`mt-2 h-1 overflow-hidden rounded-pill bg-soft ${wordScreen ? "" : "u-hide-on-short"}`}>
         <div className="h-full bg-primary transition-all" style={{ width: `${progress}%` }} />
