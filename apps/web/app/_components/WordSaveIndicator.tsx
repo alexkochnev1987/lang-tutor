@@ -6,7 +6,7 @@ import { AppIcon } from './AppIcon'
 import { loadState, restoreWordAnswers, retryFailedWordAnswers, useWordSaveStatus } from '@/lib/data/store'
 
 /** Shared non-blocking save feedback. Retry stays available after navigating. */
-export function WordSaveIndicator({ compact = false }: { compact?: boolean } = {}) {
+export function WordSaveIndicator({ compact = false, reserveSpace = false }: { compact?: boolean; reserveSpace?: boolean } = {}) {
   const t = useTranslations('dailyWords')
   const { pending, failed } = useWordSaveStatus()
 
@@ -21,11 +21,11 @@ export function WordSaveIndicator({ compact = false }: { compact?: boolean } = {
   const active = pending > 0 || failed > 0
 
   return (
-    <div data-save-active={active ? "" : undefined} className={compact && !active ? "sr-only" : "flex h-11 shrink-0 items-center gap-2 text-xs text-muted"}>
+    <div data-save-active={active ? "" : undefined} className={reserveSpace ? "flex h-11 w-28 shrink-0 items-center justify-end gap-1 text-xs text-muted" : compact && !active ? "sr-only" : "flex h-11 shrink-0 items-center gap-2 text-xs text-muted"}>
       <span role="status" aria-live="polite" className="sr-only">
         {[pendingLabel, failedLabel].filter(Boolean).join(' · ')}
       </span>
-      <span className="inline-flex h-11 min-w-12 items-center gap-1"
+      <span className="inline-flex h-11 min-w-0 items-center gap-1"
         title={pendingLabel || undefined} aria-hidden="true">
         {pending > 0 && <>
           <AppIcon name="sync" className="size-4 motion-safe:animate-spin" />

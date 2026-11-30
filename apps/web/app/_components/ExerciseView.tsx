@@ -846,7 +846,7 @@ export function ExerciseView({
       </ExerciseAnswerForm>}
 
       {exercise.mode === "assemble" && (
-        <Stack gap={practice ? "sm" : "md"}>
+        <Stack gap={practice ? "sm" : "md"} data-exercise-assembly="">
           <div className="flex items-center gap-2">
             <div
               className={`min-h-12 min-w-0 flex-1 overflow-x-auto whitespace-nowrap rounded-card border px-3 py-2 text-center text-2xl tracking-widest ${

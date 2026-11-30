@@ -2,10 +2,11 @@ import type { ReactNode } from 'react'
 import type { Exercise } from '@polski/engine'
 import { Button, Card, OptionRow, Row, Stack } from '@polski/ui'
 
-export type ExerciseLayout = 'adaptive' | 'fixed-input'
+export type ExerciseLayout = 'adaptive' | 'fixed-input' | 'bottom-actions'
 
-/** Only standalone, short vocabulary inputs use a fixed question slot. */
+/** Full-screen touch controls use the bottom slot; text inputs stay near the prompt. */
 export function exerciseLayout(exercise: Exercise, practice: boolean): ExerciseLayout {
+  if (practice && (exercise.mode === 'choice' || exercise.mode === 'assemble' || exercise.kind === 'pronunciation')) return 'bottom-actions'
   return practice && exercise.mode === 'typed' && !exercise.baseForm &&
     (exercise.kind === 'translate-production' || exercise.kind === 'listen-write')
     ? 'fixed-input' : 'adaptive'
@@ -54,7 +55,7 @@ export function ExerciseAnswerForm({ children, onSubmit }: { children: ReactNode
 }
 
 export function ExerciseContent({ children, compact = false, practice = false }: { children: ReactNode; compact?: boolean; practice?: boolean }) {
-  return <Stack gap={practice ? 'sm' : compact ? 'xs' : 'lg'} className="w-full min-w-0">{children}</Stack>
+  return <Stack gap={practice ? 'sm' : compact ? 'xs' : 'lg'} data-exercise-content="" className="w-full min-w-0">{children}</Stack>
 }
 
 /** Long labels use a single column for the whole exercise. Short labels
@@ -143,27 +144,27 @@ export function ExerciseFeedback({ children, reserve, size = 'single', className
 }
 
 /** Alternative action states occupy the same responsive grid area. */
-export function ExerciseActions({ children, completed, finished = false }: {
-  children: ReactNode; completed: ReactNode; finished?: boolean
+export function ExerciseActions({ children, completed, finished = false, bottom = false }: {
+  children: ReactNode; completed: ReactNode; finished?: boolean; bottom?: boolean
 }) {
-  return <div className="grid min-w-0">
+  return <div data-exercise-bottom-control={bottom || undefined} className="grid min-w-0">
     <ExerciseSlot visible={!finished} className="col-start-1 row-start-1">{children}</ExerciseSlot>
     <ExerciseSlot visible={finished} className="col-start-1 row-start-1">{completed}</ExerciseSlot>
   </div>
 }
 
-/** An unfinished exercise has no next action, not even an invisible button.
- * Persistence can disable a completed exercise's action independently. */
-export function PracticeNextAction({ visible, label, disabled = false, busyLabel, onNext }: {
+/** Full-screen word practice reserves a disabled action; other screens keep their existing behavior. */
+export function PracticeNextAction({ visible, label, disabled = false, busyLabel, onNext, reserve = false }: {
   visible: boolean
+  reserve?: boolean
   label: string
   disabled?: boolean
   busyLabel?: string
   onNext?: () => void
 }) {
-  if (!visible) return null
+  if (!visible && !reserve) return null
   return <div data-practice-next="">
-    <Button size="lg" full type="button" onClick={onNext} disabled={disabled} busy={Boolean(busyLabel)} busyLabel={busyLabel}>
+    <Button size="lg" full type="button" variant={!visible ? 'outline' : 'primary'} onClick={onNext} disabled={!visible || disabled} busy={visible && Boolean(busyLabel)} busyLabel={busyLabel}>
       {label}
     </Button>
   </div>

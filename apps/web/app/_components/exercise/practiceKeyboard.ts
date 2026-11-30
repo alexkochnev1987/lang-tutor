@@ -10,7 +10,16 @@ export function createPracticeKeyboardTracker(height: number, layoutHeight: numb
   let previousHeight = height
   let stableFrames = 0
 
-  return (nextHeight: number, nextLayoutHeight: number) => {
+  return (nextHeight: number, nextLayoutHeight: number, editing = true, resumed = false) => {
+    // A background/foreground transition can leave an obsolete keyboard baseline.
+    // Without an editable field, unrelated viewport changes must not block navigation.
+    if (!editing && (resumed || !blocked)) {
+      baseline = nextHeight
+      blocked = false
+      previousHeight = nextHeight
+      stableFrames = 0
+      return { blocked: false, settling: false }
+    }
     baseline = Math.max(baseline, nextHeight)
     // Safari may retain the layout viewport height while the keyboard is open.
     if (nextLayoutHeight - nextHeight >= KEYBOARD_HEIGHT) {

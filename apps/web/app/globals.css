@@ -141,6 +141,8 @@ body:has(.word-practice-screen) {
 /* The keyboard changes the available scroll area, never the card's layout.
    On short screens scroll only the main region, not the header/footer. */
 .word-practice-screen > main {
+  display: flex;
+  flex-direction: column;
   min-height: 0;
   overflow-y: auto;
   overscroll-behavior: contain;
@@ -182,8 +184,8 @@ body:has(.word-practice-screen) {
   display: none;
 }
 
-/* An idle footer has no layout footprint; outbox feedback stays independent. */
-.word-practice-footer:has([data-practice-next], [data-save-active]) {
+/* Word practice reserves the same footer height before and after grading. */
+.word-practice-footer {
   padding-block-start: 0.25rem;
   padding-block-end: max(0.5rem, env(safe-area-inset-bottom));
 }
@@ -192,4 +194,19 @@ body:has(.word-practice-screen) {
    The action reappears only after the viewport has recovered. */
 .word-practice-screen[data-keyboard-occluded] > .word-practice-footer {
   display: none;
+}
+
+/* Grow only touch-control cards. Auto margins consume free space, never
+   compress long prompts/answers; the existing main scrollport remains usable. */
+.word-practice-screen [data-exercise-layout="bottom-actions"] {
+  display: flex;
+  flex-direction: column;
+  flex: 1 0 auto;
+}
+.word-practice-screen [data-exercise-layout="bottom-actions"] > [data-exercise-content],
+.word-practice-screen [data-exercise-layout="bottom-actions"] [data-exercise-assembly] {
+  flex: 1 0 auto;
+}
+.word-practice-screen [data-exercise-layout="bottom-actions"] :is([data-exercise-options], [data-exercise-letters], [data-exercise-bottom-control]) {
+  margin-top: auto;
 }
