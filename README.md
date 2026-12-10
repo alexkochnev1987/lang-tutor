@@ -1,10 +1,29 @@
-# Polski B1
+# Polski B1 / LangTutor
+
+An adaptive Polish B1 exam preparation application for Russian-speaking learners. The project separates language-specific content from the learning engine, with spaced repetition, exercise generation and PostgreSQL-backed user progress.
+
+**[Open the application](https://web-ecru-ten-90.vercel.app)** · [Local setup](GETTING_STARTED.md) · [Architecture details](docs/ARCHITECTURE.md)
+
+```mermaid
+flowchart TD
+    U["Learner"] --> WEB["Next.js web app"]
+    WEB --> UI["Shared UI package"]
+    WEB --> E["Language-independent learning engine"]
+    E --> C["Course data / language-specific resources"]
+    E --> S["Spaced repetition / mastery / exercise generation"]
+    WEB --> API["Next.js server route handlers"]
+    API --> ORM["Drizzle ORM"]
+    ORM --> DB[("PostgreSQL / Neon")]
+    API --> AUTH["Guest session / Google ID token verification"]
+```
+
+The diagram is a logical overview of the repository, not a deployment topology. The existing Russian-language product and engineering documentation follows below.
 
 Подготовка к **государственному сертификационному экзамену по польскому
 языку, уровень B1** (grupa dostosowana do potrzeb osób dorosłych).
 15 минут в день, 182 дня, адаптивные упражнения и интервальное повторение.
 
-Local-first: бэкенда нет, всё работает в браузере и офлайн.
+Контент курса и движок упражнений работают в браузере; данные пользователя и прогресс хранятся в PostgreSQL через серверные обработчики Next.js. Полная автономная работа без сервера не гарантируется.
 
 ```bash
 pnpm install && pnpm dev
@@ -70,7 +89,7 @@ pnpm install && pnpm dev
 ## Структура
 
 ```
-apps/web/            Next 16, App Router, output: 'export'
+apps/web/            Next.js 16, App Router, server route handlers
 packages/engine/     FSRS + mastery + генератор занятия. Без единого 'pl'
 packages/ui/         дизайн-система. ТОЛЬКО здесь живут Tailwind-классы
 content/pl-b1-ru/    учебный контент — данные, не код
