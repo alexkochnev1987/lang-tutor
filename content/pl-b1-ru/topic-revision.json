@@ -1,0 +1,14 @@
+{
+  "topics": [
+    {
+      "dayNumber": 1001,
+      "title": "Liczba mnoga z 2, 3 i 4 — biernik",
+      "themeRu": "Покупки и множественное число",
+      "ruleIds": ["pl.gram.n-cardinal-1-4", "pl.gram.c-acc", "pl.gram.number", "pl.gram.masc-personal"],
+      "lexemeIds": ["pl.samogloska", "pl.spolgloska", "pl.marchewka", "pl.butelka", "pl.kolezanka", "pl.mysz", "pl.kotka", "pl.uczennica", "pl.klientka", "pl.jablko", "pl.klucz", "pl.samochod", "pl.pociag", "pl.lisc", "pl.uczen", "pl.sasiad", "pl.drzewo", "pl.ryba", "pl.ciocia", "pl.babcia", "pl.dziadek", "pl.sprzedawca", "pl.aktor", "pl.maz", "pl.zona", "pl.kot", "pl.list"],
+      "summaryRu": "После 2–4 в винительном падеже у немужсколичных существительных обычно форма именительного множественного: dwa klucze, dwie butelki, trzy jabłka. Для мужских личных лиц: widzę dwóch studentów, trzech uczniów. Dwa — мужской и средний род, dwie — женский. Oni — мужчины или смешанная группа людей; one — остальные группы. Окончания и чередования нужно запоминать вместе с леммой.",
+      "summaryPl": "Po liczebnikach 2–4 w bierniku rzeczowniki niemęskoosobowe zwykle mają formę mianownika liczby mnogiej: dwa klucze, dwie butelki, trzy jabłka. W rodzaju męskoosobowym: widzę dwóch studentów, trzech uczniów. Dwa łączy się z rodzajem męskim i nijakim, dwie z żeńskim. Oni oznacza grupę męskoosobową, one pozostałe grupy.",
+      "examples": [{"pl":"Kupuję trzy marchewki i dwa jabłka.","gloss":"Покупаю три морковки и два яблока."},{"pl":"Widzę dwóch studentów i dwie studentki.","gloss":"Вижу двух студентов и двух студенток."},{"pl":"Mam cztery klucze i dwie butelki.","gloss":"У меня четыре ключа и две бутылки."}]
+    }
+  ]
+}

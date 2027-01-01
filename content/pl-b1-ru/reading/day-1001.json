@@ -1,0 +1,16 @@
+{
+  "id": "pl-b1.reading.revision-1001",
+  "day": 1001,
+  "level": "A2",
+  "genre": "wiadomość",
+  "title": "Zakupy przed spotkaniem",
+  "text": "Cześć Aniu! W sobotę przyjdą do nas dwie koleżanki i trzech kolegów. Idę do sklepu. Kupię cztery jabłka, trzy marchewki i dwie butelki soku. W domu mamy już dwa chleby, więc nie muszę kupować pieczywa.\n\nPo zakupach odwiedzę babcię. Mam dla niej dwie książki. Wrócę około czwartej. Jeśli przyjdziesz wcześniej, przygotuj cztery talerze i trzy dodatkowe krzesła. Dziękuję!",
+  "questions": [
+    {"id":"main-idea","skill":"main-idea","question":"O czym jest wiadomość?","options":["O przygotowaniach do spotkania.","O przeprowadzce.","O wyjeździe na wakacje."],"answer":"O przygotowaniach do spotkania.","evidence":"W sobotę przyjdą do nas dwie koleżanki i trzech kolegów.","explanation":"Autor przygotowuje się na przyjście znajomych."},
+    {"id":"detail","skill":"detail","question":"Ile butelek soku kupi autor?","options":["Trzy.","Dwie.","Cztery."],"answer":"Dwie.","evidence":"Kupię cztery jabłka, trzy marchewki i dwie butelki soku.","explanation":"W tekście są dwie butelki soku."},
+    {"id":"cause","skill":"cause","question":"Dlaczego nie kupi pieczywa?","options":["Sklep jest zamknięty.","Goście nie lubią chleba.","W domu jest już chleb."],"answer":"W domu jest już chleb.","evidence":"W domu mamy już dwa chleby, więc nie muszę kupować pieczywa.","explanation":"Autor ma już pieczywo."},
+    {"id":"inference","skill":"inference","question":"Ilu znajomych ma przyjść w sobotę?","options":["Pięciu.","Czterech.","Sześciu."],"answer":"Pięciu.","evidence":"W sobotę przyjdą do nas dwie koleżanki i trzech kolegów.","explanation":"Dwie koleżanki i trzech kolegów to pięć osób."},
+    {"id":"vocabulary","skill":"vocabulary","question":"Co znaczy «dodatkowe» w tym tekście?","options":["Uszkodzone.","Jeszcze inne, oprócz tych, które już są.","Zarezerwowane dla dzieci."],"answer":"Jeszcze inne, oprócz tych, które już są.","evidence":"przygotuj cztery talerze i trzy dodatkowe krzesła.","explanation":"Dodatkowe krzesła zwiększają liczbę dostępnych miejsc."}
+  ],
+  "publicationStatus": "practice"
+}

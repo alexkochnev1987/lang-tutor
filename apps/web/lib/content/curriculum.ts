@@ -1,3 +1,4 @@
+import { revisionVocabulary } from './topic-revision'
 import { readingProgress, readingResultIndex } from './reading-progress'
 /**
  * Загрузка языкового пакета.
@@ -157,7 +158,7 @@ export async function loadCurriculum(): Promise<Curriculum> {
 export async function loadVocabulary(): Promise<Map<string, Lexeme>> {
   if (vocabulary) return vocabulary
   const pack = await loadPack<{ items: Lexeme[] }>('vocabulary.json')
-  vocabulary ??= new Map(pack.items.map((word) => [word.id, word]))
+  vocabulary ??= new Map([...revisionVocabulary, ...pack.items].map((word) => [word.id, word]))
   return vocabulary
 }
 

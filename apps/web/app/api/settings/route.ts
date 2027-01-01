@@ -15,7 +15,7 @@ export const dynamic = 'force-dynamic'
 const ALLOWED = new Set([
   'uiLanguage', 'sourceLanguage', 'targetLanguage', 'ruleLanguage',
   'theme', 'dailyBudgetMinutes', 'newWordsPerDay', 'grammarExercisesPerDay',
-  'readingTextsPerDay', 'grammarLessonFormats', 'ttsVoiceURI', 'ttsRate', 'timeZone',
+  'readingTextsPerDay', 'grammarLessonFormats', 'topicRevision', 'ttsVoiceURI', 'ttsRate', 'timeZone',
 ])
 
 export const PATCH = withUser(async ({ userId, req }) => {
@@ -23,6 +23,7 @@ export const PATCH = withUser(async ({ userId, req }) => {
   const clean = Object.fromEntries(
     Object.entries(patch).filter(([k]) => ALLOWED.has(k)),
   )
+  if (clean.topicRevision !== undefined && typeof clean.topicRevision !== 'boolean') throw new Error('bad_topic_revision')
   if (clean.targetLanguage !== undefined && clean.targetLanguage !== 'pl') {
     throw new Error('unsupported_target_language')
   }

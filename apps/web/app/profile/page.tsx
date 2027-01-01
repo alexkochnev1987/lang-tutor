@@ -16,7 +16,7 @@ import { voicesForLanguage } from '@/lib/speech/tts'
 import { speechTagForLanguage } from '@/lib/speech/recognition'
 
 type StudySettings = Pick<Settings, 'targetLanguage' | 'dailyBudgetMinutes' | 'ttsVoiceURI' | 'ttsRate'>
-type LessonPreferences = Pick<Settings, 'newWordsPerDay' | 'grammarExercisesPerDay' | 'grammarLessonFormats' | 'readingTextsPerDay'>
+type LessonPreferences = Pick<Settings, 'newWordsPerDay' | 'grammarExercisesPerDay' | 'grammarLessonFormats' | 'readingTextsPerDay' | 'topicRevision'>
 
 export default function ProfilePage() {
   const t = useTranslations()
@@ -249,6 +249,12 @@ function LessonSettings({ settings }: { settings: LessonPreferences }) {
                 className="min-h-11 w-24 rounded-card border border-line bg-card px-2" />
             </label>
             <p className="text-xs text-muted">{t('newWordsHint')}</p>
+            <label className="flex items-center gap-3 text-sm">
+              <input type="checkbox" className="size-5 accent-primary" checked={values.topicRevision}
+                onChange={event => change({ topicRevision: event.target.checked })} />
+              {t('topicRevision')}
+            </label>
+            <p className="text-xs text-muted">{t('topicRevisionHint')}</p>
             <label className="flex flex-col gap-1 text-sm font-medium">
               {t('grammarExercisesPerDay')}
               <input type="number" min={0} max={20} required

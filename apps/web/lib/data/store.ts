@@ -38,6 +38,7 @@ const maybeDate = (v: unknown): Date | null => (v ? new Date(v as string) : null
 function parse(raw: Record<string, unknown>): AppState {
   const r = raw as never as AppState & Record<string, never>
   const settings = { ...DEFAULT_SETTINGS, ...(r.settings ?? {}) }
+  settings.topicRevision = settings.topicRevision === true
   const budget = r.settings?.dailyBudgetMinutes ?? r.course?.dailyBudgetMinutes
   settings.dailyBudgetMinutes = typeof budget === 'number' && Number.isInteger(budget) && budget >= 5 && budget <= 90
     ? budget
@@ -169,7 +170,7 @@ export function getSettings(): Settings {
 
 export async function saveSettings(p: Partial<Settings>): Promise<void> {
   await request('/api/settings/', { method: 'PATCH', body: JSON.stringify(p) })
-  if (p.timeZone && p.timeZone !== snapshot?.settings.timeZone) invalidateDailyWords()
+  if ((p.timeZone && p.timeZone !== snapshot?.settings.timeZone) || (p.topicRevision !== undefined && p.topicRevision !== snapshot?.settings.topicRevision)) invalidateDailyWords()
   patch((s) => ({ ...s, settings: { ...s.settings, ...p } }))
   // Зеркало в localStorage: тема и язык нужны СИНХРОННО до первой
   // отрисовки, иначе экран моргнёт (UX_UI.md §1.8). Сеть этого не успеет.

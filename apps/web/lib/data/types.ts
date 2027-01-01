@@ -67,7 +67,7 @@ export interface ModuleReadinessRow {
   lastMockAt: Date | null
 }
 
-export type SessionKind = 'day' | 'grammar' | 'words' | 'words-failed'
+export type SessionKind = 'topic-revision' | 'day' | 'grammar' | 'words' | 'words-failed'
 
 export interface LessonSessionRow {
   id: string
@@ -126,6 +126,7 @@ export interface Settings {
   readingTextsPerDay: number
   grammarExercisesPerDay: number
   grammarLessonFormats: GrammarLessonFormat[]
+  topicRevision: boolean
   ttsVoiceURI: string | null
   timeZone: string
   ttsRate: number
@@ -142,6 +143,7 @@ export const DEFAULT_SETTINGS: Settings = {
   readingTextsPerDay: 1,
   grammarExercisesPerDay: 10,
   grammarLessonFormats: ['choice', 'typed', 'write'],
+  topicRevision: false,
   ttsVoiceURI: null,
   timeZone: 'Europe/Warsaw',
   ttsRate: 0.95,

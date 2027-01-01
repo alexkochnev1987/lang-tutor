@@ -1,0 +1,76 @@
+{
+  "items": [
+    {
+      "id": "pl.samogloska",
+      "lemma": "samogłoska",
+      "pos": "noun",
+      "translation": "гласная",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.spolgloska",
+      "lemma": "spółgłoska",
+      "pos": "noun",
+      "translation": "согласная",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.marchewka",
+      "lemma": "marchewka",
+      "pos": "noun",
+      "translation": "морковь; морковка",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.butelka",
+      "lemma": "butelka",
+      "pos": "noun",
+      "translation": "бутылка",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.kolezanka",
+      "lemma": "koleżanka",
+      "pos": "noun",
+      "translation": "подруга; знакомая",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.mysz",
+      "lemma": "mysz",
+      "pos": "noun",
+      "translation": "мышь",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.kotka",
+      "lemma": "kotka",
+      "pos": "noun",
+      "translation": "кошка",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.uczennica",
+      "lemma": "uczennica",
+      "pos": "noun",
+      "translation": "ученица",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    }
+  ]
+}

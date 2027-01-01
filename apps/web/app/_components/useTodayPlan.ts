@@ -10,11 +10,11 @@ let cachedPlan: { key: string; plan: TodayPlan } | null = null
 
 function planKey(state: AppState): string {
   const { settings } = state
-  const completedDays = state.sessions.filter((session) => session.kind === 'day' && session.completedAt)
+  const completedDays = state.sessions.filter((session) => (session.kind === 'day' || session.kind === 'topic-revision') && session.completedAt)
   return JSON.stringify([
     state.user.id, settings.timeZone, studyDayKey(settings.timeZone), settings.ruleLanguage,
     settings.dailyBudgetMinutes, settings.newWordsPerDay, settings.grammarExercisesPerDay,
-    settings.grammarLessonFormats, settings.readingTextsPerDay, state.course?.startedAt, completedDays.map(({ dayNumber }) => dayNumber).sort(),
+    settings.grammarLessonFormats, settings.topicRevision, settings.readingTextsPerDay, state.course?.startedAt, completedDays.map(({ dayNumber }) => dayNumber).sort(),
   ])
 }
 

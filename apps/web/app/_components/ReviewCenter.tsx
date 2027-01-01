@@ -28,7 +28,7 @@ export function ReviewCenter() {
     }).then(result => { if (alive) setReviewData(result) }).catch(() => { if (alive) setError(true) })
     return () => { alive = false }
   }, [retry, state?.user.id])
-  const completed = new Set((state?.sessions ?? []).filter(s => s.kind === 'day' && s.completedAt).map(s => s.dayNumber))
+  const completed = new Set((state?.sessions ?? []).filter(s => (s.kind === 'day' || s.kind === 'topic-revision') && s.completedAt).map(s => s.dayNumber))
   const counts = state && entries && entries.every(e => e.questionIds?.length) ? readingBacklog(entries, state.exerciseResults, completed) : null
   const assignments = state && reviewData ? assignmentReviewRows(reviewData.summaries, state.exerciseResults, completed, reviewData.archive) : null
   const totalMissing = assignments && counts ? assignments.reduce((n,row) => n + row.missing.length,0) + counts.missed + counts.unfinished : null

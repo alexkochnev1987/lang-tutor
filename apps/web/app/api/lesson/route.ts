@@ -11,7 +11,7 @@ const COURSE_ID = process.env.NEXT_PUBLIC_COURSE_ID ?? 'pl-b1-ru'
 interface Body {
   id: string
   dayNumber: number
-  kind?: 'day' | 'grammar' | 'words'
+  kind?: 'day' | 'grammar' | 'words' | 'topic-revision'
   startedAt: string
   completedAt?: string
   plannedBudgetMs: number

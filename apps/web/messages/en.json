@@ -92,6 +92,8 @@
     "guest": "Guest mode",
     "languageAndAppearance": "Language and appearance",
     "study": "Study preferences",
+    "topicRevision": "A2+ topic revision",
+    "topicRevisionHint": "Temporarily prioritize A2+ topics. B1 progress and scheduled reviews are preserved.",
     "lessonSettings": "Lesson settings",
     "newWordsPerDay": "New words per day",
     "newWordsHint": "Each new word is practised with four Brainstorm exercises. Reviews are separate.",
@@ -158,6 +160,8 @@
       "noSpeech": "No word was recognized. Try again.",
       "recognitionError": "Could not start recognition. Try again."
     },
+    "spacingPractice": "Extra recall practice",
+    "brainstormMinimum": "Brainstorm needs at least 4 words. Not enough new or due words yet.",
     "brainstorm": "Brainstorm",
     "batchWords": "{count, plural, one {# word} other {# words}}",
     "pronounceWord": "Listen to the word",

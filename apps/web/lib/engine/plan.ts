@@ -9,6 +9,8 @@ import {
   loadGrammarSentences,
   loadMorphology,
   loadDailyReadingTexts,
+  loadLiveReadingCatalog,
+  loadLiveReadingText,
   loadVocabulary,
   type CurriculumDay,
   type CollocationItem,
@@ -34,6 +36,10 @@ import {
 } from "./exercises";
 import { dailyWordExercise, WORD_FORMATS, wordSkill } from "./daily-words";
 import { buildTodayLesson } from "./session";
+import { nextRevisionTopic, revisionDay, revisionWordPriority } from '../content/topic-revision';
+import { revisionExercisesFor } from './revision-exercises';
+import { buildBrainstormBatch } from "./brainstorm";
+import type { WordFormat } from "./daily-words";
 
 export type { SentenceMode } from "./exercises";
 
@@ -48,7 +54,7 @@ export const STAGE_TITLE: Record<StageId, string> = {
   exam: "Экзаменационное задание",
 };
 export type Step =
-  | { kind: "brainstorm"; words: Lexeme[]; pool: Lexeme[] }
+  | { kind: "brainstorm"; words: Lexeme[]; pool: Lexeme[]; reviewFormats: Record<string, WordFormat[]> }
   | { kind: "rule-intro"; rule: LocalizedRule }
   | {
       kind: "exercise-batch";
@@ -74,6 +80,7 @@ export interface Stage {
 }
 export interface TodayPlan {
   day: CurriculumDay;
+  revisionTopic?: number;
   dayNumber: number;
   totalDays: number;
   stages: Stage[];
@@ -136,8 +143,13 @@ export async function buildTodayPlan(persistAssignments = false): Promise<TodayP
       loadState(),
       loadDailyWords(),
     ]);
-  const dayNumber = await currentDayNumber(curriculum.stats.totalDays);
-  const day = curriculum.days[dayNumber - 1]!;
+  const baseDayNumber = await currentDayNumber(curriculum.stats.totalDays);
+  const baseDay = curriculum.days[baseDayNumber - 1]!;
+  // Supplemental lessons use reserved IDs and a separate session kind. Existing
+  // B1 assignments and results are never relabelled or overwritten.
+  const topic = state.course && baseDay.kind !== 'diagnostic' ? nextRevisionTopic(state.settings, state.sessions) : undefined;
+  const day = topic ? revisionDay(baseDay, topic) : baseDay;
+  const dayNumber = day.day;
 
   const language: RuleLanguage = isRuleLanguage(state.settings.ruleLanguage)
     ? state.settings.ruleLanguage
@@ -155,26 +167,28 @@ export async function buildTodayPlan(persistAssignments = false): Promise<TodayP
 
   const reviewIds = new Set(dailyQueue.review);
   const learnIds = new Set(dailyQueue.learn);
-  const reviewSteps = buildReviewSteps(
-    lesson.activities, state.studyItems, vocabulary, practisedPool, reviewIds,
-  );
-  // Use an ordered curriculum backlog instead of selecting fresh words every
-  // render. Consume only entries still eligible in the shared daily queue.
+  // The shared batch fills short new-word groups with due review words.
   const plannedIds = lesson.activities.find((activity) => activity.kind === "new-words")?.refIds ?? [];
-  const curriculumIds = curriculum.days.slice(0, dayNumber).flatMap(({ lexemeIds }) => lexemeIds ?? []);
-  const candidates = [...new Set([...curriculumIds, ...plannedIds, ...dailyQueue.learn])];
-  const newWords = candidates
-    .filter((id) => learnIds.has(id))
-    .slice(0, Math.max(0, state.settings.newWordsPerDay - (dailyQueue.learnedToday ?? 0)))
-    .flatMap((id) => vocabulary.get(id) ?? []);
+  const curriculumIds = curriculum.days.slice(0, baseDayNumber).flatMap(({ lexemeIds }) => lexemeIds ?? []);
+  const candidates = [...new Set([...revisionWordPriority(state.settings, state.sessions, vocabulary), ...curriculumIds, ...plannedIds, ...dailyQueue.learn])];
+  const batch = buildBrainstormBatch(dailyQueue, vocabulary, candidates, 'learn',
+    Math.max(0, state.settings.newWordsPerDay - (dailyQueue.learnedToday ?? 0)));
+  const newWords = batch.words.filter(word => learnIds.has(word.id));
+  for (const word of batch.words) reviewIds.delete(word.id);
+  const reviewSteps = buildReviewSteps(lesson.activities, state.studyItems, vocabulary, practisedPool, reviewIds);
 
   const drillRuleIds =
     lesson.activities.find((a) => a.kind === "grammar-drill")?.refIds ?? [];
   const ruleIds = [...new Set([...day.grammarRuleIds, ...drillRuleIds])];
-  const dayRule = day.grammarRuleIds[0]
+  let dayRule = day.grammarRuleIds[0]
     ? localized(day.grammarRuleIds[0])
     : null;
-  const drillSteps = buildDrillSteps(
+  if (topic && dayRule) dayRule = {
+    ...dayRule, titlePl: topic.title, title: topic.themeRu,
+    summary: topic.summaryRu, summaryPl: topic.summaryPl,
+    examples: topic.examples,
+  };
+  const drillSteps: Step[] = topic ? revisionExercisesFor(topic.dayNumber, state.settings).map(ex => ({kind: 'exercise', ex, rule: dayRule, review: false})) : buildDrillSteps(
     ruleIds,
     [...newWords, ...practisedPool],
     morphology,
@@ -190,7 +204,9 @@ export async function buildTodayPlan(persistAssignments = false): Promise<TodayP
   let readingUnavailable = false;
   if (readingCount > 0) {
     try {
-      const texts = await loadDailyReadingTexts(day.day, readingCount, state.exerciseResults);
+      const texts = topic
+        ? await Promise.all((await loadLiveReadingCatalog()).filter(entry => entry.day === topic.dayNumber).slice(0, readingCount).map(loadLiveReadingText))
+        : await loadDailyReadingTexts(baseDayNumber, readingCount, state.exerciseResults);
       readingSteps = texts.flatMap(text => buildReadingSteps(text, day.day, exerciseIdsOf(drillSteps)));
       readingUnavailable = readingSteps.length === 0;
     } catch {
@@ -216,11 +232,11 @@ export async function buildTodayPlan(persistAssignments = false): Promise<TodayP
 
   const stages: Stage[] = [];
 
-  if (newWords.length) {
+  if (batch.words.length) {
     stages.push({
       id: "brainstorm",
-      steps: [{ kind: "brainstorm", words: newWords, pool: practisedPool }],
-      estimatedSec: newWords.length * 80,
+      steps: [{ kind: "brainstorm", words: batch.words, pool: practisedPool, reviewFormats: batch.reviewFormats }],
+      estimatedSec: batch.words.length * 80,
       rule: null,
       missingContent: null,
     });
@@ -288,6 +304,7 @@ export async function buildTodayPlan(persistAssignments = false): Promise<TodayP
 
   return reconcileLessonAssignments({
     day,
+    revisionTopic: topic?.dayNumber,
     dayNumber,
     totalDays: curriculum.stats.totalDays,
     stages,

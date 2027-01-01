@@ -10,6 +10,7 @@ import { getLoadedState, queueDailyWordAnswer } from '@/lib/data/store'
 import { formatOfWordExercise, wordSkill, type DailyWordAnswer, type DailyWordSubmission, type WordFormat } from '@/lib/engine/daily-words'
 import { prepareLexemeReview, Rating } from '@/lib/engine/session'
 import { buildWordStageRetryStep, buildWordStudySteps, oneAttemptWordSteps, WORD_STAGE_RETRY_LIMIT, type WordExerciseStep } from '@/lib/engine/word-study'
+import { nextBrainstormStep } from '@/lib/engine/brainstorm'
 import { ExerciseView, SpeakIcon } from './ExerciseView'
 import { ExerciseCard, ExercisePromptArea } from './exercise/ExerciseCard'
 import { WeeklyGoalCredit } from './WeeklyGoal'
@@ -24,6 +25,7 @@ type Progress = {
   introduced: string[]
   responses: Record<string, Response>
   unavailable: string[]
+  history: string[]
 }
 
 export function BrainstormPractice({ id, words, pool, dayNumber, reviewFormats, canContinue, checking, loadError, onConsume, onContinue, onExit }: {
@@ -44,9 +46,9 @@ export function BrainstormPractice({ id, words, pool, dayNumber, reviewFormats, 
     try {
       const raw = sessionStorage.getItem(STORAGE_KEY)
       const saved = raw ? JSON.parse(raw) as { id: string; progress: Progress } : null
-      if (saved?.id === id) return saved.progress
+      if (saved?.id === id) return { ...saved.progress, history: saved.progress.history ?? [] }
     } catch { /* Session storage may be unavailable. */ }
-    return { startedAt: new Date().toISOString(), introduced: [], responses: {}, unavailable: [] }
+    return { startedAt: new Date().toISOString(), introduced: [], responses: {}, unavailable: [], history: [] }
   })
   const [response, setResponse] = useState<Response | null>(null)
   const [failed, setFailed] = useState(false)
@@ -82,12 +84,18 @@ export function BrainstormPractice({ id, words, pool, dayNumber, reviewFormats, 
   }
 
   const active = (word: Lexeme) => !progress.unavailable.includes(word.id)
-  const baseStep = base.find((step) => active(step.word) && (step.kind === 'word-intro'
+  const pendingBase = base.filter((step) => active(step.word) && (step.kind === 'word-intro'
     ? !progress.introduced.includes(step.word.id) : !progress.responses[step.ex.id]))
-  const retryStep = baseStep ? undefined : words.filter(active).flatMap((word) =>
-    stagesFor(word, progress.responses).flatMap((attempts) => attempts.slice(1)),
-  ).find((step) => !progress.responses[step.ex.id])
-  const step = baseStep ?? retryStep
+  const pendingRetry = words.filter(active).flatMap(word =>
+    stagesFor(word, progress.responses).flatMap(attempts => attempts.slice(1)),
+  ).filter(step => !progress.responses[step.ex.id])
+  // If only one or two exercises remain, use already introduced cards as
+  // spacing material. They are reminders, not additional FSRS answers.
+  const filler = base.filter(step => step.kind === 'word-intro'
+    && active(step.word) && progress.introduced.includes(step.word.id))
+  const scheduled = nextBrainstormStep([...pendingRetry, ...pendingBase], progress.history, filler)
+  const step = scheduled?.step
+  const reinforcement = scheduled?.reinforcement ?? false
   const exercise = step?.kind === 'exercise' ? step.ex : null
   const done = Object.values(progress.responses)
 
@@ -110,12 +118,13 @@ export function BrainstormPractice({ id, words, pool, dayNumber, reviewFormats, 
     if (!step || writing.current) return
     const word = step.word
     if (step.kind === 'word-intro') {
-      updateProgress({ ...progress, introduced: [...progress.introduced, word.id] })
+      updateProgress({ ...progress, introduced: reinforcement ? progress.introduced : [...progress.introduced, word.id], history: [...progress.history, word.id] })
       return
     }
     if (!response) return
+    const history = [...progress.history, word.id]
     const responses = { ...progress.responses, [step.ex.id]: response }
-    const next = { ...progress, responses }
+    const next = { ...progress, responses, history }
     const finalStages = stagesFor(word, responses).map((attempts) => ({
       step: attempts[attempts.length - 1]!,
       attempts: attempts.length,
@@ -187,6 +196,7 @@ export function BrainstormPractice({ id, words, pool, dayNumber, reviewFormats, 
             </ExercisePromptArea>
           </ExerciseCard>
         )}
+        {reinforcement && <p className="text-center text-xs text-muted">{t('spacingPractice')}</p>}
         {exercise && (
           <ExerciseView key={exercise.id} exercise={exercise} onAnswered={remember}
             showSpeakButton={exercise.kind === 'listen-write' || exercise.kind === 'translate-recognition'

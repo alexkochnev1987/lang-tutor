@@ -1,0 +1,243 @@
+{
+  "topics": {
+    "1001": {
+      "gaps": [
+        {
+          "pl": "Kupuję trzy ___.",
+          "lemma": "marchewka",
+          "answers": [
+            "marchewki"
+          ],
+          "distractors": [
+            "marchewkę",
+            "marchewek",
+            "marchewka"
+          ],
+          "ru": "Покупаю три морковки."
+        },
+        {
+          "pl": "Mam dwie ___.",
+          "lemma": "butelka",
+          "answers": [
+            "butelki"
+          ],
+          "distractors": [
+            "butelek",
+            "butelkę",
+            "butelka"
+          ],
+          "ru": "У меня две бутылки."
+        },
+        {
+          "pl": "Widzę dwa ___.",
+          "lemma": "samochód",
+          "answers": [
+            "samochody"
+          ],
+          "distractors": [
+            "samochodów",
+            "samochodem",
+            "samochodu"
+          ],
+          "ru": "Вижу две машины."
+        },
+        {
+          "pl": "Kupiłem cztery ___.",
+          "lemma": "jabłko",
+          "answers": [
+            "jabłka"
+          ],
+          "distractors": [
+            "jabłek",
+            "jabłkiem",
+            "jabłku"
+          ],
+          "ru": "Купил четыре яблока."
+        },
+        {
+          "pl": "W kieszeni mam dwa ___.",
+          "lemma": "klucz",
+          "answers": [
+            "klucze"
+          ],
+          "distractors": [
+            "klucza",
+            "kluczy",
+            "kluczem"
+          ],
+          "ru": "У меня два ключа."
+        },
+        {
+          "pl": "Zaprosiłem trzy ___.",
+          "lemma": "koleżanka",
+          "answers": [
+            "koleżanki"
+          ],
+          "distractors": [
+            "koleżanek",
+            "koleżankę",
+            "koleżanką"
+          ],
+          "ru": "Я пригласил трёх подруг."
+        },
+        {
+          "pl": "W parku widzę dwie ___.",
+          "lemma": "mysz",
+          "answers": [
+            "myszy"
+          ],
+          "distractors": [
+            "mysz",
+            "myszą",
+            "myszami"
+          ],
+          "ru": "В парке вижу двух мышей."
+        },
+        {
+          "pl": "Na targu kupiłem cztery ___.",
+          "lemma": "ryba",
+          "answers": [
+            "ryby"
+          ],
+          "distractors": [
+            "rybę",
+            "rybami",
+            "ryb"
+          ],
+          "ru": "Купил четыре рыбы."
+        },
+        {
+          "pl": "Na dworcu widzę dwa ___.",
+          "lemma": "pociąg",
+          "answers": [
+            "pociągi"
+          ],
+          "distractors": [
+            "pociągów",
+            "pociągiem",
+            "pociągu"
+          ],
+          "ru": "На вокзале вижу два поезда."
+        },
+        {
+          "pl": "Mam trzy ___ w kopercie.",
+          "lemma": "list",
+          "answers": [
+            "listy"
+          ],
+          "distractors": [
+            "list",
+            "listów",
+            "listem"
+          ],
+          "ru": "У меня три письма в конверте."
+        },
+        {
+          "pl": "Widzę dwóch ___.",
+          "lemma": "student",
+          "answers": [
+            "studentów"
+          ],
+          "distractors": [
+            "studenci",
+            "studentami",
+            "studentom"
+          ],
+          "ru": "Вижу двух студентов."
+        },
+        {
+          "pl": "Zaprosiłem trzech ___.",
+          "lemma": "uczeń",
+          "answers": [
+            "uczniów"
+          ],
+          "distractors": [
+            "uczniowie",
+            "uczniami",
+            "uczniom"
+          ],
+          "ru": "Пригласил трёх учеников."
+        },
+        {
+          "pl": "Kupuję ___ butelki wody.",
+          "lemma": "dwa",
+          "answers": [
+            "dwie"
+          ],
+          "distractors": [
+            "dwa",
+            "dwóch",
+            "dwaj"
+          ],
+          "ru": "Покупаю две бутылки воды."
+        },
+        {
+          "pl": "Mam ___ drzewa w ogrodzie.",
+          "lemma": "dwa",
+          "answers": [
+            "dwa"
+          ],
+          "distractors": [
+            "dwie",
+            "dwóch",
+            "dwaj"
+          ],
+          "ru": "В саду у меня два дерева."
+        },
+        {
+          "pl": "W słowie „kot” są dwie ___.",
+          "lemma": "spółgłoska",
+          "answers": [
+            "spółgłoski"
+          ],
+          "distractors": [
+            "spółgłosek",
+            "spółgłoskę",
+            "spółgłoską"
+          ],
+          "ru": "В слове kot две согласные."
+        },
+        {
+          "pl": "W słowie „auto” widzę trzy ___.",
+          "lemma": "samogłoska",
+          "answers": [
+            "samogłoski"
+          ],
+          "distractors": [
+            "samogłosek",
+            "samogłoskę",
+            "samogłoska"
+          ],
+          "ru": "В слове auto вижу три гласные."
+        }
+      ],
+      "responses": [
+        {
+          "question": "Napisz liczbę słowami i odmień rzeczownik: Kupuję 3 (kapusta).",
+          "answers": [
+            "Kupuję trzy kapusty"
+          ]
+        },
+        {
+          "question": "Napisz liczbę słowami i odmień rzeczownik: Mam 2 (siostra).",
+          "answers": [
+            "Mam dwie siostry"
+          ]
+        },
+        {
+          "question": "Napisz liczbę słowami i odmień rzeczownik: Widzę 4 (krzesło).",
+          "answers": [
+            "Widzę cztery krzesła"
+          ]
+        },
+        {
+          "question": "Napisz liczbę słowami i odmień rzeczownik: Zaprosiłem 2 (aktor).",
+          "answers": [
+            "Zaprosiłem dwóch aktorów",
+            "Zaprosiłem dwu aktorów"
+          ]
+        }
+      ]
+    }
+  }
+}
