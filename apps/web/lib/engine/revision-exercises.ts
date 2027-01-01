@@ -1,6 +1,5 @@
 import { hashString, sentenceChoice, sentenceTyped, sentenceWrite, type Exercise } from '@polski/engine'
 import pack from '../../../../content/pl-b1-ru/topic-revision-exercises.json'
-import corpus from '../../../../content/pl-b1-ru/grammar-sentences.json'
 import { revisionTopics } from '../content/topic-revision'
 import type { Settings } from '../data/types'
 import type { RuleSentences } from '../content/curriculum'
@@ -9,30 +8,9 @@ type TaggedRuleSentences = {
   gaps: (RuleSentences['gaps'][number] & {ruleId?: string})[]
   responses?: (NonNullable<RuleSentences['responses']>[number] & {ruleId?: string})[]
 }
-type RuleRef = {ruleId: string; index: number}
-const corpusRules: Record<string, RuleSentences> = corpus.rules
 const authoredTopics: Record<string, TaggedRuleSentences> = pack.topics
-const references: Record<string, {gaps: RuleRef[]; responses: RuleRef[]}> = pack.references
-
-const resolvedTopics = new Map<number, TaggedRuleSentences>()
 function topicExercises(day: number): TaggedRuleSentences | undefined {
-  if (authoredTopics[day]) return authoredTopics[day]
-  const cached = resolvedTopics.get(day)
-  if (cached) return cached
-  const refs = references[day]
-  if (!refs) return undefined
-  const resolved: TaggedRuleSentences = {
-    gaps: refs.gaps.flatMap(({ruleId,index}) => {
-      const exercise = corpusRules[ruleId]?.gaps[index]
-      return exercise ? [{...exercise,ruleId}] : []
-    }),
-    responses: refs.responses.flatMap(({ruleId,index}) => {
-      const exercise = corpusRules[ruleId]?.responses?.[index]
-      return exercise ? [{...exercise,ruleId}] : []
-    }),
-  }
-  resolvedTopics.set(day,resolved)
-  return resolved
+  return authoredTopics[day]
 }
 type Format = Settings['grammarLessonFormats'][number]
 

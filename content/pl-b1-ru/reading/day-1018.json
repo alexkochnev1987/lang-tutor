@@ -1,0 +1,76 @@
+{
+  "id": "pl-b1.reading.revision-1018",
+  "day": 1018,
+  "level": "A2",
+  "genre": "opowiadanie",
+  "title": "W kuchni",
+  "text": "Chcę zrobić śniadanie, ale w kuchni nie ma chleba ani mleka. Mam słodki dżem i masło. Nie lubię gorzkiej kawy, więc piję herbatę. Na stole jest filiżanka, ale nie ma łyżeczki. Idę do sklepu, bo potrzebuję świeżego chleba.",
+  "questions": [
+    {
+      "id": "main-idea",
+      "skill": "main-idea",
+      "question": "O czym jest tekst?",
+      "answer": "O jedzeniu i brakujących produktach.",
+      "options": [
+        "O naprawie kuchni.",
+        "O jedzeniu i brakujących produktach.",
+        "O zakupie telefonu."
+      ],
+      "evidence": "Chcę zrobić śniadanie, ale w kuchni nie ma chleba ani mleka. Mam słodki dżem i masło. Nie lubię gorzkiej kawy, więc piję herbatę. Na stole jest filiżanka, ale nie ma łyżeczki. Idę do sklepu, bo potrzebuję świeżego chleba.",
+      "explanation": "O jedzeniu i brakujących produktach."
+    },
+    {
+      "id": "detail",
+      "skill": "detail",
+      "question": "Co pije autor?",
+      "answer": "Herbatę.",
+      "options": [
+        "Gorzką kawę.",
+        "Herbatę.",
+        "Mleko."
+      ],
+      "evidence": "Nie lubię gorzkiej kawy, więc piję herbatę.",
+      "explanation": "Herbatę."
+    },
+    {
+      "id": "cause",
+      "skill": "cause",
+      "question": "Dlaczego idzie do sklepu?",
+      "answer": "Potrzebuje chleba.",
+      "options": [
+        "Nie ma filiżanki.",
+        "Chce kupić herbatę.",
+        "Potrzebuje chleba."
+      ],
+      "evidence": "Idę do sklepu, bo potrzebuję świeżego chleba.",
+      "explanation": "Potrzebuje chleba."
+    },
+    {
+      "id": "inference",
+      "skill": "inference",
+      "question": "Czy może zrobić kanapkę przed zakupami?",
+      "answer": "Nie, nie ma chleba.",
+      "options": [
+        "Nie, nie ma chleba.",
+        "Tak, ma wszystko.",
+        "Nie, nie ma masła."
+      ],
+      "evidence": "Chcę zrobić śniadanie, ale w kuchni nie ma chleba ani mleka.",
+      "explanation": "Nie, nie ma chleba."
+    },
+    {
+      "id": "vocabulary",
+      "skill": "vocabulary",
+      "question": "Co znaczy „gorzka”?",
+      "answer": "O smaku przeciwnym do słodkiego.",
+      "options": [
+        "Bardzo zimna.",
+        "O smaku przeciwnym do słodkiego.",
+        "Bardzo słona."
+      ],
+      "evidence": "Nie lubię gorzkiej kawy, więc piję herbatę.",
+      "explanation": "O smaku przeciwnym do słodkiego."
+    }
+  ],
+  "publicationStatus": "practice"
+}

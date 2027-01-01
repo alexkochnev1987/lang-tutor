@@ -1,0 +1,76 @@
+{
+  "id": "pl-b1.reading.revision-1005",
+  "day": 1005,
+  "level": "A2",
+  "genre": "opowiadanie",
+  "title": "Codzienny rytm",
+  "text": "Budzę się o szóstej, karmię kota i dzwonię do mamy. Mój brat jeździ do pracy rowerem. Ja chodzę pieszo, bo biuro jest blisko. W pracy mówię po polsku i coraz więcej rozumiem. Koleżanka uczy mnie nowych słów. Wieczorem bawimy się z kotem.",
+  "questions": [
+    {
+      "id": "main-idea",
+      "skill": "main-idea",
+      "question": "O czym jest tekst?",
+      "answer": "O codziennych czynnościach.",
+      "options": [
+        "O remoncie mieszkania.",
+        "O codziennych czynnościach.",
+        "O zakupie biletu."
+      ],
+      "evidence": "Budzę się o szóstej, karmię kota i dzwonię do mamy. Mój brat jeździ do pracy rowerem. Ja chodzę pieszo, bo biuro jest blisko. W pracy mówię po polsku i coraz więcej rozumiem. Koleżanka uczy mnie nowych słów. Wieczorem bawimy się z kotem.",
+      "explanation": "O codziennych czynnościach."
+    },
+    {
+      "id": "detail",
+      "skill": "detail",
+      "question": "O której autor się budzi?",
+      "answer": "O szóstej.",
+      "options": [
+        "O szóstej.",
+        "O siódmej.",
+        "O ósmej."
+      ],
+      "evidence": "Budzę się o szóstej, karmię kota i dzwonię do mamy.",
+      "explanation": "O szóstej."
+    },
+    {
+      "id": "cause",
+      "skill": "cause",
+      "question": "Dlaczego autor chodzi pieszo?",
+      "answer": "Biuro jest blisko.",
+      "options": [
+        "Nie ma pracy.",
+        "Biuro jest blisko.",
+        "Brat prosi o pomoc."
+      ],
+      "evidence": "Ja chodzę pieszo, bo biuro jest blisko.",
+      "explanation": "Biuro jest blisko."
+    },
+    {
+      "id": "inference",
+      "skill": "inference",
+      "question": "Kto pomaga autorowi uczyć się słów?",
+      "answer": "Koleżanka.",
+      "options": [
+        "Brat.",
+        "Mama.",
+        "Koleżanka."
+      ],
+      "evidence": "Koleżanka uczy mnie nowych słów.",
+      "explanation": "Koleżanka."
+    },
+    {
+      "id": "vocabulary",
+      "skill": "vocabulary",
+      "question": "Co znaczy „karmię kota”?",
+      "answer": "Daję kotu jedzenie.",
+      "options": [
+        "Daję kotu jedzenie.",
+        "Budzę kota.",
+        "Szukam kota."
+      ],
+      "evidence": "Budzę się o szóstej, karmię kota i dzwonię do mamy.",
+      "explanation": "Daję kotu jedzenie."
+    }
+  ],
+  "publicationStatus": "practice"
+}

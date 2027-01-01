@@ -1,0 +1,76 @@
+{
+  "id": "pl-b1.reading.revision-1019",
+  "day": 1019,
+  "level": "A2",
+  "genre": "opowiadanie",
+  "title": "Lista zakupów",
+  "text": "Potrzebuję ciepłego płaszcza i czarnych spodni. Wczoraj byłem w sklepie, ale nie było mojego rozmiaru. Dzisiaj jest sobota, a sklep jest czynny do osiemnastej. Mam sto złotych na zakupy. Najpierw kupię spodnie, bo stary płaszcz jeszcze jest dobry.",
+  "questions": [
+    {
+      "id": "main-idea",
+      "skill": "main-idea",
+      "question": "O czym jest tekst?",
+      "answer": "O zakupach i potrzebach.",
+      "options": [
+        "O sporcie.",
+        "O zakupach i potrzebach.",
+        "O przygotowaniu śniadania."
+      ],
+      "evidence": "Potrzebuję ciepłego płaszcza i czarnych spodni. Wczoraj byłem w sklepie, ale nie było mojego rozmiaru. Dzisiaj jest sobota, a sklep jest czynny do osiemnastej. Mam sto złotych na zakupy. Najpierw kupię spodnie, bo stary płaszcz jeszcze jest dobry.",
+      "explanation": "O zakupach i potrzebach."
+    },
+    {
+      "id": "detail",
+      "skill": "detail",
+      "question": "Czego potrzebuje autor?",
+      "answer": "Płaszcza i spodni.",
+      "options": [
+        "Tylko koszulki.",
+        "Butów i dresu.",
+        "Płaszcza i spodni."
+      ],
+      "evidence": "Potrzebuję ciepłego płaszcza i czarnych spodni.",
+      "explanation": "Płaszcza i spodni."
+    },
+    {
+      "id": "cause",
+      "skill": "cause",
+      "question": "Dlaczego wczoraj nic nie kupił?",
+      "answer": "Nie było jego rozmiaru.",
+      "options": [
+        "Nie było jego rozmiaru.",
+        "Sklep był nieczynny.",
+        "Nie lubi spodni."
+      ],
+      "evidence": "Wczoraj byłem w sklepie, ale nie było mojego rozmiaru.",
+      "explanation": "Nie było jego rozmiaru."
+    },
+    {
+      "id": "inference",
+      "skill": "inference",
+      "question": "Co kupi najpierw?",
+      "answer": "Spodnie.",
+      "options": [
+        "Płaszcz.",
+        "Spodnie.",
+        "Łyżkę."
+      ],
+      "evidence": "Najpierw kupię spodnie, bo stary płaszcz jeszcze jest dobry.",
+      "explanation": "Spodnie."
+    },
+    {
+      "id": "vocabulary",
+      "skill": "vocabulary",
+      "question": "Co znaczy „czynny” o sklepie?",
+      "answer": "Otwarty dla klientów.",
+      "options": [
+        "Bardzo duży.",
+        "W remoncie.",
+        "Otwarty dla klientów."
+      ],
+      "evidence": "Dzisiaj jest sobota, a sklep jest czynny do osiemnastej.",
+      "explanation": "Otwarty dla klientów."
+    }
+  ],
+  "publicationStatus": "practice"
+}

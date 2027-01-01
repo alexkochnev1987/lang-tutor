@@ -1,0 +1,76 @@
+{
+  "id": "pl-b1.reading.revision-1020",
+  "day": 1020,
+  "level": "A2",
+  "genre": "opowiadanie",
+  "title": "Droga przez miasto",
+  "text": "Rano wychodzę z domu i idę do apteki. Piekarnia jest obok banku, więc kupuję tam chleb. Potem idę wzdłuż ulicy do biura. Po pracy wracam od dentysty. Kolega jest chory, dlatego kupuję dla niego herbatę i życzę mu zdrowia.",
+  "questions": [
+    {
+      "id": "main-idea",
+      "skill": "main-idea",
+      "question": "O czym jest tekst?",
+      "answer": "O drodze przez miasto i zakupach.",
+      "options": [
+        "O gotowaniu ryby.",
+        "O drodze przez miasto i zakupach.",
+        "O treningu w parku."
+      ],
+      "evidence": "Rano wychodzę z domu i idę do apteki. Piekarnia jest obok banku, więc kupuję tam chleb. Potem idę wzdłuż ulicy do biura. Po pracy wracam od dentysty. Kolega jest chory, dlatego kupuję dla niego herbatę i życzę mu zdrowia.",
+      "explanation": "O drodze przez miasto i zakupach."
+    },
+    {
+      "id": "detail",
+      "skill": "detail",
+      "question": "Gdzie jest piekarnia?",
+      "answer": "Obok banku.",
+      "options": [
+        "Obok banku.",
+        "Obok szpitala.",
+        "W teatrze."
+      ],
+      "evidence": "Piekarnia jest obok banku, więc kupuję tam chleb.",
+      "explanation": "Obok banku."
+    },
+    {
+      "id": "cause",
+      "skill": "cause",
+      "question": "Dlaczego autor kupuje herbatę dla kolegi?",
+      "answer": "Kolega jest chory.",
+      "options": [
+        "Kolega prowadzi bank.",
+        "Kolega jest chory.",
+        "Kolega kupił chleb."
+      ],
+      "evidence": "Kolega jest chory, dlatego kupuję dla niego herbatę i życzę mu zdrowia.",
+      "explanation": "Kolega jest chory."
+    },
+    {
+      "id": "inference",
+      "skill": "inference",
+      "question": "Czy autor odwiedza dentystę przed pracą?",
+      "answer": "Nie, wraca od niego po pracy.",
+      "options": [
+        "Tak, przed pracą.",
+        "Nie odwiedza dentysty.",
+        "Nie, wraca od niego po pracy."
+      ],
+      "evidence": "Po pracy wracam od dentysty.",
+      "explanation": "Nie, wraca od niego po pracy."
+    },
+    {
+      "id": "vocabulary",
+      "skill": "vocabulary",
+      "question": "Co znaczy „wzdłuż ulicy”?",
+      "answer": "W kierunku zgodnym z przebiegiem ulicy.",
+      "options": [
+        "W kierunku zgodnym z przebiegiem ulicy.",
+        "Na drugą stronę ulicy.",
+        "Obok banku."
+      ],
+      "evidence": "Potem idę wzdłuż ulicy do biura.",
+      "explanation": "W kierunku zgodnym z przebiegiem ulicy."
+    }
+  ],
+  "publicationStatus": "practice"
+}

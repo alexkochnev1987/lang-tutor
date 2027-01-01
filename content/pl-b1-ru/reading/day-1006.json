@@ -1,0 +1,76 @@
+{
+  "id": "pl-b1.reading.revision-1006",
+  "day": 1006,
+  "level": "A2",
+  "genre": "opowiadanie",
+  "title": "Wieczór w kuchni",
+  "text": "Ola chce zjeść kolację w domu. Woli rybę niż mięso, więc smaży rybę na patelni. Kuba dusi warzywa. Dzieci uczą się tańczyć w salonie. Po kolacji wszyscy cieszą się, że mogą odpocząć. Kuba chce jeszcze czytać, ale Ola woli spać.",
+  "questions": [
+    {
+      "id": "main-idea",
+      "skill": "main-idea",
+      "question": "O czym jest tekst?",
+      "answer": "O wspólnej kolacji i wieczorze.",
+      "options": [
+        "O zajęciach na uczelni.",
+        "O wspólnej kolacji i wieczorze.",
+        "O zakupie ubrania."
+      ],
+      "evidence": "Ola chce zjeść kolację w domu. Woli rybę niż mięso, więc smaży rybę na patelni. Kuba dusi warzywa. Dzieci uczą się tańczyć w salonie. Po kolacji wszyscy cieszą się, że mogą odpocząć. Kuba chce jeszcze czytać, ale Ola woli spać.",
+      "explanation": "O wspólnej kolacji i wieczorze."
+    },
+    {
+      "id": "detail",
+      "skill": "detail",
+      "question": "Co robi Kuba w kuchni?",
+      "answer": "Dusi warzywa.",
+      "options": [
+        "Smaży rybę.",
+        "Dusi warzywa.",
+        "Piecze chleb."
+      ],
+      "evidence": "Kuba dusi warzywa.",
+      "explanation": "Dusi warzywa."
+    },
+    {
+      "id": "cause",
+      "skill": "cause",
+      "question": "Dlaczego Ola smaży rybę?",
+      "answer": "Woli rybę niż mięso.",
+      "options": [
+        "Kuba nie lubi warzyw.",
+        "Dzieci chcą tańczyć.",
+        "Woli rybę niż mięso."
+      ],
+      "evidence": "Woli rybę niż mięso, więc smaży rybę na patelni.",
+      "explanation": "Woli rybę niż mięso."
+    },
+    {
+      "id": "inference",
+      "skill": "inference",
+      "question": "Kto po kolacji chce czytać?",
+      "answer": "Kuba.",
+      "options": [
+        "Kuba.",
+        "Ola.",
+        "Dzieci."
+      ],
+      "evidence": "Kuba chce jeszcze czytać, ale Ola woli spać.",
+      "explanation": "Kuba."
+    },
+    {
+      "id": "vocabulary",
+      "skill": "vocabulary",
+      "question": "Co znaczy „woli”?",
+      "answer": "Bardziej lubi lub wybiera.",
+      "options": [
+        "Nie może.",
+        "Bardziej lubi lub wybiera.",
+        "Nie umie."
+      ],
+      "evidence": "Woli rybę niż mięso, więc smaży rybę na patelni.",
+      "explanation": "Bardziej lubi lub wybiera."
+    }
+  ],
+  "publicationStatus": "practice"
+}

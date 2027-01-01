@@ -1,0 +1,76 @@
+{
+  "id": "pl-b1.reading.revision-1014",
+  "day": 1014,
+  "level": "A2",
+  "genre": "opowiadanie",
+  "title": "Moja rodzina",
+  "text": "To moja rodzina. Moja mama jest lekarką, a mój tata jest mechanikiem. W dzieciństwie tata mieszkał na wsi. Mama mieszkała z babcią w mieście. Mam też młodszego brata. W niedzielę odwiedzamy babcię, bo lubimy słuchać jej opowieści o dawnych czasach.",
+  "questions": [
+    {
+      "id": "main-idea",
+      "skill": "main-idea",
+      "question": "O czym jest tekst?",
+      "answer": "O rodzinie i dzieciństwie.",
+      "options": [
+        "O pracy w szpitalu.",
+        "O rodzinie i dzieciństwie.",
+        "O kupowaniu domu."
+      ],
+      "evidence": "To moja rodzina. Moja mama jest lekarką, a mój tata jest mechanikiem. W dzieciństwie tata mieszkał na wsi. Mama mieszkała z babcią w mieście. Mam też młodszego brata. W niedzielę odwiedzamy babcię, bo lubimy słuchać jej opowieści o dawnych czasach.",
+      "explanation": "O rodzinie i dzieciństwie."
+    },
+    {
+      "id": "detail",
+      "skill": "detail",
+      "question": "Kim jest tata?",
+      "answer": "Mechanikiem.",
+      "options": [
+        "Mechanikiem.",
+        "Lekarzem.",
+        "Nauczycielem."
+      ],
+      "evidence": "Moja mama jest lekarką, a mój tata jest mechanikiem.",
+      "explanation": "Mechanikiem."
+    },
+    {
+      "id": "cause",
+      "skill": "cause",
+      "question": "Dlaczego rodzina odwiedza babcię?",
+      "answer": "Lubi jej opowieści.",
+      "options": [
+        "Babcia naprawia auto.",
+        "Lubi jej opowieści.",
+        "Babcia mieszka z bratem."
+      ],
+      "evidence": "W niedzielę odwiedzamy babcię, bo lubimy słuchać jej opowieści o dawnych czasach.",
+      "explanation": "Lubi jej opowieści."
+    },
+    {
+      "id": "inference",
+      "skill": "inference",
+      "question": "Czy rodzice w dzieciństwie mieszkali w tym samym rodzaju miejsca?",
+      "answer": "Nie, tata na wsi, mama w mieście.",
+      "options": [
+        "Tak, oboje na wsi.",
+        "Tak, oboje w mieście.",
+        "Nie, tata na wsi, mama w mieście."
+      ],
+      "evidence": "W dzieciństwie tata mieszkał na wsi. Mama mieszkała z babcią w mieście.",
+      "explanation": "Nie, tata na wsi, mama w mieście."
+    },
+    {
+      "id": "vocabulary",
+      "skill": "vocabulary",
+      "question": "Co znaczy „dawne czasy”?",
+      "answer": "Czas, który już minął.",
+      "options": [
+        "Czas, który już minął.",
+        "Następny tydzień.",
+        "Dzisiejszy dzień."
+      ],
+      "evidence": "W niedzielę odwiedzamy babcię, bo lubimy słuchać jej opowieści o dawnych czasach.",
+      "explanation": "Czas, który już minął."
+    }
+  ],
+  "publicationStatus": "practice"
+}

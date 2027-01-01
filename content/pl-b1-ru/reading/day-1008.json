@@ -1,0 +1,76 @@
+{
+  "id": "pl-b1.reading.revision-1008",
+  "day": 1008,
+  "level": "A2",
+  "genre": "opowiadanie",
+  "title": "W sklepie z ubraniami",
+  "text": "Kasia ogląda ubrania. Sprzedawczyni pyta: „Jaką kurtkę pani wybiera?”. Kasia przymierza tę szarą kurtkę, ale jest za duża. Wybiera więc tę niebieską. Kupuje także czarne spodnie i swój ulubiony szalik. Jej siostra chce kupić te małe kolczyki.",
+  "questions": [
+    {
+      "id": "main-idea",
+      "skill": "main-idea",
+      "question": "O czym jest tekst?",
+      "answer": "O wyborze ubrań.",
+      "options": [
+        "O nauce szycia.",
+        "O wyborze ubrań.",
+        "O pracy w restauracji."
+      ],
+      "evidence": "Kasia ogląda ubrania. Sprzedawczyni pyta: „Jaką kurtkę pani wybiera?”. Kasia przymierza tę szarą kurtkę, ale jest za duża. Wybiera więc tę niebieską. Kupuje także czarne spodnie i swój ulubiony szalik. Jej siostra chce kupić te małe kolczyki.",
+      "explanation": "O wyborze ubrań."
+    },
+    {
+      "id": "detail",
+      "skill": "detail",
+      "question": "Jaki kolor kurtki wybiera Kasia ostatecznie?",
+      "answer": "Niebieski.",
+      "options": [
+        "Niebieski.",
+        "Szary.",
+        "Czarny."
+      ],
+      "evidence": "Wybiera więc tę niebieską.",
+      "explanation": "Niebieski."
+    },
+    {
+      "id": "cause",
+      "skill": "cause",
+      "question": "Dlaczego Kasia nie kupuje szarej kurtki?",
+      "answer": "Jest za duża.",
+      "options": [
+        "Jest za mała.",
+        "Jest za duża.",
+        "Jest za droga."
+      ],
+      "evidence": "Kasia przymierza tę szarą kurtkę, ale jest za duża.",
+      "explanation": "Jest za duża."
+    },
+    {
+      "id": "inference",
+      "skill": "inference",
+      "question": "Kto interesuje się kolczykami?",
+      "answer": "Siostra Kasi.",
+      "options": [
+        "Kasia.",
+        "Sprzedawczyni.",
+        "Siostra Kasi."
+      ],
+      "evidence": "Jej siostra chce kupić te małe kolczyki.",
+      "explanation": "Siostra Kasi."
+    },
+    {
+      "id": "vocabulary",
+      "skill": "vocabulary",
+      "question": "Co znaczy „przymierza”?",
+      "answer": "Zakłada ubranie, żeby sprawdzić, czy pasuje.",
+      "options": [
+        "Zakłada ubranie, żeby sprawdzić, czy pasuje.",
+        "Zamawia jedzenie.",
+        "Oddaje ubranie do prania."
+      ],
+      "evidence": "Kasia przymierza tę szarą kurtkę, ale jest za duża.",
+      "explanation": "Zakłada ubranie, żeby sprawdzić, czy pasuje."
+    }
+  ],
+  "publicationStatus": "practice"
+}

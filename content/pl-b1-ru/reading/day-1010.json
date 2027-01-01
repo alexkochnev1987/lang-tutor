@@ -1,0 +1,76 @@
+{
+  "id": "pl-b1.reading.revision-1010",
+  "day": 1010,
+  "level": "A2",
+  "genre": "opowiadanie",
+  "title": "Dzień w pracowni",
+  "text": "Pracuję w małej pracowni. Maluję obrazy i przygotowuję materiały dla klientów. Kolega opisuje zamówienia, a potem buduje drewniane ramy. Podczas przerwy pijemy kawę. Ktoś dzwoni do drzwi, ale nikogo nie widzę. Po pracy myję ręce i wracam do domu.",
+  "questions": [
+    {
+      "id": "main-idea",
+      "skill": "main-idea",
+      "question": "O czym jest tekst?",
+      "answer": "O pracy w pracowni.",
+      "options": [
+        "O treningu.",
+        "O pracy w pracowni.",
+        "O zakupie telefonu."
+      ],
+      "evidence": "Pracuję w małej pracowni. Maluję obrazy i przygotowuję materiały dla klientów. Kolega opisuje zamówienia, a potem buduje drewniane ramy. Podczas przerwy pijemy kawę. Ktoś dzwoni do drzwi, ale nikogo nie widzę. Po pracy myję ręce i wracam do domu.",
+      "explanation": "O pracy w pracowni."
+    },
+    {
+      "id": "detail",
+      "skill": "detail",
+      "question": "Co buduje kolega?",
+      "answer": "Drewniane ramy.",
+      "options": [
+        "Biuro.",
+        "Samochody.",
+        "Drewniane ramy."
+      ],
+      "evidence": "Kolega opisuje zamówienia, a potem buduje drewniane ramy.",
+      "explanation": "Drewniane ramy."
+    },
+    {
+      "id": "cause",
+      "skill": "cause",
+      "question": "Kiedy pracownicy piją kawę?",
+      "answer": "Podczas przerwy.",
+      "options": [
+        "Podczas przerwy.",
+        "Przed pracą.",
+        "Po powrocie do domu."
+      ],
+      "evidence": "Podczas przerwy pijemy kawę.",
+      "explanation": "Podczas przerwy."
+    },
+    {
+      "id": "inference",
+      "skill": "inference",
+      "question": "Czy autor widzi osobę przy drzwiach?",
+      "answer": "Nie.",
+      "options": [
+        "Tak, kolegę.",
+        "Nie.",
+        "Tak, klienta."
+      ],
+      "evidence": "Ktoś dzwoni do drzwi, ale nikogo nie widzę.",
+      "explanation": "Nie."
+    },
+    {
+      "id": "vocabulary",
+      "skill": "vocabulary",
+      "question": "Co znaczy „zamówienie”?",
+      "answer": "Prośba klienta o towar lub usługę.",
+      "options": [
+        "Przerwa w pracy.",
+        "Szklanka kawy.",
+        "Prośba klienta o towar lub usługę."
+      ],
+      "evidence": "Kolega opisuje zamówienia, a potem buduje drewniane ramy.",
+      "explanation": "Prośba klienta o towar lub usługę."
+    }
+  ],
+  "publicationStatus": "practice"
+}

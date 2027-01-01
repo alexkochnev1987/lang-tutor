@@ -1,12 +1,12 @@
 import { describe, it, expect } from 'vitest'
 import { nextRevisionTopic, revisionTopics, revisionDay, revisionVocabulary, topicWords, revisionWordPriority } from '../../../apps/web/lib/content/topic-revision.ts'
 import vocabulary from '../../../content/pl-b1-ru/vocabulary.json'
-import grammarCorpus from '../../../content/pl-b1-ru/grammar-sentences.json'
 import exercisePack from '../../../content/pl-b1-ru/topic-revision-exercises.json'
 import curriculum from '../../../content/pl-b1-ru/curriculum.json'
 import rules from '../../../content/pl-b1-ru/grammar-rules.json'
 import morphology from '../../../content/pl-b1-ru/morphology.json'
 import reading from '../../../content/pl-b1-ru/reading/day-1001.json'
+const readingTexts = import.meta.glob('../../../content/pl-b1-ru/reading/day-1???.json', {eager:true})
 import { revisionExercisesFor, restoreRevisionExercise } from '../../../apps/web/lib/engine/revision-exercises.ts'
 
 describe('optional topic revision', () => {
@@ -45,13 +45,24 @@ describe('optional topic revision', () => {
       expect(topicWords(topic,merged)).toEqual(topic.lexemeIds)
       expect(topic.lexemeIds.length).toBeGreaterThan(0)
       expect(topic.ruleIds.every(id=>validRules.has(id))).toBe(true)
-      const refs=exercisePack.references[topic.dayNumber]
-      if (refs) for (const [kind,items] of Object.entries(refs)) for (const ref of items) {
-        expect(topic.ruleIds).toContain(ref.ruleId)
-        expect(grammarCorpus.rules[ref.ruleId][kind][ref.index]).toBeDefined()
+      const authored=exercisePack.topics[topic.dayNumber]
+      expect(authored.gaps).toHaveLength(16)
+      expect(authored.responses).toHaveLength(4)
+      expect(new Set(authored.gaps.map(g=>g.pl)).size).toBe(16)
+      for (const gap of authored.gaps) {
+        expect(gap.pl.split('___')).toHaveLength(2)
+        expect(new Set([...gap.answers,...gap.distractors]).size).toBe(gap.answers.length+3)
+        expect(topic.ruleIds).toContain(gap.ruleId ?? topic.ruleIds[0])
+      }
+      const text=readingTexts['../../../content/pl-b1-ru/reading/day-'+topic.dayNumber+'.json'].default
+      expect(text.day).toBe(topic.dayNumber)
+      expect(text.questions).toHaveLength(5)
+      for (const q of text.questions) {
+        expect(text.text).toContain(q.evidence)
+        expect(q.options.filter(value=>value===q.answer)).toHaveLength(1)
       }
       const exercises=revisionExercisesFor(topic.dayNumber,{grammarExercisesPerDay:20,grammarLessonFormats:['choice','typed','write']})
-      expect(exercises.length).toBeGreaterThanOrEqual(10)
+      expect(exercises).toHaveLength(20)
       expect(new Set(exercises.map(e=>e.id)).size).toBe(exercises.length)
       for (const e of exercises) {
         expect(topic.ruleIds).toContain(e.grammarRuleIds[0])

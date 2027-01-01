@@ -1,0 +1,76 @@
+{
+  "id": "pl-b1.reading.revision-1007",
+  "day": 1007,
+  "level": "A2",
+  "genre": "opowiadanie",
+  "title": "Popołudnie w mieście",
+  "text": "Po pracy czytam ciekawą gazetę w kawiarni. Zamawiam zimny sok jabłkowy i małą pizzę. Potem spotykam starego kolegę. Idziemy do sklepu, bo on chce kupić nowy telefon. Ja wybieram zieloną sukienkę na prezent dla siostry.",
+  "questions": [
+    {
+      "id": "main-idea",
+      "skill": "main-idea",
+      "question": "O czym jest tekst?",
+      "answer": "O popołudniu i zakupach.",
+      "options": [
+        "O egzaminie.",
+        "O popołudniu i zakupach.",
+        "O podróży pociągiem."
+      ],
+      "evidence": "Po pracy czytam ciekawą gazetę w kawiarni. Zamawiam zimny sok jabłkowy i małą pizzę. Potem spotykam starego kolegę. Idziemy do sklepu, bo on chce kupić nowy telefon. Ja wybieram zieloną sukienkę na prezent dla siostry.",
+      "explanation": "O popołudniu i zakupach."
+    },
+    {
+      "id": "detail",
+      "skill": "detail",
+      "question": "Co autor pije w kawiarni?",
+      "answer": "Sok jabłkowy.",
+      "options": [
+        "Piwo.",
+        "Herbatę.",
+        "Sok jabłkowy."
+      ],
+      "evidence": "Zamawiam zimny sok jabłkowy i małą pizzę.",
+      "explanation": "Sok jabłkowy."
+    },
+    {
+      "id": "cause",
+      "skill": "cause",
+      "question": "Dlaczego idą do sklepu?",
+      "answer": "Kolega chce kupić telefon.",
+      "options": [
+        "Kolega chce kupić telefon.",
+        "Autor chce czytać gazetę.",
+        "Kawiarnia jest zamknięta."
+      ],
+      "evidence": "Idziemy do sklepu, bo on chce kupić nowy telefon.",
+      "explanation": "Kolega chce kupić telefon."
+    },
+    {
+      "id": "inference",
+      "skill": "inference",
+      "question": "Dla kogo jest sukienka?",
+      "answer": "Dla siostry autora.",
+      "options": [
+        "Dla kolegi.",
+        "Dla siostry autora.",
+        "Dla kelnerki."
+      ],
+      "evidence": "Ja wybieram zieloną sukienkę na prezent dla siostry.",
+      "explanation": "Dla siostry autora."
+    },
+    {
+      "id": "vocabulary",
+      "skill": "vocabulary",
+      "question": "Co znaczy „zamawiam”?",
+      "answer": "Proszę o przygotowanie lub podanie czegoś.",
+      "options": [
+        "Czytam wiadomość.",
+        "Oddaję zakup.",
+        "Proszę o przygotowanie lub podanie czegoś."
+      ],
+      "evidence": "Zamawiam zimny sok jabłkowy i małą pizzę.",
+      "explanation": "Proszę o przygotowanie lub podanie czegoś."
+    }
+  ],
+  "publicationStatus": "practice"
+}
