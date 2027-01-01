@@ -71,6 +71,2877 @@
       "transparency": "opaque",
       "themeId": null,
       "priority": "normal"
+    },
+    {
+      "id": "pl.duzo",
+      "lemma": "dużo",
+      "pos": "adv",
+      "translation": "много",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.malo",
+      "lemma": "mało",
+      "pos": "adv",
+      "translation": "мало",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.troche",
+      "lemma": "trochę",
+      "pos": "adv",
+      "translation": "немного",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.sporo",
+      "lemma": "sporo",
+      "pos": "adv",
+      "translation": "довольно много",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.za-duzo",
+      "lemma": "za dużo",
+      "pos": "phrase",
+      "translation": "слишком много",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.pare",
+      "lemma": "parę",
+      "pos": "adv",
+      "translation": "пару, несколько",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.kilka",
+      "lemma": "kilka",
+      "pos": "adv",
+      "translation": "несколько (обычно 3–9)",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.kilkanascie",
+      "lemma": "kilkanaście",
+      "pos": "adv",
+      "translation": "от 11 до 19",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.kilkadziesiat",
+      "lemma": "kilkadziesiąt",
+      "pos": "adv",
+      "translation": "несколько десятков",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.kilkaset",
+      "lemma": "kilkaset",
+      "pos": "adv",
+      "translation": "несколько сотен",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.unikac",
+      "lemma": "unikać",
+      "pos": "verb",
+      "translation": "избегать",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.z-lewej-strony",
+      "lemma": "z lewej strony",
+      "pos": "phrase",
+      "translation": "слева",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.z-prawej-strony",
+      "lemma": "z prawej strony",
+      "pos": "phrase",
+      "translation": "справа",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.na-wprost",
+      "lemma": "na wprost",
+      "pos": "phrase",
+      "translation": "прямо, напротив",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.wzdluz",
+      "lemma": "wzdłuż",
+      "pos": "prep",
+      "translation": "вдоль",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.wsrod",
+      "lemma": "wśród",
+      "pos": "prep",
+      "translation": "среди",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.niedaleko",
+      "lemma": "niedaleko",
+      "pos": "adv",
+      "translation": "недалеко",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.oprocz",
+      "lemma": "oprócz",
+      "pos": "prep",
+      "translation": "кроме",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.podczas",
+      "lemma": "podczas",
+      "pos": "prep",
+      "translation": "во время",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.zamiast",
+      "lemma": "zamiast",
+      "pos": "prep",
+      "translation": "вместо",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.wokol",
+      "lemma": "wokół",
+      "pos": "prep",
+      "translation": "вокруг",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.surowy",
+      "lemma": "surowy",
+      "pos": "adj",
+      "translation": "сырой; строгий",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.paczka",
+      "lemma": "paczka",
+      "pos": "noun",
+      "translation": "пачка",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.karton",
+      "lemma": "karton",
+      "pos": "noun",
+      "translation": "картон; картонная упаковка",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.sloik",
+      "lemma": "słoik",
+      "pos": "noun",
+      "translation": "стеклянная банка",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.torebka",
+      "lemma": "torebka",
+      "pos": "noun",
+      "translation": "пакетик; сумочка",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.kostka",
+      "lemma": "kostka",
+      "pos": "noun",
+      "translation": "кубик; брусок",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.tubka",
+      "lemma": "tubka",
+      "pos": "noun",
+      "translation": "тюбик",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.worek",
+      "lemma": "worek",
+      "pos": "noun",
+      "translation": "мешок",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.garnek",
+      "lemma": "garnek",
+      "pos": "noun",
+      "translation": "кастрюля",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.kolorowy",
+      "lemma": "kolorowy",
+      "pos": "adj",
+      "translation": "цветной",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.warzywny",
+      "lemma": "warzywny",
+      "pos": "adj",
+      "translation": "овощной",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.owocowy",
+      "lemma": "owocowy",
+      "pos": "adj",
+      "translation": "фруктовый",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.mielony",
+      "lemma": "mielony",
+      "pos": "adj",
+      "translation": "молотый",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.tlusty",
+      "lemma": "tłusty",
+      "pos": "adj",
+      "translation": "жирный",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.smak",
+      "lemma": "smak",
+      "pos": "noun",
+      "translation": "вкус",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.wafelek",
+      "lemma": "wafelek",
+      "pos": "noun",
+      "translation": "вафелька",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.nabial",
+      "lemma": "nabiał",
+      "pos": "noun",
+      "translation": "молочные продукты",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.pieczywo",
+      "lemma": "pieczywo",
+      "pos": "noun",
+      "translation": "хлебобулочные изделия",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.alkohol",
+      "lemma": "alkohol",
+      "pos": "noun",
+      "translation": "алкоголь",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.slodycze",
+      "lemma": "słodycze",
+      "pos": "noun",
+      "translation": "сладости",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.w-tym-roku",
+      "lemma": "w tym roku",
+      "pos": "phrase",
+      "translation": "в этом году",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.w-zeszlym-roku",
+      "lemma": "w zeszłym roku",
+      "pos": "phrase",
+      "translation": "в прошлом году",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.w-przyszlym-roku",
+      "lemma": "w przyszłym roku",
+      "pos": "phrase",
+      "translation": "в следующем году",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.w-tym-miesiacu",
+      "lemma": "w tym miesiącu",
+      "pos": "phrase",
+      "translation": "в этом месяце",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.w-zeszlym-miesiacu",
+      "lemma": "w zeszłym miesiącu",
+      "pos": "phrase",
+      "translation": "в прошлом месяце",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.w-przyszlym-miesiacu",
+      "lemma": "w przyszłym miesiącu",
+      "pos": "phrase",
+      "translation": "в следующем месяце",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.w-tym-tygodniu",
+      "lemma": "w tym tygodniu",
+      "pos": "phrase",
+      "translation": "на этой неделе",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.w-zeszlym-tygodniu",
+      "lemma": "w zeszłym tygodniu",
+      "pos": "phrase",
+      "translation": "на прошлой неделе",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.w-przyszlym-tygodniu",
+      "lemma": "w przyszłym tygodniu",
+      "pos": "phrase",
+      "translation": "на следующей неделе",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.denerwowac",
+      "lemma": "denerwować",
+      "pos": "verb",
+      "translation": "нервировать",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.odkurzac",
+      "lemma": "odkurzać",
+      "pos": "verb",
+      "translation": "пылесосить",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.przedwczoraj",
+      "lemma": "przedwczoraj",
+      "pos": "adv",
+      "translation": "позавчера",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.dawniej",
+      "lemma": "dawniej",
+      "pos": "adv",
+      "translation": "раньше",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.kiedys",
+      "lemma": "kiedyś",
+      "pos": "adv",
+      "translation": "когда-то",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.wczesniej",
+      "lemma": "wcześniej",
+      "pos": "adv",
+      "translation": "раньше",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.ostatnio",
+      "lemma": "ostatnio",
+      "pos": "adv",
+      "translation": "недавно, в последнее время",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.niedawno",
+      "lemma": "niedawno",
+      "pos": "adv",
+      "translation": "недавно",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.kilka-dni-temu",
+      "lemma": "kilka dni temu",
+      "pos": "phrase",
+      "translation": "несколько дней назад",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.tydzien-temu",
+      "lemma": "tydzień temu",
+      "pos": "phrase",
+      "translation": "неделю назад",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.miesiac-temu",
+      "lemma": "miesiąc temu",
+      "pos": "phrase",
+      "translation": "месяц назад",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.rok-temu",
+      "lemma": "rok temu",
+      "pos": "phrase",
+      "translation": "год назад",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.dlugo",
+      "lemma": "długo",
+      "pos": "adv",
+      "translation": "долго",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.krotko",
+      "lemma": "krótko",
+      "pos": "adv",
+      "translation": "недолго, коротко",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.pozniej",
+      "lemma": "później",
+      "pos": "adv",
+      "translation": "позже",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.nagle",
+      "lemma": "nagle",
+      "pos": "adv",
+      "translation": "вдруг",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.najpierw",
+      "lemma": "najpierw",
+      "pos": "adv",
+      "translation": "сначала",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.na-poczatku",
+      "lemma": "na początku",
+      "pos": "phrase",
+      "translation": "в начале",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.w-koncu",
+      "lemma": "w końcu",
+      "pos": "phrase",
+      "translation": "в конце концов",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.jeszcze-nie",
+      "lemma": "jeszcze nie",
+      "pos": "phrase",
+      "translation": "ещё нет",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.dawno-temu",
+      "lemma": "dawno temu",
+      "pos": "phrase",
+      "translation": "давным-давно",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.od-dawna",
+      "lemma": "od dawna",
+      "pos": "phrase",
+      "translation": "с давних пор",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.przedtem",
+      "lemma": "przedtem",
+      "pos": "adv",
+      "translation": "прежде",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.tamtego-dnia",
+      "lemma": "tamtego dnia",
+      "pos": "phrase",
+      "translation": "в тот день",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.pewnego-dnia",
+      "lemma": "pewnego dnia",
+      "pos": "phrase",
+      "translation": "однажды",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.w-tamtym-roku",
+      "lemma": "w tamtym roku",
+      "pos": "phrase",
+      "translation": "в том году",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.w-tamtym-miesiacu",
+      "lemma": "w tamtym miesiącu",
+      "pos": "phrase",
+      "translation": "в том месяце",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.wczoraj-wieczorem",
+      "lemma": "wczoraj wieczorem",
+      "pos": "phrase",
+      "translation": "вчера вечером",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.wczoraj-rano",
+      "lemma": "wczoraj rano",
+      "pos": "phrase",
+      "translation": "вчера утром",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.wczoraj-po-poludniu",
+      "lemma": "wczoraj po południu",
+      "pos": "phrase",
+      "translation": "вчера днём",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.przed-chwila",
+      "lemma": "przed chwilą",
+      "pos": "phrase",
+      "translation": "только что",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.przez-dlugi-czas",
+      "lemma": "przez długi czas",
+      "pos": "phrase",
+      "translation": "долгое время",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.od-razu",
+      "lemma": "od razu",
+      "pos": "phrase",
+      "translation": "сразу",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.zaraz-potem",
+      "lemma": "zaraz potem",
+      "pos": "phrase",
+      "translation": "сразу после этого",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.po-chwili",
+      "lemma": "po chwili",
+      "pos": "phrase",
+      "translation": "спустя мгновение",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.zeszly",
+      "lemma": "zeszły",
+      "pos": "adj",
+      "translation": "прошлый",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.czarnogora",
+      "lemma": "Czarnogóra",
+      "pos": "noun",
+      "translation": "Черногория",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.wigilia-zakladowa",
+      "lemma": "wigilia zakładowa",
+      "pos": "phrase",
+      "translation": "корпоративный предрождественский ужин",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.archiwizowac",
+      "lemma": "archiwizować",
+      "pos": "verb",
+      "translation": "архивировать",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.wspolpracowac",
+      "lemma": "współpracować",
+      "pos": "verb",
+      "translation": "сотрудничать",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.obecnie",
+      "lemma": "obecnie",
+      "pos": "adv",
+      "translation": "в настоящее время",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.oczekiwac",
+      "lemma": "oczekiwać",
+      "pos": "verb",
+      "translation": "ожидать",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.esej",
+      "lemma": "esej",
+      "pos": "noun",
+      "translation": "эссе",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.rowniez",
+      "lemma": "również",
+      "pos": "adv",
+      "translation": "также",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.ostatecznie",
+      "lemma": "ostatecznie",
+      "pos": "adv",
+      "translation": "в итоге",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.marynarka",
+      "lemma": "marynarka",
+      "pos": "noun",
+      "translation": "пиджак; военно-морской флот (другой контекст)",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.postanowic",
+      "lemma": "postanowić",
+      "pos": "verb",
+      "translation": "решить",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.w-kwiatki",
+      "lemma": "w kwiatki",
+      "pos": "phrase",
+      "translation": "в цветочек",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.w-kropki",
+      "lemma": "w kropki",
+      "pos": "phrase",
+      "translation": "в горошек",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.w-paski",
+      "lemma": "w paski",
+      "pos": "phrase",
+      "translation": "в полоску",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.w-kratke",
+      "lemma": "w kratkę",
+      "pos": "phrase",
+      "translation": "в клетку",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.akcesoria",
+      "lemma": "akcesoria",
+      "pos": "noun",
+      "translation": "аксессуары",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.nosic",
+      "lemma": "nosić",
+      "pos": "verb",
+      "translation": "носить",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.ubierac-sie",
+      "lemma": "ubierać się",
+      "pos": "verb",
+      "translation": "одеваться",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.pierscionek",
+      "lemma": "pierścionek",
+      "pos": "noun",
+      "translation": "кольцо",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.lancuszek",
+      "lemma": "łańcuszek",
+      "pos": "noun",
+      "translation": "цепочка",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.naszyjnik",
+      "lemma": "naszyjnik",
+      "pos": "noun",
+      "translation": "ожерелье",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.krzyzyk",
+      "lemma": "krzyżyk",
+      "pos": "noun",
+      "translation": "крестик",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.wisiorek",
+      "lemma": "wisiorek",
+      "pos": "noun",
+      "translation": "подвеска",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.zawieszka",
+      "lemma": "zawieszka",
+      "pos": "noun",
+      "translation": "подвеска",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.tkanina",
+      "lemma": "tkanina",
+      "pos": "noun",
+      "translation": "ткань",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.bawelniany",
+      "lemma": "bawełniany",
+      "pos": "adj",
+      "translation": "хлопковый",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.lniany",
+      "lemma": "lniany",
+      "pos": "adj",
+      "translation": "льняной",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.skorzany",
+      "lemma": "skórzany",
+      "pos": "adj",
+      "translation": "кожаный",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.welniany",
+      "lemma": "wełniany",
+      "pos": "adj",
+      "translation": "шерстяной",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.dzinsowy",
+      "lemma": "dżinsowy",
+      "pos": "adj",
+      "translation": "джинсовый",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.jedwabny",
+      "lemma": "jedwabny",
+      "pos": "adj",
+      "translation": "шёлковый",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.szpilki",
+      "lemma": "szpilki",
+      "pos": "noun",
+      "translation": "туфли на шпильках; булавки в другом контексте",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.jedwabna-apaszka",
+      "lemma": "jedwabna apaszka",
+      "pos": "phrase",
+      "translation": "шёлковый платок",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.nakladac",
+      "lemma": "nakładać",
+      "pos": "verb",
+      "translation": "надевать; наносить",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.ksiegowa",
+      "lemma": "księgowa",
+      "pos": "noun",
+      "translation": "бухгалтер (женщина)",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.ubrania-damskie",
+      "lemma": "ubrania damskie",
+      "pos": "phrase",
+      "translation": "женская одежда",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.ubrania-meskie",
+      "lemma": "ubrania męskie",
+      "pos": "phrase",
+      "translation": "мужская одежда",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.dlugi",
+      "lemma": "długi",
+      "pos": "adj",
+      "translation": "длинный",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.krotki",
+      "lemma": "krótki",
+      "pos": "adj",
+      "translation": "короткий",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.cienki",
+      "lemma": "cienki",
+      "pos": "adj",
+      "translation": "тонкий",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.gruby",
+      "lemma": "gruby",
+      "pos": "adj",
+      "translation": "толстый, плотный",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.szeroki",
+      "lemma": "szeroki",
+      "pos": "adj",
+      "translation": "широкий",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.waski",
+      "lemma": "wąski",
+      "pos": "adj",
+      "translation": "узкий",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.zle",
+      "lemma": "źle",
+      "pos": "adv",
+      "translation": "плохо",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.klocic",
+      "lemma": "kłócić",
+      "pos": "verb",
+      "translation": "ссорить",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.przyjaznic-sie",
+      "lemma": "przyjaźnić się",
+      "pos": "verb",
+      "translation": "дружить",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.golic-sie",
+      "lemma": "golić się",
+      "pos": "verb",
+      "translation": "бриться",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.smierdziec",
+      "lemma": "śmierdzieć",
+      "pos": "verb",
+      "translation": "вонять",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.potrafic",
+      "lemma": "potrafić",
+      "pos": "verb",
+      "translation": "уметь",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.bawic-sie",
+      "lemma": "bawić się",
+      "pos": "verb",
+      "translation": "играть, развлекаться",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.dzielic",
+      "lemma": "dzielić",
+      "pos": "verb",
+      "translation": "делить",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.gasic",
+      "lemma": "gasić",
+      "pos": "verb",
+      "translation": "тушить",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.lowic",
+      "lemma": "łowić",
+      "pos": "verb",
+      "translation": "ловить (рыбу)",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.szumiec",
+      "lemma": "szumieć",
+      "pos": "verb",
+      "translation": "шуметь",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.trafic",
+      "lemma": "trafić",
+      "pos": "verb",
+      "translation": "попасть",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.winic",
+      "lemma": "winić",
+      "pos": "verb",
+      "translation": "винить",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.martwic",
+      "lemma": "martwić",
+      "pos": "verb",
+      "translation": "тревожить",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.wlasnie",
+      "lemma": "właśnie",
+      "pos": "adv",
+      "translation": "именно; только что",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.wedlug-mnie",
+      "lemma": "według mnie",
+      "pos": "phrase",
+      "translation": "по моему мнению",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.zbyt",
+      "lemma": "zbyt",
+      "pos": "adv",
+      "translation": "слишком",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.wedlug",
+      "lemma": "według",
+      "pos": "prep",
+      "translation": "согласно, по мнению",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.zazwyczaj",
+      "lemma": "zazwyczaj",
+      "pos": "adv",
+      "translation": "обычно",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.wjechac",
+      "lemma": "wjechać",
+      "pos": "verb",
+      "translation": "въехать",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.odwiezc",
+      "lemma": "odwieźć",
+      "pos": "verb",
+      "translation": "отвезти",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.wszyscy",
+      "lemma": "wszyscy",
+      "pos": "pron",
+      "translation": "все (о людях)",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.komunikacja-miejska",
+      "lemma": "komunikacja miejska",
+      "pos": "phrase",
+      "translation": "общественный транспорт",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.prosze-pokazac-bilet",
+      "lemma": "proszę pokazać bilet",
+      "pos": "phrase",
+      "translation": "покажите, пожалуйста, билет",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.bilet-ulgowy",
+      "lemma": "bilet ulgowy",
+      "pos": "phrase",
+      "translation": "льготный билет",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.czy-to-miejsce-jest-zajete",
+      "lemma": "czy to miejsce jest zajęte?",
+      "pos": "phrase",
+      "translation": "Это место занято?",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.zaimek",
+      "lemma": "zaimek",
+      "pos": "noun",
+      "translation": "местоимение",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.opowiadajacy",
+      "lemma": "opowiadający",
+      "pos": "noun",
+      "translation": "рассказывающий",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.rzodkiewka",
+      "lemma": "rzodkiewka",
+      "pos": "noun",
+      "translation": "редис",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.tunczyk",
+      "lemma": "tuńczyk",
+      "pos": "noun",
+      "translation": "тунец",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.makaron",
+      "lemma": "makaron",
+      "pos": "noun",
+      "translation": "макароны",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.kielbasa",
+      "lemma": "kiełbasa",
+      "pos": "noun",
+      "translation": "колбаса",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.smietana",
+      "lemma": "śmietana",
+      "pos": "noun",
+      "translation": "сметана; сливки в зависимости от вида",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.zupa-szczawiowa",
+      "lemma": "zupa szczawiowa",
+      "pos": "phrase",
+      "translation": "щавелевый суп",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.zupa-grzybowa",
+      "lemma": "zupa grzybowa",
+      "pos": "phrase",
+      "translation": "грибной суп",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.zupa-owocowa",
+      "lemma": "zupa owocowa",
+      "pos": "phrase",
+      "translation": "фруктовый суп",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.policjant",
+      "lemma": "policjant",
+      "pos": "noun",
+      "translation": "полицейский",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.pedzel",
+      "lemma": "pędzel",
+      "pos": "noun",
+      "translation": "кисть",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.sprzedawczyni",
+      "lemma": "sprzedawczyni",
+      "pos": "noun",
+      "translation": "продавщица",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.pielegnacja",
+      "lemma": "pielęgnacja",
+      "pos": "noun",
+      "translation": "уход",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.dosyc",
+      "lemma": "dosyć",
+      "pos": "adv",
+      "translation": "довольно, достаточно",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.zepsuty",
+      "lemma": "zepsuty",
+      "pos": "adj",
+      "translation": "сломанный, испорченный",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.przystojny",
+      "lemma": "przystojny",
+      "pos": "adj",
+      "translation": "красивый, привлекательный (мужчина)",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.brudny",
+      "lemma": "brudny",
+      "pos": "adj",
+      "translation": "грязный",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.atrakcyjny",
+      "lemma": "atrakcyjny",
+      "pos": "adj",
+      "translation": "привлекательный",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.znany",
+      "lemma": "znany",
+      "pos": "adj",
+      "translation": "известный",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.piekny",
+      "lemma": "piękny",
+      "pos": "adj",
+      "translation": "красивый",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.uczony",
+      "lemma": "uczony",
+      "pos": "noun",
+      "translation": "учёный",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.piers",
+      "lemma": "pierś",
+      "pos": "noun",
+      "translation": "грудь",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.dzem",
+      "lemma": "dżem",
+      "pos": "noun",
+      "translation": "джем",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.rog",
+      "lemma": "róg",
+      "pos": "noun",
+      "translation": "угол; рог",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.gabka",
+      "lemma": "gąbka",
+      "pos": "noun",
+      "translation": "губка",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.polak",
+      "lemma": "Polak",
+      "pos": "noun",
+      "translation": "поляк",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.polka-edvibe",
+      "lemma": "Polka",
+      "pos": "noun",
+      "translation": "полька",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.sportsmenka",
+      "lemma": "sportsmenka",
+      "pos": "noun",
+      "translation": "спортсменка",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.pole",
+      "lemma": "pole",
+      "pos": "noun",
+      "translation": "поле",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.auto",
+      "lemma": "auto",
+      "pos": "noun",
+      "translation": "автомобиль",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.lektorka",
+      "lemma": "lektorka",
+      "pos": "noun",
+      "translation": "преподавательница",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.zdjecie",
+      "lemma": "zdjęcie",
+      "pos": "noun",
+      "translation": "фотография",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.aktorka",
+      "lemma": "aktorka",
+      "pos": "noun",
+      "translation": "актриса",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.telefon",
+      "lemma": "telefon",
+      "pos": "noun",
+      "translation": "телефон",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.szczotka",
+      "lemma": "szczotka",
+      "pos": "noun",
+      "translation": "щётка",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.karta",
+      "lemma": "karta",
+      "pos": "noun",
+      "translation": "карта",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.ziemia",
+      "lemma": "ziemia",
+      "pos": "noun",
+      "translation": "земля",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.emeryt",
+      "lemma": "emeryt",
+      "pos": "noun",
+      "translation": "пенсионер",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.akademik",
+      "lemma": "akademik",
+      "pos": "noun",
+      "translation": "студенческое общежитие",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.kanapka",
+      "lemma": "kanapka",
+      "pos": "noun",
+      "translation": "бутерброд",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.chomik",
+      "lemma": "chomik",
+      "pos": "noun",
+      "translation": "хомяк",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.fizyka",
+      "lemma": "fizyka",
+      "pos": "noun",
+      "translation": "физика",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.opiekowac-sie",
+      "lemma": "opiekować się",
+      "pos": "verb",
+      "translation": "заботиться о",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.tesknic",
+      "lemma": "tęsknić",
+      "pos": "verb",
+      "translation": "скучать по кому-либо",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.leciec",
+      "lemma": "lecieć",
+      "pos": "verb",
+      "translation": "лететь",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.miec",
+      "lemma": "mieć",
+      "pos": "verb",
+      "translation": "иметь",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.smiec",
+      "lemma": "śmieć",
+      "pos": "verb",
+      "translation": "осмеливаться",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.martwic-sie",
+      "lemma": "martwić się",
+      "pos": "verb",
+      "translation": "волноваться",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.karmic",
+      "lemma": "karmić",
+      "pos": "verb",
+      "translation": "кормить",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.budzic-sie",
+      "lemma": "budzić się",
+      "pos": "verb",
+      "translation": "просыпаться",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.siedziec",
+      "lemma": "siedzieć",
+      "pos": "verb",
+      "translation": "сидеть",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.kupic",
+      "lemma": "kupić",
+      "pos": "verb",
+      "translation": "купить",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.palic",
+      "lemma": "palić",
+      "pos": "verb",
+      "translation": "курить; жечь",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.wozic",
+      "lemma": "wozić",
+      "pos": "verb",
+      "translation": "возить",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.nudzic-sie",
+      "lemma": "nudzić się",
+      "pos": "verb",
+      "translation": "скучать",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.bronic",
+      "lemma": "bronić",
+      "pos": "verb",
+      "translation": "защищать",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.krecic",
+      "lemma": "kręcić",
+      "pos": "verb",
+      "translation": "крутить",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.solic",
+      "lemma": "solić",
+      "pos": "verb",
+      "translation": "солить",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.jezdzic",
+      "lemma": "jeździć",
+      "pos": "verb",
+      "translation": "ездить",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.marzyc",
+      "lemma": "marzyć",
+      "pos": "verb",
+      "translation": "мечтать",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.cieszyc-sie",
+      "lemma": "cieszyć się",
+      "pos": "verb",
+      "translation": "радоваться",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.lubic-sie",
+      "lemma": "lubić się",
+      "pos": "verb",
+      "translation": "нравиться друг другу",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.smazyc",
+      "lemma": "smażyć",
+      "pos": "verb",
+      "translation": "жарить",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.otworzyc",
+      "lemma": "otworzyć",
+      "pos": "verb",
+      "translation": "открыть",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.wolec",
+      "lemma": "woleć",
+      "pos": "verb",
+      "translation": "предпочитать",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.lezec",
+      "lemma": "leżeć",
+      "pos": "verb",
+      "translation": "лежать",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.dusic",
+      "lemma": "dusić",
+      "pos": "verb",
+      "translation": "тушить; душить",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.wedzic",
+      "lemma": "wędzić",
+      "pos": "verb",
+      "translation": "коптить",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.pizza",
+      "lemma": "pizza",
+      "pos": "noun",
+      "translation": "пицца",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.muzyka",
+      "lemma": "muzyka",
+      "pos": "noun",
+      "translation": "музыка",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.sok-jablkowy",
+      "lemma": "sok jabłkowy",
+      "pos": "phrase",
+      "translation": "яблочный сок",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.banan",
+      "lemma": "banan",
+      "pos": "noun",
+      "translation": "банан",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.ty",
+      "lemma": "ty",
+      "pos": "pron",
+      "translation": "ты",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.rekaw",
+      "lemma": "rękaw",
+      "pos": "noun",
+      "translation": "рукав",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.guzik",
+      "lemma": "guzik",
+      "pos": "noun",
+      "translation": "пуговица",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.jasnoniebieski",
+      "lemma": "jasnoniebieski",
+      "pos": "adj",
+      "translation": "светло-синий",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.granatowy",
+      "lemma": "granatowy",
+      "pos": "adj",
+      "translation": "тёмно-синий",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.na-ramiaczkach",
+      "lemma": "na ramiączkach",
+      "pos": "phrase",
+      "translation": "на бретелях",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.spodnica",
+      "lemma": "spódnica",
+      "pos": "noun",
+      "translation": "юбка",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.dzinsy",
+      "lemma": "dżinsy",
+      "pos": "noun",
+      "translation": "джинсы",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.bluza",
+      "lemma": "bluza",
+      "pos": "noun",
+      "translation": "толстовка",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.koszulka",
+      "lemma": "koszulka",
+      "pos": "noun",
+      "translation": "футболка",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.plaszcz",
+      "lemma": "płaszcz",
+      "pos": "noun",
+      "translation": "пальто",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.sweter",
+      "lemma": "sweter",
+      "pos": "noun",
+      "translation": "свитер",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.zakiet",
+      "lemma": "żakiet",
+      "pos": "noun",
+      "translation": "жакет",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.bluzka",
+      "lemma": "bluzka",
+      "pos": "noun",
+      "translation": "блузка",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.szorty",
+      "lemma": "szorty",
+      "pos": "noun",
+      "translation": "шорты",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.skarpeta",
+      "lemma": "skarpeta",
+      "pos": "noun",
+      "translation": "носок",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.kolczyk",
+      "lemma": "kolczyk",
+      "pos": "noun",
+      "translation": "серьга",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.szalik",
+      "lemma": "szalik",
+      "pos": "noun",
+      "translation": "шарф",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.rajstopy",
+      "lemma": "rajstopy",
+      "pos": "noun",
+      "translation": "колготки",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.rekawiczka",
+      "lemma": "rękawiczka",
+      "pos": "noun",
+      "translation": "перчатка",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.trzymac",
+      "lemma": "trzymać",
+      "pos": "verb",
+      "translation": "держать",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.czekac-na",
+      "lemma": "czekać na",
+      "pos": "phrase",
+      "translation": "ждать",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.martwic-sie-o",
+      "lemma": "martwić się o",
+      "pos": "phrase",
+      "translation": "беспокоиться о",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.spotykac",
+      "lemma": "spotykać",
+      "pos": "verb",
+      "translation": "встречать",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.badania-krwi",
+      "lemma": "badania krwi",
+      "pos": "phrase",
+      "translation": "анализ крови",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.odebrac",
+      "lemma": "odebrać",
+      "pos": "verb",
+      "translation": "забрать; принять",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.patrzec-na",
+      "lemma": "patrzeć na",
+      "pos": "phrase",
+      "translation": "смотреть на",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.gdzies",
+      "lemma": "gdzieś",
+      "pos": "adv",
+      "translation": "где-то, куда-то (по контексту)",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.jakos",
+      "lemma": "jakoś",
+      "pos": "adv",
+      "translation": "как-то",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.budowac",
+      "lemma": "budować",
+      "pos": "verb",
+      "translation": "строить",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.calowac",
+      "lemma": "całować",
+      "pos": "verb",
+      "translation": "целовать",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.zatrzymywac",
+      "lemma": "zatrzymywać",
+      "pos": "verb",
+      "translation": "останавливать",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.wykonywac",
+      "lemma": "wykonywać",
+      "pos": "verb",
+      "translation": "выполнять",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.opisywac",
+      "lemma": "opisywać",
+      "pos": "verb",
+      "translation": "описывать",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.oszukiwac",
+      "lemma": "oszukiwać",
+      "pos": "verb",
+      "translation": "обманывать",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.obiecywac",
+      "lemma": "obiecywać",
+      "pos": "verb",
+      "translation": "обещать",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.podsluchiwac",
+      "lemma": "podsłuchiwać",
+      "pos": "verb",
+      "translation": "подслушивать",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.przygotowywac",
+      "lemma": "przygotowywać",
+      "pos": "verb",
+      "translation": "подготавливать",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.poszukiwac",
+      "lemma": "poszukiwać",
+      "pos": "verb",
+      "translation": "искать",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.dostawac",
+      "lemma": "dostawać",
+      "pos": "verb",
+      "translation": "получать",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.myc",
+      "lemma": "myć",
+      "pos": "verb",
+      "translation": "мыть",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.psuc",
+      "lemma": "psuć",
+      "pos": "verb",
+      "translation": "портить",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.czuc",
+      "lemma": "czuć",
+      "pos": "verb",
+      "translation": "чувствовать",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.zyc",
+      "lemma": "żyć",
+      "pos": "verb",
+      "translation": "жить",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.pluc",
+      "lemma": "pluć",
+      "pos": "verb",
+      "translation": "плевать",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.szyc",
+      "lemma": "szyć",
+      "pos": "verb",
+      "translation": "шить",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.bic",
+      "lemma": "bić",
+      "pos": "verb",
+      "translation": "бить",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.co-tydzien",
+      "lemma": "co tydzień",
+      "pos": "phrase",
+      "translation": "каждую неделю",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.odwiedzac",
+      "lemma": "odwiedzać",
+      "pos": "verb",
+      "translation": "посещать",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.rodzaj-meskoosobowy",
+      "lemma": "rodzaj męskoosobowy",
+      "pos": "phrase",
+      "translation": "мужской личный род (oni)",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.rodzaj-niemeskoosobowy",
+      "lemma": "rodzaj niemęskoosobowy",
+      "pos": "phrase",
+      "translation": "немужской личный род (one)",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.robic-pranie",
+      "lemma": "robić pranie",
+      "pos": "phrase",
+      "translation": "стирать",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.myc-naczynia",
+      "lemma": "myć naczynia",
+      "pos": "phrase",
+      "translation": "мыть посуду",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.prasowac",
+      "lemma": "prasować",
+      "pos": "verb",
+      "translation": "гладить",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.robic-zakupy",
+      "lemma": "robić zakupy",
+      "pos": "phrase",
+      "translation": "делать покупки",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.myc-samochod",
+      "lemma": "myć samochód",
+      "pos": "phrase",
+      "translation": "мыть автомобиль",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.znany-aktor",
+      "lemma": "znany aktor",
+      "pos": "phrase",
+      "translation": "известный актёр",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.ladna-dziewczyna",
+      "lemma": "ładna dziewczyna",
+      "pos": "phrase",
+      "translation": "красивая девушка",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.byc",
+      "lemma": "być",
+      "pos": "verb",
+      "translation": "быть",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.mama",
+      "lemma": "mama",
+      "pos": "noun",
+      "translation": "мама",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.tata",
+      "lemma": "tata",
+      "pos": "noun",
+      "translation": "папа",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.dres",
+      "lemma": "dres",
+      "pos": "noun",
+      "translation": "спортивный костюм",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.but",
+      "lemma": "but",
+      "pos": "noun",
+      "translation": "ботинок",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.za-duzy",
+      "lemma": "za duży",
+      "pos": "phrase",
+      "translation": "слишком большой",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.zbyt-duzy",
+      "lemma": "zbyt duży",
+      "pos": "phrase",
+      "translation": "слишком большой",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.pojutrze",
+      "lemma": "pojutrze",
+      "pos": "adv",
+      "translation": "послезавтра",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.ostatni",
+      "lemma": "ostatni",
+      "pos": "adj",
+      "translation": "последний",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.klepsydra",
+      "lemma": "klepsydra",
+      "pos": "noun",
+      "translation": "песочные часы",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.zegar-sloneczny",
+      "lemma": "zegar słoneczny",
+      "pos": "phrase",
+      "translation": "солнечные часы",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.zaczynac-prace",
+      "lemma": "zaczynać pracę",
+      "pos": "phrase",
+      "translation": "начинать работу",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.zimny",
+      "lemma": "zimny",
+      "pos": "adj",
+      "translation": "холодный",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.paleczka",
+      "lemma": "pałeczka",
+      "pos": "noun",
+      "translation": "палочка",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.dzbanek",
+      "lemma": "dzbanek",
+      "pos": "noun",
+      "translation": "кувшин",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.miska",
+      "lemma": "miska",
+      "pos": "noun",
+      "translation": "миска",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.rondelek",
+      "lemma": "rondelek",
+      "pos": "noun",
+      "translation": "ковшик",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.noz",
+      "lemma": "nóż",
+      "pos": "noun",
+      "translation": "нож",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.filizanka",
+      "lemma": "filiżanka",
+      "pos": "noun",
+      "translation": "чашка",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.patelnia",
+      "lemma": "patelnia",
+      "pos": "noun",
+      "translation": "сковорода",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.gorzki",
+      "lemma": "gorzki",
+      "pos": "adj",
+      "translation": "горький",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.twardy",
+      "lemma": "twardy",
+      "pos": "adj",
+      "translation": "твёрдый",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.lagodny",
+      "lemma": "łagodny",
+      "pos": "adj",
+      "translation": "мягкий; неострый",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.ostry",
+      "lemma": "ostry",
+      "pos": "adj",
+      "translation": "острый",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.chrupiacy",
+      "lemma": "chrupiący",
+      "pos": "adj",
+      "translation": "хрустящий",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.zloty",
+      "lemma": "złoty",
+      "pos": "noun",
+      "translation": "злотый",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.biurowiec",
+      "lemma": "biurowiec",
+      "pos": "noun",
+      "translation": "офисное здание",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.kawiarnia",
+      "lemma": "kawiarnia",
+      "pos": "noun",
+      "translation": "кафе",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.powodzenie",
+      "lemma": "powodzenie",
+      "pos": "noun",
+      "translation": "удача",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.szczescie",
+      "lemma": "szczęście",
+      "pos": "noun",
+      "translation": "счастье",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.pomoc",
+      "lemma": "pomoc",
+      "pos": "noun",
+      "translation": "помощь",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.automat-z-biletami",
+      "lemma": "automat z biletami",
+      "pos": "phrase",
+      "translation": "билетный автомат",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
+    },
+    {
+      "id": "pl.odjezdzac",
+      "lemma": "odjeżdżać",
+      "pos": "verb",
+      "translation": "отъезжать",
+      "transparency": "opaque",
+      "themeId": null,
+      "priority": "normal"
     }
   ]
 }

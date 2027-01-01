@@ -4,11 +4,1461 @@
       "dayNumber": 1001,
       "title": "Liczba mnoga z 2, 3 i 4 — biernik",
       "themeRu": "Покупки и множественное число",
-      "ruleIds": ["pl.gram.n-cardinal-1-4", "pl.gram.c-acc", "pl.gram.number", "pl.gram.masc-personal"],
-      "lexemeIds": ["pl.samogloska", "pl.spolgloska", "pl.marchewka", "pl.butelka", "pl.kolezanka", "pl.mysz", "pl.kotka", "pl.uczennica", "pl.klientka", "pl.jablko", "pl.klucz", "pl.samochod", "pl.pociag", "pl.lisc", "pl.uczen", "pl.sasiad", "pl.drzewo", "pl.ryba", "pl.ciocia", "pl.babcia", "pl.dziadek", "pl.sprzedawca", "pl.aktor", "pl.maz", "pl.zona", "pl.kot", "pl.list"],
+      "ruleIds": [
+        "pl.gram.n-cardinal-1-4",
+        "pl.gram.c-acc",
+        "pl.gram.number",
+        "pl.gram.masc-personal"
+      ],
+      "lexemeIds": [
+        "pl.samogloska",
+        "pl.spolgloska",
+        "pl.marchewka",
+        "pl.butelka",
+        "pl.kolezanka",
+        "pl.mysz",
+        "pl.kotka",
+        "pl.uczennica",
+        "pl.klientka",
+        "pl.jablko",
+        "pl.klucz",
+        "pl.samochod",
+        "pl.pociag",
+        "pl.lisc",
+        "pl.uczen",
+        "pl.sasiad",
+        "pl.drzewo",
+        "pl.ryba",
+        "pl.ciocia",
+        "pl.babcia",
+        "pl.dziadek",
+        "pl.sprzedawca",
+        "pl.aktor",
+        "pl.maz",
+        "pl.zona",
+        "pl.kot",
+        "pl.list",
+        "pl.student",
+        "pl.polak",
+        "pl.polka-edvibe",
+        "pl.sportsmenka",
+        "pl.ulica",
+        "pl.pole",
+        "pl.auto"
+      ],
       "summaryRu": "После 2–4 в винительном падеже у немужсколичных существительных обычно форма именительного множественного: dwa klucze, dwie butelki, trzy jabłka. Для мужских личных лиц: widzę dwóch studentów, trzech uczniów. Dwa — мужской и средний род, dwie — женский. Oni — мужчины или смешанная группа людей; one — остальные группы. Окончания и чередования нужно запоминать вместе с леммой.",
       "summaryPl": "Po liczebnikach 2–4 w bierniku rzeczowniki niemęskoosobowe zwykle mają formę mianownika liczby mnogiej: dwa klucze, dwie butelki, trzy jabłka. W rodzaju męskoosobowym: widzę dwóch studentów, trzech uczniów. Dwa łączy się z rodzajem męskim i nijakim, dwie z żeńskim. Oni oznacza grupę męskoosobową, one pozostałe grupy.",
-      "examples": [{"pl":"Kupuję trzy marchewki i dwa jabłka.","gloss":"Покупаю три морковки и два яблока."},{"pl":"Widzę dwóch studentów i dwie studentki.","gloss":"Вижу двух студентов и двух студенток."},{"pl":"Mam cztery klucze i dwie butelki.","gloss":"У меня четыре ключа и две бутылки."}]
+      "examples": [
+        {
+          "pl": "Kupuję trzy marchewki i dwa jabłka.",
+          "gloss": "Покупаю три морковки и два яблока."
+        },
+        {
+          "pl": "Widzę dwóch studentów i dwie studentki.",
+          "gloss": "Вижу двух студентов и двух студенток."
+        },
+        {
+          "pl": "Mam cztery klucze i dwie butelki.",
+          "gloss": "У меня четыре ключа и две бутылки."
+        }
+      ]
+    },
+    {
+      "dayNumber": 1002,
+      "title": "Rodzaj i liczba mnoga",
+      "themeRu": "Rodzaj i liczba mnoga",
+      "ruleIds": [
+        "pl.gram.gender",
+        "pl.gram.k-adj-agreement",
+        "pl.gram.number",
+        "pl.gram.n-cardinal-1-4"
+      ],
+      "lexemeIds": [
+        "pl.przystojny",
+        "pl.brudny",
+        "pl.atrakcyjny",
+        "pl.znany",
+        "pl.piekny",
+        "pl.lekarz",
+        "pl.prad",
+        "pl.gabka",
+        "pl.cena",
+        "pl.maz",
+        "pl.torebka",
+        "pl.biuro",
+        "pl.lektorka",
+        "pl.rog",
+        "pl.szkola",
+        "pl.lampa",
+        "pl.sen",
+        "pl.imie",
+        "pl.slownik",
+        "pl.zdjecie",
+        "pl.sroda",
+        "pl.aktorka",
+        "pl.jablko",
+        "pl.piwo",
+        "pl.komputer",
+        "pl.dzien",
+        "pl.telefon",
+        "pl.krzeslo",
+        "pl.praca",
+        "pl.dzem",
+        "pl.autobus",
+        "pl.muzeum",
+        "pl.auto",
+        "pl.slonce",
+        "pl.biurko",
+        "pl.wino",
+        "pl.piers",
+        "pl.szczotka",
+        "pl.ksiazka",
+        "pl.liceum",
+        "pl.dziecko",
+        "pl.mleko",
+        "pl.reka",
+        "pl.kwiecien",
+        "pl.maslo",
+        "pl.sniadanie",
+        "pl.projekt",
+        "pl.karta",
+        "pl.dom",
+        "pl.ziemia",
+        "pl.uczony",
+        "pl.zepsuty",
+        "pl.wyklad"
+      ],
+      "summaryRu": "Род определяй по словарю: mężczyzna, kolega, tata — мужской, хотя оканчиваются на -a; noc, miłość, krew — женский, хотя имеют конечную согласную. После k/g формы прилагательного обычно -i, -ie, как wysoki, wysokie. Во множественном числе различай oni и one.\n\nРод существительного обычно виден по его начальной форме: stół — мужской, książka — женский, okno — средний. Есть исключения: mężczyzna — мужского рода, хотя оканчивается на -a. Род определяет форму прилагательного и глагола в прошедшем времени.\n\nСогласование с существительным в роде, числе, падеже; мужско-личные формы мн. ч.\n\nВо множественном числе меняется окончание, а иногда и основа: książka → książki, stół → stoły. У названий мужчин встречается чередование согласных: student → studenci. Запоминай форму множественного числа вместе со словом.\n\nJeden, jedna, jedno согласуются в роде. Сравни dwa okna и dwie książki. В обычных конструкциях с 2–4 существительное стоит во множественном числе: trzy stoły, cztery książki. Для групп мужчин есть особые формы.",
+      "summaryPl": null,
+      "examples": [
+        {
+          "pl": "stół, pies, dzień — męski",
+          "gloss": "м. р. на согласный"
+        },
+        {
+          "pl": "kierowca, poeta, gitarzysta — męski na -a",
+          "gloss": "м. р. на -a (как в русском «папа»)"
+        },
+        {
+          "pl": "chory, chora, chore / polski, lekki, długi",
+          "gloss": "на -y и на -i"
+        },
+        {
+          "pl": "dobrzy studenci ≠ dobre studentki",
+          "gloss": "мужско-личная форма мн. ч."
+        },
+        {
+          "pl": "stół → stoły, kot → koty",
+          "gloss": "неодушевл. м. р."
+        },
+        {
+          "pl": "ulica → ulice, kobieta → kobiety",
+          "gloss": "ж. р."
+        },
+        {
+          "pl": "jeden stół, jedna książka, jedno okno",
+          "gloss": "согласование по роду"
+        },
+        {
+          "pl": "dwa stoły, dwie książki",
+          "gloss": "dwa/dwie различаются по роду"
+        }
+      ],
+      "expectedOutcome": "Род существительных и согласование прилагательных; множественное число (one); числа 2–4 в покупках."
+    },
+    {
+      "dayNumber": 1003,
+      "title": "Być i narzędnik",
+      "themeRu": "Być i narzędnik",
+      "ruleIds": [
+        "pl.gram.v-byc",
+        "pl.gram.c-instr"
+      ],
+      "lexemeIds": [
+        "pl.sprzedawac",
+        "pl.sprzedawca",
+        "pl.sprzedawczyni",
+        "pl.pielegnacja",
+        "pl.pielegniarka",
+        "pl.uczen",
+        "pl.student",
+        "pl.emeryt",
+        "pl.mechanik",
+        "pl.dziecko",
+        "pl.pilka-nozna",
+        "pl.policjant",
+        "pl.nauczyciel",
+        "pl.pedzel",
+        "pl.urlop",
+        "pl.dosyc"
+      ],
+      "summaryRu": "С профессией после być употребляем narzędnik: jestem lekarzem, ona jest pielęgniarką. Если говорим только прилагательное, остаётся именительный: jestem zmęczony. Można: To jest lekarz.\n\nВ настоящем времени być принимает формы jestem, jesteś, jest, jesteśmy, jesteście, są. В конструкции с być существительное, называющее профессию или роль, ставится в творительном: Jestem studentem. В конструкции X to Y используется именительный: Warszawa to stolica Polski.\n\nТворительный употребляется, например, после być с названием профессии, после z в значении «с кем» и для средства передвижения: jestem lekarzem, z koleżanką, jadę autobusem. Согласуй связанные с существительным слова с его формой.",
+      "summaryPl": null,
+      "examples": [
+        {
+          "pl": "Jestem studentem.",
+          "gloss": "Я студент. Studentem — творительный."
+        },
+        {
+          "pl": "Czy jesteś Polakiem?",
+          "gloss": "Ты поляк?"
+        },
+        {
+          "pl": "studentem, studentką, dzieckiem / studentami",
+          "gloss": "ед. -em/-ą, мн. -ami"
+        },
+        {
+          "pl": "Piotr jest przystojnym mężczyzną.",
+          "gloss": "именная часть сказуемого"
+        }
+      ],
+      "expectedOutcome": "Настоящее время być: jestem, jesteś, jest, jesteśmy, jesteście, są; профессии и идентификация; творительный падеж в именной части сказуемого."
+    },
+    {
+      "dayNumber": 1004,
+      "title": "Narzędnik w kontekście",
+      "themeRu": "Narzędnik w kontekście",
+      "ruleIds": [
+        "pl.gram.c-instr",
+        "pl.gram.c-instr-verbs",
+        "pl.gram.p-personal"
+      ],
+      "lexemeIds": [
+        "pl.zaimek",
+        "pl.rzodkiewka",
+        "pl.kurczak",
+        "pl.tunczyk",
+        "pl.makaron",
+        "pl.kielbasa",
+        "pl.smietana",
+        "pl.zupa-szczawiowa",
+        "pl.zupa-grzybowa",
+        "pl.zupa-owocowa",
+        "pl.owoce",
+        "pl.warzywa",
+        "pl.akademik",
+        "pl.kanapka",
+        "pl.maslo",
+        "pl.dzem",
+        "pl.chomik",
+        "pl.tramwaj",
+        "pl.fizyka",
+        "pl.interesowac-sie",
+        "pl.opiekowac-sie",
+        "pl.zajmowac-sie"
+      ],
+      "summaryRu": "У мужских названий лиц на -a окончание -ą, но прилагательное мужского рода: z dobrym kolegą. Транспорт без предлога: jadę tramwajem. С кем? ze mną, z tobą, z nim, z nią, z nami, z wami, z nimi.\n\nТворительный употребляется, например, после być с названием профессии, после z в значении «с кем» и для средства передвижения: jestem lekarzem, z koleżanką, jadę autobusem. Согласуй связанные с существительным слова с его формой.\n\nТворительного требуют kierować, zajmować się и некоторые другие глаголы. Он употребляется после z в значении «вместе с» и после nad, pod, przed, za, między при указании места: pod mostem.\n\nЛичные местоимения меняются по падежам: ja → mnie/mi, on → jego/go. В обычном безударном положении часто нужна краткая форма (Daj mi), после предлога — полная (dla mnie, dla niego).",
+      "summaryPl": null,
+      "examples": [
+        {
+          "pl": "studentem, studentką, dzieckiem / studentami",
+          "gloss": "ед. -em/-ą, мн. -ami"
+        },
+        {
+          "pl": "Piotr jest przystojnym mężczyzną.",
+          "gloss": "именная часть сказуемого"
+        },
+        {
+          "pl": "Zajmowała się dziećmi.",
+          "gloss": "заниматься + тв."
+        },
+        {
+          "pl": "Sklep jest za rogiem. / Przyjdziemy między siódmą a ósmą.",
+          "gloss": "предлоги"
+        },
+        {
+          "pl": "mnie / mi, jego / go, jemu / mu",
+          "gloss": "полная и краткая формы"
+        },
+        {
+          "pl": "Daj mi to. / Mnie to daj.",
+          "gloss": "краткая нейтральна, полная под ударением"
+        }
+      ],
+      "expectedOutcome": "Być, творительный падеж существительных и личных местоимений, предлог z/ze, средства транспорта и орудия действия; повествование о человеке."
+    },
+    {
+      "dayNumber": 1005,
+      "title": "Czasowniki na -ić i -ieć",
+      "themeRu": "Czasowniki na -ić i -ieć",
+      "ruleIds": [
+        "pl.gram.v-present-2",
+        "pl.gram.v-present-irregular",
+        "pl.gram.v-reflexive"
+      ],
+      "lexemeIds": [
+        "pl.robic",
+        "pl.tesknic",
+        "pl.placic",
+        "pl.leciec",
+        "pl.miec",
+        "pl.rozumiec",
+        "pl.umiec",
+        "pl.wiedziec",
+        "pl.smiec",
+        "pl.martwic-sie",
+        "pl.musiec",
+        "pl.mowic",
+        "pl.widziec",
+        "pl.karmic",
+        "pl.budzic-sie",
+        "pl.siedziec",
+        "pl.dzwonic",
+        "pl.nosic",
+        "pl.bawic-sie",
+        "pl.kupic",
+        "pl.palic",
+        "pl.wozic",
+        "pl.potrafic",
+        "pl.chodzic",
+        "pl.nudzic-sie",
+        "pl.bronic",
+        "pl.krecic",
+        "pl.solic",
+        "pl.jezdzic",
+        "pl.czytac",
+        "pl.znac",
+        "pl.kochac",
+        "pl.grac",
+        "pl.mieszkac"
+      ],
+      "summaryRu": "Запоминай пары: robię–robisz, płacę–płacisz, noszę–nosisz, lecę–lecisz, chodzę–chodzisz. Mieć, wiedzieć, rozumieć и umieć имеют иной тип. Ищем настоящее время у несовершенных глаголов: куплю kupię — будущее.\n\nВ этой группе ja имеет окончание -ę, а ty — -isz или -ysz: mówię → mówisz, słyszę → słyszysz. У формы для on, ona, ono — -i или -y: mówi, słyszy.\n\nУ частотных неправильных глаголов запоминай формы вместе с инфинитивом: iść → idę, jechać → jadę, chcieć → chcę, móc → mogę. У совершенного wziąć форма wezmę обозначает будущее.\n\nSię пишется отдельно. Оно часто стоит перед глаголом (Często się uczę) или после него (Uczę się polskiego). Его обычно не ставят первым в предложении.",
+      "summaryPl": null,
+      "examples": [
+        {
+          "pl": "mówię, mówisz, mówi, mówimy, mówicie, mówią",
+          "gloss": "mówić"
+        },
+        {
+          "pl": "robię, robisz, robi…",
+          "gloss": "robić"
+        },
+        {
+          "pl": "iść: idę, idziesz / jechać: jadę, jedziesz",
+          "gloss": "идти пешком / ехать"
+        },
+        {
+          "pl": "móc: mogę, możesz, może, mogą",
+          "gloss": "мочь"
+        },
+        {
+          "pl": "Uczę się polskiego.",
+          "gloss": "Я учу польский"
+        },
+        {
+          "pl": "Jak się nazywasz? / Nazywam się Anna.",
+          "gloss": "позиция się меняется"
+        }
+      ],
+      "expectedOutcome": "Спряжение настоящего времени типа -ę/-isz, -ę/-ysz; чередования c/ci, dz/dzi, s/sz, z/ż; возвратные глаголы и исключения иметь/знать/уметь."
+    },
+    {
+      "dayNumber": 1006,
+      "title": "Czasowniki na -eć i -yć",
+      "themeRu": "Czasowniki na -eć i -yć",
+      "ruleIds": [
+        "pl.gram.v-present-2",
+        "pl.gram.v-present-irregular",
+        "pl.gram.v-reflexive"
+      ],
+      "lexemeIds": [
+        "pl.marzyc",
+        "pl.bawic-sie",
+        "pl.tanczyc",
+        "pl.uczyc-sie",
+        "pl.cwiczyc",
+        "pl.budzic-sie",
+        "pl.cieszyc-sie",
+        "pl.martwic-sie",
+        "pl.przyjaznic-sie",
+        "pl.lubic-sie",
+        "pl.zyczyc",
+        "pl.smazyc",
+        "pl.otworzyc",
+        "pl.konczyc",
+        "pl.spac",
+        "pl.wolec",
+        "pl.chciec",
+        "pl.lezec",
+        "pl.dusic",
+        "pl.wedzic"
+      ],
+      "summaryRu": "Spanie: śpię, śpisz, śpią; chcieć: chcę, chcesz, chcą; woleć: wolę, wolisz, wolą; leżeć: leżę, leżysz, leżą. Возвратная частица się не изменяется.\n\nВ этой группе ja имеет окончание -ę, а ty — -isz или -ysz: mówię → mówisz, słyszę → słyszysz. У формы для on, ona, ono — -i или -y: mówi, słyszy.\n\nУ частотных неправильных глаголов запоминай формы вместе с инфинитивом: iść → idę, jechać → jadę, chcieć → chcę, móc → mogę. У совершенного wziąć форма wezmę обозначает будущее.\n\nSię пишется отдельно. Оно часто стоит перед глаголом (Często się uczę) или после него (Uczę się polskiego). Его обычно не ставят первым в предложении.",
+      "summaryPl": null,
+      "examples": [
+        {
+          "pl": "mówię, mówisz, mówi, mówimy, mówicie, mówią",
+          "gloss": "mówić"
+        },
+        {
+          "pl": "robię, robisz, robi…",
+          "gloss": "robić"
+        },
+        {
+          "pl": "iść: idę, idziesz / jechać: jadę, jedziesz",
+          "gloss": "идти пешком / ехать"
+        },
+        {
+          "pl": "móc: mogę, możesz, może, mogą",
+          "gloss": "мочь"
+        },
+        {
+          "pl": "Uczę się polskiego.",
+          "gloss": "Я учу польский"
+        },
+        {
+          "pl": "Jak się nazywasz? / Nazywam się Anna.",
+          "gloss": "позиция się меняется"
+        }
+      ],
+      "expectedOutcome": "Настоящее время глаголов на -eć/-yć; формы ja/oni; особые формы spać, chcieć, woleć, leżeć; возвратность."
+    },
+    {
+      "dayNumber": 1007,
+      "title": "Biernik liczby pojedynczej",
+      "themeRu": "Biernik liczby pojedynczej",
+      "ruleIds": [
+        "pl.gram.c-acc",
+        "pl.gram.animacy",
+        "pl.gram.k-adj-agreement"
+      ],
+      "lexemeIds": [
+        "pl.pizza",
+        "pl.gazeta",
+        "pl.muzyka",
+        "pl.sukienka",
+        "pl.kot",
+        "pl.sok-jablkowy",
+        "pl.piwo",
+        "pl.banan",
+        "pl.chlopak",
+        "pl.ty"
+      ],
+      "summaryRu": "Мужские одушевлённые: widzę małego psa; неодушевлённые: mam nowy telefon. Женский: kupuję czerwoną sukienkę. Мужские названия лиц на -a: widzę dobrego kolegę.\n\nФормы винительного. Зависит от одушевлённости в ед. ч. и мужско-личности во мн. ч.\n\nУ существительных мужского рода в единственном числе винительный часто совпадает с родительным для одушевлённых (widzę psa) и с именительным для неодушевлённых (widzę stół). Некоторые неодушевлённые слова тоже принимают форму на -a.\n\nСогласование с существительным в роде, числе, падеже; мужско-личные формы мн. ч.",
+      "summaryPl": null,
+      "examples": [
+        {
+          "pl": "Widzę stół. / Widzę studenta.",
+          "gloss": "неживое = им., живое = род."
+        },
+        {
+          "pl": "Widzę studentów. / Widzę stoły.",
+          "gloss": "мн. ч.: муж.-личн. = род."
+        },
+        {
+          "pl": "student, pies — żywotne → biernik = dopełniacz",
+          "gloss": "widzę studenta, psa"
+        },
+        {
+          "pl": "stół, zeszyt — nieżywotne → biernik = mianownik",
+          "gloss": "widzę stół, zeszyt"
+        },
+        {
+          "pl": "chory, chora, chore / polski, lekki, długi",
+          "gloss": "на -y и на -i"
+        },
+        {
+          "pl": "dobrzy studenci ≠ dobre studentki",
+          "gloss": "мужско-личная форма мн. ч."
+        }
+      ],
+      "expectedOutcome": "Винительный падеж единственного числа существительных и прилагательных: мужской одушевлённый/неодушевлённый, женский, средний; личные местоимения."
+    },
+    {
+      "dayNumber": 1008,
+      "title": "Biernik: ubrania i zaimki",
+      "themeRu": "Biernik: ubrania i zaimki",
+      "ruleIds": [
+        "pl.gram.c-acc",
+        "pl.gram.p-demonstrative",
+        "pl.gram.p-possessive",
+        "pl.gram.p-interrogative"
+      ],
+      "lexemeIds": [
+        "pl.akcesoria",
+        "pl.nosic",
+        "pl.ubierac-sie",
+        "pl.pierscionek",
+        "pl.lancuszek",
+        "pl.naszyjnik",
+        "pl.krzyzyk",
+        "pl.wisiorek",
+        "pl.zawieszka",
+        "pl.zegarek",
+        "pl.tkanina",
+        "pl.bawelniany",
+        "pl.lniany",
+        "pl.skorzany",
+        "pl.welniany",
+        "pl.dzinsowy",
+        "pl.jedwabny",
+        "pl.ubrania-damskie",
+        "pl.ubrania-meskie",
+        "pl.dlugi",
+        "pl.krotki",
+        "pl.cienki",
+        "pl.gruby",
+        "pl.szeroki",
+        "pl.waski",
+        "pl.rekaw",
+        "pl.guzik",
+        "pl.jasnoniebieski",
+        "pl.granatowy",
+        "pl.na-ramiaczkach",
+        "pl.spodnica",
+        "pl.dzinsy",
+        "pl.bluza",
+        "pl.sukienka",
+        "pl.koszulka",
+        "pl.plaszcz",
+        "pl.spodnie",
+        "pl.sweter",
+        "pl.zakiet",
+        "pl.bluzka",
+        "pl.kurtka",
+        "pl.szorty",
+        "pl.czapka",
+        "pl.skarpeta",
+        "pl.okulary",
+        "pl.kolczyk",
+        "pl.torebka",
+        "pl.szalik",
+        "pl.rajstopy",
+        "pl.rekawiczka"
+      ],
+      "summaryRu": "С указательным местоимением: tę kurtkę, ten płaszcz. Притяжательное: moją sukienkę, mojego psa, mój telefon, moje dziecko. Jego, jej, ich не склоняются.\n\nФормы винительного. Зависит от одушевлённости в ед. ч. и мужско-личности во мн. ч.\n\nTen, ta, to согласуются с существительным: ten film, ta książka, to okno. При смене падежа меняется и местоимение: ten film → o tym filmie. В конструкции X to Y слово to связывает две части.\n\nMój, twój, nasz и подобные слова согласуются с тем, чем владеют: mój telefon, moja książka, moje okno. Swój указывает на принадлежность подлежащему: Anna czyta swoją książkę.\n\nKto спрашивает о человеке, co — о предмете, czyj — о владельце. Jaki спрашивает о качестве или типе, który — о выборе из известных вариантов. Форму определяет падеж: Kto przyszedł? O kim mówisz?",
+      "summaryPl": null,
+      "examples": [
+        {
+          "pl": "Widzę stół. / Widzę studenta.",
+          "gloss": "неживое = им., живое = род."
+        },
+        {
+          "pl": "Widzę studentów. / Widzę stoły.",
+          "gloss": "мн. ч.: муж.-личн. = род."
+        },
+        {
+          "pl": "ten stół, ta książka, to okno",
+          "gloss": "этот, эта, это"
+        },
+        {
+          "pl": "Warszawa to stolica Polski.",
+          "gloss": "to как связка"
+        },
+        {
+          "pl": "mój dom, moja książka, moje okno",
+          "gloss": "согласование по роду"
+        },
+        {
+          "pl": "Zabrał swoją torbę.",
+          "gloss": "swój — как русское «свой»"
+        },
+        {
+          "pl": "O czym lubisz rozmawiać?",
+          "gloss": "о чём"
+        },
+        {
+          "pl": "Jakiej zupy nie lubisz?",
+          "gloss": "какой суп — род. при отрицании"
+        }
+      ],
+      "expectedOutcome": "Повтор винительного; вопросительные jaki/jaka/jakie, указательные ten/ta/to, притяжательные местоимения, согласование; одежда, ткани, аксессуары."
+    },
+    {
+      "dayNumber": 1009,
+      "title": "Zaimki osobowe w bierniku",
+      "themeRu": "Zaimki osobowe w bierniku",
+      "ruleIds": [
+        "pl.gram.p-personal",
+        "pl.gram.c-acc",
+        "pl.gram.c-acc-prepositions"
+      ],
+      "lexemeIds": [
+        "pl.trzymac",
+        "pl.czekac-na",
+        "pl.martwic-sie-o",
+        "pl.zaprosic",
+        "pl.spotykac",
+        "pl.badania-krwi",
+        "pl.umowa",
+        "pl.odebrac",
+        "pl.patrzec-na",
+        "pl.zwierze"
+      ],
+      "summaryRu": "После предлога употребляй n-формы третьего лица: na niego, na nią, na nich, na nie. Без предлога: widzę go, ją, je, ich. Краткие формы (cię, go) без ударения; ciebie/jego при противопоставлении.\n\nЛичные местоимения меняются по падежам: ja → mnie/mi, on → jego/go. В обычном безударном положении часто нужна краткая форма (Daj mi), после предлога — полная (dla mnie, dla niego).\n\nФормы винительного. Зависит от одушевлённости в ед. ч. и мужско-личности во мн. ч.\n\nПадеж после предлога зависит от значения. Сравни: Jadę na pocztę — направление, Jestem na poczcie — место. В значении длительности употребляется винительный после przez: przez godzinę.",
+      "summaryPl": null,
+      "examples": [
+        {
+          "pl": "mnie / mi, jego / go, jemu / mu",
+          "gloss": "полная и краткая формы"
+        },
+        {
+          "pl": "Daj mi to. / Mnie to daj.",
+          "gloss": "краткая нейтральна, полная под ударением"
+        },
+        {
+          "pl": "Widzę stół. / Widzę studenta.",
+          "gloss": "неживое = им., живое = род."
+        },
+        {
+          "pl": "Widzę studentów. / Widzę stoły.",
+          "gloss": "мн. ч.: муж.-личн. = род."
+        },
+        {
+          "pl": "Zapraszam was na kolację.",
+          "gloss": "приглашаю на ужин"
+        },
+        {
+          "pl": "Czekam na autobus.",
+          "gloss": "жду автобус — в русском без предлога!"
+        }
+      ],
+      "expectedOutcome": "Винительные личные местоимения, полные и краткие, формы с n- после предлогов, управление na/o; преобразование объекта в местоимение."
+    },
+    {
+      "dayNumber": 1010,
+      "title": "Codzienność: czasowniki na -ować",
+      "themeRu": "Codzienność: czasowniki na -ować",
+      "ruleIds": [
+        "pl.gram.v-present-1",
+        "pl.gram.v-present-irregular",
+        "pl.gram.p-indefinite-negative"
+      ],
+      "lexemeIds": [
+        "pl.cos",
+        "pl.ktos",
+        "pl.gdzies",
+        "pl.jakos",
+        "pl.podrozowac",
+        "pl.pracowac",
+        "pl.malowac",
+        "pl.dziekowac",
+        "pl.budowac",
+        "pl.calowac",
+        "pl.zatrzymywac",
+        "pl.wykonywac",
+        "pl.opisywac",
+        "pl.oszukiwac",
+        "pl.obiecywac",
+        "pl.podsluchiwac",
+        "pl.przygotowywac",
+        "pl.poszukiwac",
+        "pl.oczekiwac",
+        "pl.dostawac",
+        "pl.myc",
+        "pl.psuc",
+        "pl.czuc",
+        "pl.pic",
+        "pl.zyc",
+        "pl.pluc",
+        "pl.szyc",
+        "pl.bic",
+        "pl.zeszly",
+        "pl.czarnogora",
+        "pl.wigilia-zakladowa",
+        "pl.archiwizowac",
+        "pl.wspolpracowac",
+        "pl.obecnie",
+        "pl.blad",
+        "pl.esej",
+        "pl.rowniez",
+        "pl.ostatecznie",
+        "pl.marynarka",
+        "pl.postanowic"
+      ],
+      "summaryRu": "-ować/-ywać/-iwać часто дают -uję/-ujesz: pracuję, przygotowuję; не все глаголы следуют этому типу. Myć: myję, myjesz; pić: piję, pijesz; żyć: żyję. Coś — что-то, ktoś — кто-то.\n\nВ этой группе формы для ja и ty оканчиваются на -ę и -esz: piszę, piszesz. Проверяй основу по обеим формам: у nieść, например, niosę и niesiesz.\n\nУ частотных неправильных глаголов запоминай формы вместе с инфинитивом: iść → idę, jechać → jadę, chcieć → chcę, móc → mogę. У совершенного wziąć форма wezmę обозначает будущее.\n\nKtoś и coś означают «кто-то» и «что-то». С отрицательными nikt и nic глагол тоже получает nie: Nikt nie przyszedł. Nic nie widzę.",
+      "summaryPl": null,
+      "examples": [
+        {
+          "pl": "idę, idziesz, idzie, idziemy, idziecie, idą",
+          "gloss": "iść"
+        },
+        {
+          "pl": "piszę, piszesz, pisze…",
+          "gloss": "pisać — чередование s→sz"
+        },
+        {
+          "pl": "iść: idę, idziesz / jechać: jadę, jedziesz",
+          "gloss": "идти пешком / ехать"
+        },
+        {
+          "pl": "móc: mogę, możesz, może, mogą",
+          "gloss": "мочь"
+        },
+        {
+          "pl": "Nikt nie przyszedł.",
+          "gloss": "никто не пришёл — двойное отрицание как в русском"
+        },
+        {
+          "pl": "Niczym się nie interesujesz.",
+          "gloss": "ничем не интересуешься"
+        }
+      ],
+      "expectedOutcome": "Повседневные действия; спряжение -ować/-ywać/-iwać, тип -uję/-ujesz; глаголы myć/pić/żyć/czuć; неопределённые местоимения."
+    },
+    {
+      "dayNumber": 1011,
+      "title": "Czas przeszły — wprowadzenie",
+      "themeRu": "Czas przeszły — wprowadzenie",
+      "ruleIds": [
+        "pl.gram.v-past-sg",
+        "pl.gram.c-acc",
+        "pl.gram.c-instr"
+      ],
+      "lexemeIds": [
+        "pl.dzisiaj",
+        "pl.wczoraj",
+        "pl.przedwczoraj",
+        "pl.tydzien-temu",
+        "pl.miesiac-temu",
+        "pl.w-zeszlym-tygodniu",
+        "pl.codziennie",
+        "pl.co-tydzien",
+        "pl.podroz",
+        "pl.odwiedzac",
+        "pl.zamek",
+        "pl.kosciol",
+        "pl.denerwowac",
+        "pl.odkurzac",
+        "pl.walizka",
+        "pl.dawniej",
+        "pl.kiedys",
+        "pl.wczesniej",
+        "pl.ostatnio",
+        "pl.niedawno",
+        "pl.kilka-dni-temu",
+        "pl.rok-temu",
+        "pl.dlugo",
+        "pl.krotko",
+        "pl.potem",
+        "pl.pozniej",
+        "pl.nagle",
+        "pl.najpierw",
+        "pl.na-poczatku",
+        "pl.w-koncu",
+        "pl.juz",
+        "pl.jeszcze-nie",
+        "pl.dawno-temu",
+        "pl.od-dawna",
+        "pl.przedtem",
+        "pl.tamtego-dnia",
+        "pl.pewnego-dnia",
+        "pl.w-tamtym-roku",
+        "pl.w-tamtym-miesiacu",
+        "pl.wczoraj-wieczorem",
+        "pl.wczoraj-rano",
+        "pl.wczoraj-po-poludniu",
+        "pl.przed-chwila",
+        "pl.przez-dlugi-czas",
+        "pl.od-razu",
+        "pl.zaraz-potem",
+        "pl.po-chwili"
+      ],
+      "summaryRu": "Для мужчины: byłem, robiłem, piłem; для женщины: byłam, robiłam, piłam. Wczoraj, w zeszłym tygodniu, miesiąc temu помогают обозначить прошлое.\n\nОснова + родовое окончание + личное окончание: -łem/-łam, -łeś/-łaś, -ł/-ła/-ło.\n\nФормы винительного. Зависит от одушевлённости в ед. ч. и мужско-личности во мн. ч.\n\nТворительный употребляется, например, после być с названием профессии, после z в значении «с кем» и для средства передвижения: jestem lekarzem, z koleżanką, jadę autobusem. Согласуй связанные с существительным слова с его формой.",
+      "summaryPl": null,
+      "examples": [
+        {
+          "pl": "czytałem / czytałam",
+          "gloss": "я читал / я читала"
+        },
+        {
+          "pl": "czytałeś / czytałaś",
+          "gloss": "ты читал / ты читала"
+        },
+        {
+          "pl": "Widzę stół. / Widzę studenta.",
+          "gloss": "неживое = им., живое = род."
+        },
+        {
+          "pl": "Widzę studentów. / Widzę stoły.",
+          "gloss": "мн. ч.: муж.-личн. = род."
+        },
+        {
+          "pl": "studentem, studentką, dzieckiem / studentami",
+          "gloss": "ед. -em/-ą, мн. -ami"
+        },
+        {
+          "pl": "Piotr jest przystojnym mężczyzną.",
+          "gloss": "именная часть сказуемого"
+        }
+      ],
+      "expectedOutcome": "Повтор винительного и творительного; введение в прошедшее время; слова-маркеры времени; глагол być в прошедшем, путешествия."
+    },
+    {
+      "dayNumber": 1012,
+      "title": "Czas przeszły — formy nieregularne",
+      "themeRu": "Czas przeszły — formy nieregularne",
+      "ruleIds": [
+        "pl.gram.v-past-sg",
+        "pl.gram.v-past-pl",
+        "pl.gram.masc-personal",
+        "pl.gram.c-instr"
+      ],
+      "lexemeIds": [
+        "pl.rodzaj-meskoosobowy",
+        "pl.rodzaj-niemeskoosobowy",
+        "pl.czytac",
+        "pl.miec",
+        "pl.jesc",
+        "pl.chciec",
+        "pl.isc",
+        "pl.gotowac",
+        "pl.robic-pranie",
+        "pl.myc-naczynia",
+        "pl.odkurzac",
+        "pl.prasowac",
+        "pl.robic-zakupy",
+        "pl.sprzatac",
+        "pl.myc-samochod",
+        "pl.zwiedzac",
+        "pl.jezdzic",
+        "pl.pociag"
+      ],
+      "summaryRu": "Нерегулярные основы: miałem/mieliśmy, jadłem/jedliśmy, szedłem/szliśmy; женские формы miałam, jadłam, szłam. Для группы one: miały, jadły, szły; для oni: mieli, jedli, szli.\n\nОснова + родовое окончание + личное окончание: -łem/-łam, -łeś/-łaś, -ł/-ła/-ło.\n\nДля группы мужчин или смешанной группы используются формы на -li: przyszli, przyszliśmy. Для группы женщин, животных или предметов — на -ły: przyszły, przyszłyśmy.\n\nВо множественном числе для мужчин и смешанных групп людей используется мужско-личная форма: młodzi studenci przyszli. Для группы женщин, животных и предметов используются другие формы: młode studentki przyszły.\n\nТворительный употребляется, например, после być с названием профессии, после z в значении «с кем» и для средства передвижения: jestem lekarzem, z koleżanką, jadę autobusem. Согласуй связанные с существительным слова с его формой.",
+      "summaryPl": null,
+      "examples": [
+        {
+          "pl": "czytałem / czytałam",
+          "gloss": "я читал / я читала"
+        },
+        {
+          "pl": "czytałeś / czytałaś",
+          "gloss": "ты читал / ты читала"
+        },
+        {
+          "pl": "czytaliśmy (męskoosobowe) / czytałyśmy",
+          "gloss": "мы читали — две разные формы"
+        },
+        {
+          "pl": "Studenci poszli. / Studentki poszły.",
+          "gloss": "та же пара"
+        },
+        {
+          "pl": "panowie, studenci (męskoosobowe)",
+          "gloss": "группа, где есть хоть один мужчина"
+        },
+        {
+          "pl": "stoły, studentki (niemęskoosobowe)",
+          "gloss": "всё остальное"
+        },
+        {
+          "pl": "studentem, studentką, dzieckiem / studentami",
+          "gloss": "ед. -em/-ą, мн. -ami"
+        },
+        {
+          "pl": "Piotr jest przystojnym mężczyzną.",
+          "gloss": "именная часть сказуемого"
+        }
+      ],
+      "expectedOutcome": "Прошедшее время по лицу и роду, męskoosobowy/niemęskoosobowy; mieć, jeść, chcieć, iść; транспорт с творительным; домашние обязанности."
+    },
+    {
+      "dayNumber": 1013,
+      "title": "Powtórka: biernik, narzędnik i przeszłość",
+      "themeRu": "Powtórka: biernik, narzędnik i przeszłość",
+      "ruleIds": [
+        "pl.gram.c-instr",
+        "pl.gram.c-acc",
+        "pl.gram.p-personal",
+        "pl.gram.v-past-sg"
+      ],
+      "lexemeIds": [
+        "pl.znany-aktor",
+        "pl.ladna-dziewczyna",
+        "pl.kino",
+        "pl.widziec",
+        "pl.byc"
+      ],
+      "summaryRu": "Сравни: widziałem lekarza → widziałem go; rozmawiałem z lekarzem → rozmawiałem z nim. Падеж местоимения зависит от глагола и предлога, не от времени.\n\nТворительный употребляется, например, после być с названием профессии, после z в значении «с кем» и для средства передвижения: jestem lekarzem, z koleżanką, jadę autobusem. Согласуй связанные с существительным слова с его формой.\n\nФормы винительного. Зависит от одушевлённости в ед. ч. и мужско-личности во мн. ч.\n\nЛичные местоимения меняются по падежам: ja → mnie/mi, on → jego/go. В обычном безударном положении часто нужна краткая форма (Daj mi), после предлога — полная (dla mnie, dla niego).\n\nОснова + родовое окончание + личное окончание: -łem/-łam, -łeś/-łaś, -ł/-ła/-ło.",
+      "summaryPl": null,
+      "examples": [
+        {
+          "pl": "studentem, studentką, dzieckiem / studentami",
+          "gloss": "ед. -em/-ą, мн. -ami"
+        },
+        {
+          "pl": "Piotr jest przystojnym mężczyzną.",
+          "gloss": "именная часть сказуемого"
+        },
+        {
+          "pl": "Widzę stół. / Widzę studenta.",
+          "gloss": "неживое = им., живое = род."
+        },
+        {
+          "pl": "Widzę studentów. / Widzę stoły.",
+          "gloss": "мн. ч.: муж.-личн. = род."
+        },
+        {
+          "pl": "mnie / mi, jego / go, jemu / mu",
+          "gloss": "полная и краткая формы"
+        },
+        {
+          "pl": "Daj mi to. / Mnie to daj.",
+          "gloss": "краткая нейтральна, полная под ударением"
+        },
+        {
+          "pl": "czytałem / czytałam",
+          "gloss": "я читал / я читала"
+        },
+        {
+          "pl": "czytałeś / czytałaś",
+          "gloss": "ты читал / ты читала"
+        }
+      ],
+      "expectedOutcome": "Творительный и винительный, личные местоимения, формы прошедшего и употребление падежей в предложениях."
+    },
+    {
+      "dayNumber": 1014,
+      "title": "Rodzina i trzy przypadki",
+      "themeRu": "Rodzina i trzy przypadki",
+      "ruleIds": [
+        "pl.gram.p-possessive",
+        "pl.gram.c-nom",
+        "pl.gram.c-acc",
+        "pl.gram.c-instr",
+        "pl.gram.v-past-sg"
+      ],
+      "lexemeIds": [
+        "pl.mama",
+        "pl.tata",
+        "pl.brat",
+        "pl.babcia",
+        "pl.rodzina",
+        "pl.dziecko",
+        "pl.rodzice",
+        "pl.zyczyc",
+        "pl.zle",
+        "pl.klocic",
+        "pl.przyjaznic-sie",
+        "pl.musiec",
+        "pl.golic-sie",
+        "pl.smierdziec",
+        "pl.potrafic",
+        "pl.bawic-sie",
+        "pl.dzielic",
+        "pl.gasic",
+        "pl.lowic",
+        "pl.szumiec",
+        "pl.trafic",
+        "pl.winic",
+        "pl.martwic",
+        "pl.nosic",
+        "pl.wlasnie",
+        "pl.wedlug-mnie",
+        "pl.zbyt",
+        "pl.wedlug",
+        "pl.zazwyczaj",
+        "pl.wjechac",
+        "pl.odwiezc",
+        "pl.wujek",
+        "pl.wszyscy"
+      ],
+      "summaryRu": "Притяжательное согласуется с предметом, а не с владельцем: mój brat, moja siostra, moje dziecko. Его и её — jego, jej. Сравни: to moja siostra, jest lekarką, widzę moją siostrę.\n\nMój, twój, nasz и подобные слова согласуются с тем, чем владеют: mój telefon, moja książka, moje okno. Swój указывает на принадлежность подлежащему: Anna czyta swoją książkę.\n\nИменительный отвечает на «кто? что?» и обычно обозначает подлежащее: Siostra czeka. Он также используется в конструкции X to Y: Warszawa to stolica Polski.\n\nФормы винительного. Зависит от одушевлённости в ед. ч. и мужско-личности во мн. ч.\n\nТворительный употребляется, например, после być с названием профессии, после z в значении «с кем» и для средства передвижения: jestem lekarzem, z koleżanką, jadę autobusem. Согласуй связанные с существительным слова с его формой.\n\nОснова + родовое окончание + личное окончание: -łem/-łam, -łeś/-łaś, -ł/-ła/-ło.",
+      "summaryPl": null,
+      "examples": [
+        {
+          "pl": "mój dom, moja książka, moje okno",
+          "gloss": "согласование по роду"
+        },
+        {
+          "pl": "Zabrał swoją torbę.",
+          "gloss": "swój — как русское «свой»"
+        },
+        {
+          "pl": "Poeci dyskutują o poezji.",
+          "gloss": "подлежащее"
+        },
+        {
+          "pl": "Ci pracowici studenci to Niemcy.",
+          "gloss": "сказуемое с «to»"
+        },
+        {
+          "pl": "Widzę stół. / Widzę studenta.",
+          "gloss": "неживое = им., живое = род."
+        },
+        {
+          "pl": "Widzę studentów. / Widzę stoły.",
+          "gloss": "мн. ч.: муж.-личн. = род."
+        },
+        {
+          "pl": "studentem, studentką, dzieckiem / studentami",
+          "gloss": "ед. -em/-ą, мн. -ami"
+        },
+        {
+          "pl": "Piotr jest przystojnym mężczyzną.",
+          "gloss": "именная часть сказуемого"
+        }
+      ],
+      "expectedOutcome": "Семья, отношения, три падежа mianownik/narzędnik/biernik, числительные, прошлое и детство."
+    },
+    {
+      "dayNumber": 1015,
+      "title": "Ubrania, rozmiary i zakupy",
+      "themeRu": "Ubrania, rozmiary i zakupy",
+      "ruleIds": [
+        "pl.gram.c-acc",
+        "pl.gram.c-acc-prepositions",
+        "pl.gram.k-adj-agreement",
+        "pl.gram.v-reflexive",
+        "pl.gram.number"
+      ],
+      "lexemeIds": [
+        "pl.ubierac-sie",
+        "pl.dres",
+        "pl.but",
+        "pl.za-duzy",
+        "pl.zbyt-duzy",
+        "pl.kurtka",
+        "pl.spodnie",
+        "pl.w-kwiatki",
+        "pl.w-kropki",
+        "pl.w-paski",
+        "pl.w-kratke",
+        "pl.wzor",
+        "pl.szpilki",
+        "pl.jedwabna-apaszka",
+        "pl.nakladac",
+        "pl.ksiegowa"
+      ],
+      "summaryRu": "Ubieram się w czarny dres (w + biernik). Buty są za małe / zbyt małe. Размер и цвет согласуем с предметом одежды.\n\nФормы винительного. Зависит от одушевлённости в ед. ч. и мужско-личности во мн. ч.\n\nПадеж после предлога зависит от значения. Сравни: Jadę na pocztę — направление, Jestem na poczcie — место. В значении длительности употребляется винительный после przez: przez godzinę.\n\nСогласование с существительным в роде, числе, падеже; мужско-личные формы мн. ч.\n\nSię пишется отдельно. Оно часто стоит перед глаголом (Często się uczę) или после него (Uczę się polskiego). Его обычно не ставят первым в предложении.\n\nВо множественном числе меняется окончание, а иногда и основа: książka → książki, stół → stoły. У названий мужчин встречается чередование согласных: student → studenci. Запоминай форму множественного числа вместе со словом.",
+      "summaryPl": null,
+      "examples": [
+        {
+          "pl": "Widzę stół. / Widzę studenta.",
+          "gloss": "неживое = им., живое = род."
+        },
+        {
+          "pl": "Widzę studentów. / Widzę stoły.",
+          "gloss": "мн. ч.: муж.-личн. = род."
+        },
+        {
+          "pl": "Zapraszam was na kolację.",
+          "gloss": "приглашаю на ужин"
+        },
+        {
+          "pl": "Czekam na autobus.",
+          "gloss": "жду автобус — в русском без предлога!"
+        },
+        {
+          "pl": "chory, chora, chore / polski, lekki, długi",
+          "gloss": "на -y и на -i"
+        },
+        {
+          "pl": "dobrzy studenci ≠ dobre studentki",
+          "gloss": "мужско-личная форма мн. ч."
+        },
+        {
+          "pl": "Uczę się polskiego.",
+          "gloss": "Я учу польский"
+        },
+        {
+          "pl": "Jak się nazywasz? / Nazywam się Anna.",
+          "gloss": "позиция się меняется"
+        }
+      ],
+      "expectedOutcome": "Одежда, покупки, размер/цвет, возвратный ubierać się, w + biernik, множественное число и числительные; za/zbyt."
+    },
+    {
+      "dayNumber": 1016,
+      "title": "Daty i liczebniki porządkowe",
+      "themeRu": "Daty i liczebniki porządkowe",
+      "ruleIds": [
+        "pl.gram.n-ordinal",
+        "pl.gram.n-date-time"
+      ],
+      "lexemeIds": [
+        "pl.wczoraj",
+        "pl.przedwczoraj",
+        "pl.dzisiaj",
+        "pl.jutro",
+        "pl.pojutrze",
+        "pl.ostatni",
+        "pl.tydzien",
+        "pl.poniedzialek",
+        "pl.wtorek",
+        "pl.sroda",
+        "pl.czwartek",
+        "pl.piatek",
+        "pl.sobota",
+        "pl.niedziela",
+        "pl.styczen",
+        "pl.luty",
+        "pl.marzec",
+        "pl.kwiecien",
+        "pl.maj",
+        "pl.czerwiec",
+        "pl.lipiec",
+        "pl.sierpien",
+        "pl.wrzesien",
+        "pl.pazdziernik",
+        "pl.listopad",
+        "pl.grudzien",
+        "pl.w-tym-roku",
+        "pl.w-zeszlym-roku",
+        "pl.w-przyszlym-roku",
+        "pl.w-tym-miesiacu",
+        "pl.w-zeszlym-miesiacu",
+        "pl.w-przyszlym-miesiacu",
+        "pl.w-tym-tygodniu",
+        "pl.w-zeszlym-tygodniu",
+        "pl.w-przyszlym-tygodniu"
+      ],
+      "summaryRu": "Dzisiaj jest dwunasty lutego (mianownik); spotykamy się czternastego marca (dopełniacz). После числительного дня название месяца в родительном: stycznia, lutego, marca.\n\npierwszy, drugi… dwunasty, dwudziesty, pięćdziesiąty. Склоняются как прилагательные.\n\nВ дате день часто выражается порядковым в родительном: Spotkamy się piątego maja. Для времени события используется o с предложным: Spotkamy się o piątej.",
+      "summaryPl": null,
+      "examples": [
+        {
+          "pl": "na pierwszym piętrze",
+          "gloss": "на первом этаже"
+        },
+        {
+          "pl": "dwudziesty, pięćdziesiąty",
+          "gloss": "из официального перечня"
+        },
+        {
+          "pl": "trzeciego maja, dwudziestego pierwszego lipca",
+          "gloss": "дата — род. падеж"
+        },
+        {
+          "pl": "o której godzinie? — o ósmej trzydzieści",
+          "gloss": "время"
+        }
+      ],
+      "expectedOutcome": "Дни недели, месяцы, порядковые числительные и согласование; дата как ответ на który? и когда? — którego?; дни относительно сегодня."
+    },
+    {
+      "dayNumber": 1017,
+      "title": "Godziny i zegar",
+      "themeRu": "Godziny i zegar",
+      "ruleIds": [
+        "pl.gram.n-date-time",
+        "pl.gram.n-ordinal"
+      ],
+      "lexemeIds": [
+        "pl.klepsydra",
+        "pl.zegar",
+        "pl.zegarek",
+        "pl.zegar-sloneczny",
+        "pl.godzina",
+        "pl.minuta",
+        "pl.zaczynac-prace"
+      ],
+      "summaryRu": "Która jest godzina? Jest ósma piętnaście. O której godzinie? O dziewiątej trzydzieści. Часы — порядковые в женском роде; минуты — количественные.\n\nВ дате день часто выражается порядковым в родительном: Spotkamy się piątego maja. Для времени события используется o с предложным: Spotkamy się o piątej.\n\npierwszy, drugi… dwunasty, dwudziesty, pięćdziesiąty. Склоняются как прилагательные.",
+      "summaryPl": null,
+      "examples": [
+        {
+          "pl": "trzeciego maja, dwudziestego pierwszego lipca",
+          "gloss": "дата — род. падеж"
+        },
+        {
+          "pl": "o której godzinie? — o ósmej trzydzieści",
+          "gloss": "время"
+        },
+        {
+          "pl": "na pierwszym piętrze",
+          "gloss": "на первом этаже"
+        },
+        {
+          "pl": "dwudziesty, pięćdziesiąty",
+          "gloss": "из официального перечня"
+        }
+      ],
+      "expectedOutcome": "Время на часах: która jest godzina? / o której godzinie?; порядковые числа для часов и количественные для минут; повтор дат."
+    },
+    {
+      "dayNumber": 1018,
+      "title": "Dopełniacz po przeczeniu",
+      "themeRu": "Dopełniacz po przeczeniu",
+      "ruleIds": [
+        "pl.gram.c-gen-negation",
+        "pl.gram.c-gen",
+        "pl.gram.c-acc"
+      ],
+      "lexemeIds": [
+        "pl.surowy",
+        "pl.kolorowy",
+        "pl.warzywny",
+        "pl.owocowy",
+        "pl.mielony",
+        "pl.tlusty",
+        "pl.reszta",
+        "pl.smak",
+        "pl.wafelek",
+        "pl.nabial",
+        "pl.pieczywo",
+        "pl.alkohol",
+        "pl.slodycze",
+        "pl.zimny",
+        "pl.paleczka",
+        "pl.szklanka",
+        "pl.widelec",
+        "pl.dzbanek",
+        "pl.miska",
+        "pl.garnek",
+        "pl.rondelek",
+        "pl.lyzka",
+        "pl.noz",
+        "pl.talerz",
+        "pl.filizanka",
+        "pl.patelnia",
+        "pl.kwasny",
+        "pl.slony",
+        "pl.gorzki",
+        "pl.twardy",
+        "pl.slodki",
+        "pl.lagodny",
+        "pl.ostry",
+        "pl.chrupiacy",
+        "pl.duzo",
+        "pl.malo",
+        "pl.troche",
+        "pl.sporo",
+        "pl.za-duzo",
+        "pl.pare",
+        "pl.kilka",
+        "pl.kilkanascie",
+        "pl.kilkadziesiat",
+        "pl.kilkaset",
+        "pl.butelka",
+        "pl.paczka",
+        "pl.karton",
+        "pl.puszka",
+        "pl.sloik",
+        "pl.torebka",
+        "pl.opakowanie",
+        "pl.kostka",
+        "pl.tubka",
+        "pl.worek",
+        "pl.kolacja"
+      ],
+      "summaryRu": "При отрицании прямого дополнения меняем biernik на dopełniacz: mam kawę → nie mam kawy. Мужские неодушевлённые окончания -a/-u запоминай со словом. Прилагательные: mocnej kawy, świeżego chleba, zimnego mleka.\n\nЕсли прямое дополнение при глаголе стоит в винительном, при отрицании того же глагола оно обычно переходит в родительный: Mam czas → Nie mam czasu. При nie ma тоже нужен родительный: Nie ma mleka.\n\nСамый употребительный косвенный падеж. Окончания ед. ч. -a/-u (м.р.) непредсказуемы.\n\nФормы винительного. Зависит от одушевлённости в ед. ч. и мужско-личности во мн. ч.",
+      "summaryPl": null,
+      "examples": [
+        {
+          "pl": "Mam czas. → Nie mam czasu.",
+          "gloss": "вин. → род."
+        },
+        {
+          "pl": "Studentki nie przeczytały tych artykułów.",
+          "gloss": "обязательно"
+        },
+        {
+          "pl": "stół → stołu, pies → psa, dom → domu",
+          "gloss": "-a или -u, надо запоминать"
+        },
+        {
+          "pl": "kobieta → kobiety, miłość → miłości",
+          "gloss": "ж. р."
+        },
+        {
+          "pl": "Widzę stół. / Widzę studenta.",
+          "gloss": "неживое = им., живое = род."
+        },
+        {
+          "pl": "Widzę studentów. / Widzę stoły.",
+          "gloss": "мн. ч.: муж.-личн. = род."
+        }
+      ],
+      "expectedOutcome": "Родительный падеж (kogo? czego?), отрицание прямого объекта, nie ma, разница biernik/dopełniacz; кухня, вкусы, предпочтения."
+    },
+    {
+      "dayNumber": 1019,
+      "title": "Powtórka: przypadki i zakupy",
+      "themeRu": "Powtórka: przypadki i zakupy",
+      "ruleIds": [
+        "pl.gram.c-gen",
+        "pl.gram.c-acc",
+        "pl.gram.c-gen-negation",
+        "pl.gram.v-government",
+        "pl.gram.n-date-time"
+      ],
+      "lexemeIds": [
+        "pl.plaszcz",
+        "pl.spodnie",
+        "pl.lyzka",
+        "pl.potrzebowac",
+        "pl.przedwczoraj",
+        "pl.sobota",
+        "pl.zloty"
+      ],
+      "summaryRu": "Potrzebować требует родительного и без отрицания: potrzebuję nowej kurtki. Nie mam czarnych spodni. Сравни с kupuję nową kurtkę.\n\nСамый употребительный косвенный падеж. Окончания ед. ч. -a/-u (м.р.) непредсказуемы.\n\nФормы винительного. Зависит от одушевлённости в ед. ч. и мужско-личности во мн. ч.\n\nЕсли прямое дополнение при глаголе стоит в винительном, при отрицании того же глагола оно обычно переходит в родительный: Mam czas → Nie mam czasu. При nie ma тоже нужен родительный: Nie ma mleka.\n\nПадеж зависит от конкретного глагола: szukać pracy (родительный), pomagać koledze (дательный), kierować zespołem (творительный). Запоминай глагол вместе с вопросом и примером.\n\nВ дате день часто выражается порядковым в родительном: Spotkamy się piątego maja. Для времени события используется o с предложным: Spotkamy się o piątej.",
+      "summaryPl": null,
+      "examples": [
+        {
+          "pl": "stół → stołu, pies → psa, dom → domu",
+          "gloss": "-a или -u, надо запоминать"
+        },
+        {
+          "pl": "kobieta → kobiety, miłość → miłości",
+          "gloss": "ж. р."
+        },
+        {
+          "pl": "Widzę stół. / Widzę studenta.",
+          "gloss": "неживое = им., живое = род."
+        },
+        {
+          "pl": "Widzę studentów. / Widzę stoły.",
+          "gloss": "мн. ч.: муж.-личн. = род."
+        },
+        {
+          "pl": "Mam czas. → Nie mam czasu.",
+          "gloss": "вин. → род."
+        },
+        {
+          "pl": "Studentki nie przeczytały tych artykułów.",
+          "gloss": "обязательно"
+        },
+        {
+          "pl": "szukać + dopełniacz: Szukam pracy.",
+          "gloss": "искать + вин. в русском → род. в польском"
+        },
+        {
+          "pl": "potrzebować + dopełniacz: Potrzebuję nowych butów.",
+          "gloss": "нуждаться"
+        }
+      ],
+      "expectedOutcome": "Повтор одежды, рода и падежей, наличие/отсутствие вещей, цены, дни, время; управление potrzebować."
+    },
+    {
+      "dayNumber": 1020,
+      "title": "Przyimki z dopełniaczem",
+      "themeRu": "Przyimki z dopełniaczem",
+      "ruleIds": [
+        "pl.gram.c-gen-prepositions",
+        "pl.gram.c-gen-verbs",
+        "pl.gram.p-personal"
+      ],
+      "lexemeIds": [
+        "pl.z-lewej-strony",
+        "pl.z-prawej-strony",
+        "pl.na-wprost",
+        "pl.naprzeciwko",
+        "pl.obok",
+        "pl.wzdluz",
+        "pl.wsrod",
+        "pl.niedaleko",
+        "pl.oprocz",
+        "pl.podczas",
+        "pl.zamiast",
+        "pl.wokol",
+        "pl.biurowiec",
+        "pl.biuro",
+        "pl.teatr",
+        "pl.piekarnia",
+        "pl.bank",
+        "pl.kino",
+        "pl.szpital",
+        "pl.kawiarnia",
+        "pl.dentysta",
+        "pl.dom",
+        "pl.sklep",
+        "pl.apteka",
+        "pl.fryzjer",
+        "pl.dworzec",
+        "pl.powodzenie",
+        "pl.szczescie",
+        "pl.zdrowie",
+        "pl.szukac",
+        "pl.potrzebowac",
+        "pl.unikac",
+        "pl.sluchac"
+      ],
+      "summaryRu": "Do apteki, z pracy, obok banku, bez cukru, dla kolegi, wzdłuż ulicy. Z может означать как «из» + родительный, так и «с» + творительный. Życzę ci zdrowia: кому? дательный, чего? родительный.\n\nПосле do, od, bez, dla, obok, według и oprócz нужен родительный: bez cukru, dla przyjaciela. С z проверь значение: z pracy («с работы») требует родительного, z kolegą («с коллегой») — творительного.\n\nГлаголы szukać, potrzebować, słuchać, używać, uczyć się и bać się требуют родительного: szukam nowej pracy, słucham muzyki. Поставь в этот падеж и существительное, и его определение.\n\nЛичные местоимения меняются по падежам: ja → mnie/mi, on → jego/go. В обычном безударном положении часто нужна краткая форма (Daj mi), после предлога — полная (dla mnie, dla niego).",
+      "summaryPl": null,
+      "examples": [
+        {
+          "pl": "Wracają z Krakowa do Warszawy.",
+          "gloss": "из… в…"
+        },
+        {
+          "pl": "Apteka jest obok szpitala. / Jestem bez pracy.",
+          "gloss": "рядом с / без"
+        },
+        {
+          "pl": "Szukam większego mieszkania.",
+          "gloss": "искать квартиру (вин. в русском)"
+        },
+        {
+          "pl": "Słucham muzyki.",
+          "gloss": "слушать музыку (вин. в русском)"
+        },
+        {
+          "pl": "mnie / mi, jego / go, jemu / mu",
+          "gloss": "полная и краткая формы"
+        },
+        {
+          "pl": "Daj mi to. / Mnie to daj.",
+          "gloss": "краткая нейтральна, полная под ударением"
+        }
+      ],
+      "expectedOutcome": "До/из места (do, z/ze), Расположение/ориентация, предлоги родительного od/bez/dla/oprócz/według/zamiast/wzdłuż; местоимения и глагольное управление; пожелания życzę."
+    },
+    {
+      "dayNumber": 1021,
+      "title": "Dopełniacz, zaimki i czas",
+      "themeRu": "Dopełniacz, zaimki i czas",
+      "ruleIds": [
+        "pl.gram.c-gen-verbs",
+        "pl.gram.c-gen-negation",
+        "pl.gram.p-personal",
+        "pl.gram.v-present-2",
+        "pl.gram.n-date-time"
+      ],
+      "lexemeIds": [
+        "pl.polka",
+        "pl.szukac",
+        "pl.potrzebowac",
+        "pl.uzywac",
+        "pl.unikac",
+        "pl.sluchac",
+        "pl.czas",
+        "pl.pomoc",
+        "pl.cukier",
+        "pl.automat-z-biletami",
+        "pl.odjezdzac",
+        "pl.komunikacja-miejska",
+        "pl.prosze-pokazac-bilet",
+        "pl.bilet-ulgowy",
+        "pl.czy-to-miejsce-jest-zajete",
+        "pl.opowiadajacy",
+        "pl.pazdziernik"
+      ],
+      "summaryRu": "Szukać, potrzebować, używać, słuchać, unikać требуют родительного: szukam telefonu, słucham muzyki. После предлога у третьего лица формы niego, niej, nich. Без предлога — go, jej, ich.\n\nГлаголы szukać, potrzebować, słuchać, używać, uczyć się и bać się требуют родительного: szukam nowej pracy, słucham muzyki. Поставь в этот падеж и существительное, и его определение.\n\nЕсли прямое дополнение при глаголе стоит в винительном, при отрицании того же глагола оно обычно переходит в родительный: Mam czas → Nie mam czasu. При nie ma тоже нужен родительный: Nie ma mleka.\n\nЛичные местоимения меняются по падежам: ja → mnie/mi, on → jego/go. В обычном безударном положении часто нужна краткая форма (Daj mi), после предлога — полная (dla mnie, dla niego).\n\nВ этой группе ja имеет окончание -ę, а ty — -isz или -ysz: mówię → mówisz, słyszę → słyszysz. У формы для on, ona, ono — -i или -y: mówi, słyszy.\n\nВ дате день часто выражается порядковым в родительном: Spotkamy się piątego maja. Для времени события используется o с предложным: Spotkamy się o piątej.",
+      "summaryPl": null,
+      "examples": [
+        {
+          "pl": "Szukam większego mieszkania.",
+          "gloss": "искать квартиру (вин. в русском)"
+        },
+        {
+          "pl": "Słucham muzyki.",
+          "gloss": "слушать музыку (вин. в русском)"
+        },
+        {
+          "pl": "Mam czas. → Nie mam czasu.",
+          "gloss": "вин. → род."
+        },
+        {
+          "pl": "Studentki nie przeczytały tych artykułów.",
+          "gloss": "обязательно"
+        },
+        {
+          "pl": "mnie / mi, jego / go, jemu / mu",
+          "gloss": "полная и краткая формы"
+        },
+        {
+          "pl": "Daj mi to. / Mnie to daj.",
+          "gloss": "краткая нейтральна, полная под ударением"
+        },
+        {
+          "pl": "mówię, mówisz, mówi, mówimy, mówicie, mówią",
+          "gloss": "mówić"
+        },
+        {
+          "pl": "robię, robisz, robi…",
+          "gloss": "robić"
+        }
+      ],
+      "expectedOutcome": "Родительный с отрицанием, личные местоимения, управление szukać/potrzebować/używać/słuchać/unikać, спряжение, часы, вокзал."
     }
   ]
 }

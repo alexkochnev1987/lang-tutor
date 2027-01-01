@@ -238,6 +238,4854 @@
           ]
         }
       ]
+    },
+    "1002": {
+      "gaps": [
+        {
+          "pl": "To ___ lekarz.",
+          "lemma": "dobry",
+          "answers": [
+            "dobry"
+          ],
+          "distractors": [
+            "dobra",
+            "dobre",
+            "dobrzy"
+          ],
+          "ruleId": "pl.gram.gender"
+        },
+        {
+          "pl": "Ten komputer jest ___.",
+          "lemma": "drogi",
+          "answers": [
+            "drogi"
+          ],
+          "distractors": [
+            "droga",
+            "drogie",
+            "drodzy"
+          ],
+          "ruleId": "pl.gram.k-adj-agreement"
+        },
+        {
+          "pl": "Tu stoją trzy ___.",
+          "lemma": "autobus",
+          "answers": [
+            "autobusy"
+          ],
+          "distractors": [
+            "autobusa",
+            "autobusów",
+            "autobusem"
+          ],
+          "ruleId": "pl.gram.number"
+        },
+        {
+          "pl": "Kupuję ___ jabłka (2).",
+          "lemma": "2",
+          "answers": [
+            "dwa"
+          ],
+          "distractors": [
+            "dwie",
+            "dwóch",
+            "dwoje"
+          ],
+          "ruleId": "pl.gram.n-cardinal-1-4"
+        },
+        {
+          "pl": "To ___ gąbka.",
+          "lemma": "nowy",
+          "answers": [
+            "nowa"
+          ],
+          "distractors": [
+            "nowy",
+            "nowe",
+            "nowi"
+          ],
+          "ruleId": "pl.gram.gender"
+        },
+        {
+          "pl": "Ta cena jest ___.",
+          "lemma": "niski",
+          "answers": [
+            "niska"
+          ],
+          "distractors": [
+            "niski",
+            "niskie",
+            "niscy"
+          ],
+          "ruleId": "pl.gram.k-adj-agreement"
+        },
+        {
+          "pl": "Na stole leżą cztery ___.",
+          "lemma": "telefon",
+          "answers": [
+            "telefony"
+          ],
+          "distractors": [
+            "telefonów",
+            "telefonem",
+            "telefonu"
+          ],
+          "ruleId": "pl.gram.number"
+        },
+        {
+          "pl": "Widzę ___ torebki (2).",
+          "lemma": "2",
+          "answers": [
+            "dwie"
+          ],
+          "distractors": [
+            "dwa",
+            "dwóch",
+            "dwoma"
+          ],
+          "ruleId": "pl.gram.n-cardinal-1-4"
+        },
+        {
+          "pl": "To ___ biuro.",
+          "lemma": "mały",
+          "answers": [
+            "małe"
+          ],
+          "distractors": [
+            "mała",
+            "mały",
+            "mali"
+          ],
+          "ruleId": "pl.gram.gender"
+        },
+        {
+          "pl": "To krzesło jest ___.",
+          "lemma": "wygodny",
+          "answers": [
+            "wygodne"
+          ],
+          "distractors": [
+            "wygodny",
+            "wygodna",
+            "wygodni"
+          ],
+          "ruleId": "pl.gram.k-adj-agreement"
+        },
+        {
+          "pl": "Mam dwa ___.",
+          "lemma": "słownik",
+          "answers": [
+            "słowniki"
+          ],
+          "distractors": [
+            "słownika",
+            "słowników",
+            "słownikiem"
+          ],
+          "ruleId": "pl.gram.number"
+        },
+        {
+          "pl": "Kupuję cztery ___.",
+          "lemma": "lampa",
+          "answers": [
+            "lampy"
+          ],
+          "distractors": [
+            "lamp",
+            "lampę",
+            "lampą"
+          ],
+          "ruleId": "pl.gram.n-cardinal-1-4"
+        },
+        {
+          "pl": "To ___ zdjęcie.",
+          "lemma": "ładny",
+          "answers": [
+            "ładne"
+          ],
+          "distractors": [
+            "ładna",
+            "ładny",
+            "ładni"
+          ],
+          "ruleId": "pl.gram.gender"
+        },
+        {
+          "pl": "Te lampy są ___.",
+          "lemma": "jasny",
+          "answers": [
+            "jasne"
+          ],
+          "distractors": [
+            "jasny",
+            "jasna",
+            "jaśni"
+          ],
+          "ruleId": "pl.gram.k-adj-agreement"
+        },
+        {
+          "pl": "W pokoju stoją trzy ___.",
+          "lemma": "biurko",
+          "answers": [
+            "biurka"
+          ],
+          "distractors": [
+            "biurko",
+            "biurek",
+            "biurkiem"
+          ],
+          "ruleId": "pl.gram.number"
+        },
+        {
+          "pl": "Mam trzy ___.",
+          "lemma": "zdjęcie",
+          "answers": [
+            "zdjęcia"
+          ],
+          "distractors": [
+            "zdjęć",
+            "zdjęciem",
+            "zdjęciu"
+          ],
+          "ruleId": "pl.gram.n-cardinal-1-4"
+        }
+      ],
+      "responses": [
+        {
+          "question": "Uzupełnij zdanie: To (nowy) muzeum.",
+          "answers": [
+            "To nowe muzeum"
+          ],
+          "ruleId": "pl.gram.gender"
+        },
+        {
+          "question": "Zmień na liczbę mnogą: To jest brudna gąbka.",
+          "answers": [
+            "To są brudne gąbki"
+          ],
+          "ruleId": "pl.gram.number"
+        },
+        {
+          "question": "Zapisz słowami: Kupuję 2 (krzesło).",
+          "answers": [
+            "Kupuję dwa krzesła"
+          ],
+          "ruleId": "pl.gram.n-cardinal-1-4"
+        },
+        {
+          "question": "Zmień na liczbę mnogą: To jest znana aktorka.",
+          "answers": [
+            "To są znane aktorki"
+          ],
+          "ruleId": "pl.gram.number"
+        }
+      ]
+    },
+    "1003": {
+      "gaps": [
+        {
+          "pl": "Ja ___ uczniem.",
+          "lemma": "być",
+          "answers": [
+            "jestem"
+          ],
+          "distractors": [
+            "jesteś",
+            "jest",
+            "jesteśmy"
+          ],
+          "ruleId": "pl.gram.v-byc"
+        },
+        {
+          "pl": "Marek jest ___.",
+          "lemma": "mechanik",
+          "answers": [
+            "mechanikiem"
+          ],
+          "distractors": [
+            "mechanika",
+            "mechanik",
+            "mechaniku"
+          ],
+          "ruleId": "pl.gram.c-instr"
+        },
+        {
+          "pl": "Ty ___ studentką.",
+          "lemma": "być",
+          "answers": [
+            "jesteś"
+          ],
+          "distractors": [
+            "jestem",
+            "jest",
+            "jesteście"
+          ],
+          "ruleId": "pl.gram.v-byc"
+        },
+        {
+          "pl": "Anna jest ___.",
+          "lemma": "studentka",
+          "answers": [
+            "studentką"
+          ],
+          "distractors": [
+            "studentkę",
+            "studentki",
+            "studentka"
+          ],
+          "ruleId": "pl.gram.c-instr"
+        },
+        {
+          "pl": "Mój tata ___ mechanikiem.",
+          "lemma": "być",
+          "answers": [
+            "jest"
+          ],
+          "distractors": [
+            "są",
+            "jestem",
+            "jesteś"
+          ],
+          "ruleId": "pl.gram.v-byc"
+        },
+        {
+          "pl": "Mama jest ___.",
+          "lemma": "lekarka",
+          "answers": [
+            "lekarką"
+          ],
+          "distractors": [
+            "lekarkę",
+            "lekarki",
+            "lekarka"
+          ],
+          "ruleId": "pl.gram.c-instr"
+        },
+        {
+          "pl": "My ___ emerytami.",
+          "lemma": "być",
+          "answers": [
+            "jesteśmy"
+          ],
+          "distractors": [
+            "jestem",
+            "jesteście",
+            "są"
+          ],
+          "ruleId": "pl.gram.v-byc"
+        },
+        {
+          "pl": "Pan Jan jest ___.",
+          "lemma": "emeryt",
+          "answers": [
+            "emerytem"
+          ],
+          "distractors": [
+            "emeryta",
+            "emeryt",
+            "emerycie"
+          ],
+          "ruleId": "pl.gram.c-instr"
+        },
+        {
+          "pl": "Wy ___ uczniami.",
+          "lemma": "być",
+          "answers": [
+            "jesteście"
+          ],
+          "distractors": [
+            "jesteśmy",
+            "jest",
+            "są"
+          ],
+          "ruleId": "pl.gram.v-byc"
+        },
+        {
+          "pl": "Ola jest dobrą ___.",
+          "lemma": "uczennica",
+          "answers": [
+            "uczennicą"
+          ],
+          "distractors": [
+            "uczennicę",
+            "uczennicy",
+            "uczennica"
+          ],
+          "ruleId": "pl.gram.c-instr"
+        },
+        {
+          "pl": "Te dzieci ___ w szkole.",
+          "lemma": "być",
+          "answers": [
+            "są"
+          ],
+          "distractors": [
+            "jest",
+            "jesteśmy",
+            "jesteście"
+          ],
+          "ruleId": "pl.gram.v-byc"
+        },
+        {
+          "pl": "Adam jest dobrym ___.",
+          "lemma": "student",
+          "answers": [
+            "studentem"
+          ],
+          "distractors": [
+            "studenta",
+            "student",
+            "studencie"
+          ],
+          "ruleId": "pl.gram.c-instr"
+        },
+        {
+          "pl": "Czy ty ___ mechanikiem?",
+          "lemma": "być",
+          "answers": [
+            "jesteś"
+          ],
+          "distractors": [
+            "jestem",
+            "jest",
+            "są"
+          ],
+          "ruleId": "pl.gram.v-byc"
+        },
+        {
+          "pl": "Kuba jest młodym ___.",
+          "lemma": "piłkarz",
+          "answers": [
+            "piłkarzem"
+          ],
+          "distractors": [
+            "piłkarza",
+            "piłkarz",
+            "piłkarzu"
+          ],
+          "ruleId": "pl.gram.c-instr"
+        },
+        {
+          "pl": "Moi bracia ___ studentami.",
+          "lemma": "być",
+          "answers": [
+            "są"
+          ],
+          "distractors": [
+            "jest",
+            "jesteście",
+            "jestem"
+          ],
+          "ruleId": "pl.gram.v-byc"
+        },
+        {
+          "pl": "Kasia jest miłą ___.",
+          "lemma": "lektorka",
+          "answers": [
+            "lektorką"
+          ],
+          "distractors": [
+            "lektorkę",
+            "lektorki",
+            "lektorka"
+          ],
+          "ruleId": "pl.gram.c-instr"
+        }
+      ],
+      "responses": [
+        {
+          "question": "Uzupełnij: Ja (mężczyzna, być) (student).",
+          "answers": [
+            "Ja jestem studentem",
+            "Jestem studentem"
+          ],
+          "ruleId": "pl.gram.v-byc"
+        },
+        {
+          "question": "Uzupełnij: Ona (być) (mechanik).",
+          "answers": [
+            "Ona jest mechanikiem"
+          ],
+          "ruleId": "pl.gram.c-instr"
+        },
+        {
+          "question": "Uzupełnij: My (być) (uczeń, mężczyźni).",
+          "answers": [
+            "My jesteśmy uczniami"
+          ],
+          "ruleId": "pl.gram.c-instr"
+        },
+        {
+          "question": "Uzupełnij: Dzieci (być) w domu.",
+          "answers": [
+            "Dzieci są w domu"
+          ],
+          "ruleId": "pl.gram.v-byc"
+        }
+      ]
+    },
+    "1004": {
+      "gaps": [
+        {
+          "pl": "Jadę do pracy ___.",
+          "lemma": "tramwaj",
+          "answers": [
+            "tramwajem"
+          ],
+          "distractors": [
+            "tramwaj",
+            "tramwaju",
+            "tramwajowi"
+          ],
+          "ruleId": "pl.gram.c-instr"
+        },
+        {
+          "pl": "Interesuję się ___.",
+          "lemma": "fizyka",
+          "answers": [
+            "fizyką"
+          ],
+          "distractors": [
+            "fizykę",
+            "fizyki",
+            "fizyka"
+          ],
+          "ruleId": "pl.gram.c-instr-verbs"
+        },
+        {
+          "pl": "Idę z Anną. Idę z ___.",
+          "lemma": "ona",
+          "answers": [
+            "nią"
+          ],
+          "distractors": [
+            "ją",
+            "jej",
+            "niej"
+          ],
+          "ruleId": "pl.gram.p-personal"
+        },
+        {
+          "pl": "Kroję chleb ___.",
+          "lemma": "nóż",
+          "answers": [
+            "nożem"
+          ],
+          "distractors": [
+            "noża",
+            "nóż",
+            "nożu"
+          ],
+          "ruleId": "pl.gram.c-instr"
+        },
+        {
+          "pl": "Opiekuję się ___.",
+          "lemma": "chomik",
+          "answers": [
+            "chomikiem"
+          ],
+          "distractors": [
+            "chomika",
+            "chomik",
+            "chomiku"
+          ],
+          "ruleId": "pl.gram.c-instr-verbs"
+        },
+        {
+          "pl": "Rozmawiam z Markiem. Rozmawiam z ___.",
+          "lemma": "on",
+          "answers": [
+            "nim"
+          ],
+          "distractors": [
+            "go",
+            "jego",
+            "niego"
+          ],
+          "ruleId": "pl.gram.p-personal"
+        },
+        {
+          "pl": "Jem kanapkę z ___.",
+          "lemma": "masło",
+          "answers": [
+            "masłem"
+          ],
+          "distractors": [
+            "masła",
+            "masło",
+            "maśle"
+          ],
+          "ruleId": "pl.gram.c-instr"
+        },
+        {
+          "pl": "Zajmuję się ___.",
+          "lemma": "muzyka",
+          "answers": [
+            "muzyką"
+          ],
+          "distractors": [
+            "muzykę",
+            "muzyki",
+            "muzyka"
+          ],
+          "ruleId": "pl.gram.c-instr-verbs"
+        },
+        {
+          "pl": "Idziemy z rodzicami. Idziemy z ___.",
+          "lemma": "oni",
+          "answers": [
+            "nimi"
+          ],
+          "distractors": [
+            "nich",
+            "ich",
+            "im"
+          ],
+          "ruleId": "pl.gram.p-personal"
+        },
+        {
+          "pl": "Wolę kanapkę z ___.",
+          "lemma": "dżem",
+          "answers": [
+            "dżemem"
+          ],
+          "distractors": [
+            "dżemu",
+            "dżem",
+            "dżemie"
+          ],
+          "ruleId": "pl.gram.c-instr"
+        },
+        {
+          "pl": "Ona interesuje się piłką ___.",
+          "lemma": "nożny",
+          "answers": [
+            "nożną"
+          ],
+          "distractors": [
+            "nożna",
+            "nożnej",
+            "nożne"
+          ],
+          "ruleId": "pl.gram.c-instr-verbs"
+        },
+        {
+          "pl": "Czy pojedziesz ze ___?",
+          "lemma": "ja",
+          "answers": [
+            "mną"
+          ],
+          "distractors": [
+            "mnie",
+            "mi",
+            "mój"
+          ],
+          "ruleId": "pl.gram.p-personal"
+        },
+        {
+          "pl": "Jadę do szkoły ___.",
+          "lemma": "autobus",
+          "answers": [
+            "autobusem"
+          ],
+          "distractors": [
+            "autobusu",
+            "autobus",
+            "autobusowi"
+          ],
+          "ruleId": "pl.gram.c-instr"
+        },
+        {
+          "pl": "On zajmuje się ___.",
+          "lemma": "sport",
+          "answers": [
+            "sportem"
+          ],
+          "distractors": [
+            "sportu",
+            "sport",
+            "sporcie"
+          ],
+          "ruleId": "pl.gram.c-instr-verbs"
+        },
+        {
+          "pl": "Chcę jechać z ___.",
+          "lemma": "ty",
+          "answers": [
+            "tobą"
+          ],
+          "distractors": [
+            "ciebie",
+            "ci",
+            "twój"
+          ],
+          "ruleId": "pl.gram.p-personal"
+        },
+        {
+          "pl": "Rysuję ___.",
+          "lemma": "ołówek",
+          "answers": [
+            "ołówkiem"
+          ],
+          "distractors": [
+            "ołówka",
+            "ołówek",
+            "ołówku"
+          ],
+          "ruleId": "pl.gram.c-instr"
+        }
+      ],
+      "responses": [
+        {
+          "question": "Uzupełnij: Jadę do pracy (tramwaj).",
+          "answers": [
+            "Jadę do pracy tramwajem"
+          ],
+          "ruleId": "pl.gram.c-instr"
+        },
+        {
+          "question": "Uzupełnij: Interesujemy się (fizyka).",
+          "answers": [
+            "Interesujemy się fizyką"
+          ],
+          "ruleId": "pl.gram.c-instr-verbs"
+        },
+        {
+          "question": "Zastąp Annę zaimkiem: Idę z Anną.",
+          "answers": [
+            "Idę z nią"
+          ],
+          "ruleId": "pl.gram.p-personal"
+        },
+        {
+          "question": "Uzupełnij: Opiekuję się (mały chomik).",
+          "answers": [
+            "Opiekuję się małym chomikiem"
+          ],
+          "ruleId": "pl.gram.c-instr-verbs"
+        }
+      ]
+    },
+    "1005": {
+      "gaps": [
+        {
+          "pl": "Ja ___ po polsku.",
+          "lemma": "mówić",
+          "answers": [
+            "mówię"
+          ],
+          "distractors": [
+            "mówisz",
+            "mówi",
+            "mówią"
+          ],
+          "ruleId": "pl.gram.v-present-2"
+        },
+        {
+          "pl": "Ja ___ nowy telefon.",
+          "lemma": "mieć",
+          "answers": [
+            "mam"
+          ],
+          "distractors": [
+            "masz",
+            "ma",
+            "mają"
+          ],
+          "ruleId": "pl.gram.v-present-irregular"
+        },
+        {
+          "pl": "Ja ___ się o szóstej.",
+          "lemma": "budzić",
+          "answers": [
+            "budzę"
+          ],
+          "distractors": [
+            "budzisz",
+            "budzi",
+            "budzą"
+          ],
+          "ruleId": "pl.gram.v-reflexive"
+        },
+        {
+          "pl": "Ty ___ za bilet.",
+          "lemma": "płacić",
+          "answers": [
+            "płacisz"
+          ],
+          "distractors": [
+            "płacę",
+            "płaci",
+            "płacą"
+          ],
+          "ruleId": "pl.gram.v-present-2"
+        },
+        {
+          "pl": "Czy ty ___ ten tekst?",
+          "lemma": "rozumieć",
+          "answers": [
+            "rozumiesz"
+          ],
+          "distractors": [
+            "rozumiem",
+            "rozumie",
+            "rozumieją"
+          ],
+          "ruleId": "pl.gram.v-present-irregular"
+        },
+        {
+          "pl": "Dziecko ___ się klockami.",
+          "lemma": "bawić",
+          "answers": [
+            "bawi"
+          ],
+          "distractors": [
+            "bawię",
+            "bawisz",
+            "bawią"
+          ],
+          "ruleId": "pl.gram.v-reflexive"
+        },
+        {
+          "pl": "Teraz ona ___ w parku.",
+          "lemma": "siedzieć",
+          "answers": [
+            "siedzi"
+          ],
+          "distractors": [
+            "siedzę",
+            "siedzisz",
+            "siedzą"
+          ],
+          "ruleId": "pl.gram.v-present-2"
+        },
+        {
+          "pl": "My ___, gdzie to jest.",
+          "lemma": "wiedzieć",
+          "answers": [
+            "wiemy"
+          ],
+          "distractors": [
+            "wiem",
+            "wiecie",
+            "wiedzą"
+          ],
+          "ruleId": "pl.gram.v-present-irregular"
+        },
+        {
+          "pl": "My ___ się o was.",
+          "lemma": "martwić",
+          "answers": [
+            "martwimy"
+          ],
+          "distractors": [
+            "martwię",
+            "martwicie",
+            "martwią"
+          ],
+          "ruleId": "pl.gram.v-reflexive"
+        },
+        {
+          "pl": "My ___ do szkoły.",
+          "lemma": "chodzić",
+          "answers": [
+            "chodzimy"
+          ],
+          "distractors": [
+            "chodzę",
+            "chodzicie",
+            "chodzą"
+          ],
+          "ruleId": "pl.gram.v-present-2"
+        },
+        {
+          "pl": "Oni ___ pływać.",
+          "lemma": "umieć",
+          "answers": [
+            "umieją"
+          ],
+          "distractors": [
+            "umiem",
+            "umiesz",
+            "umie"
+          ],
+          "ruleId": "pl.gram.v-present-irregular"
+        },
+        {
+          "pl": "Wy ___ się w domu.",
+          "lemma": "nudzić",
+          "answers": [
+            "nudzicie"
+          ],
+          "distractors": [
+            "nudzimy",
+            "nudzę",
+            "nudzą"
+          ],
+          "ruleId": "pl.gram.v-reflexive"
+        },
+        {
+          "pl": "Wy ___ do pracy.",
+          "lemma": "jeździć",
+          "answers": [
+            "jeździcie"
+          ],
+          "distractors": [
+            "jeżdżę",
+            "jeździmy",
+            "jeżdżą"
+          ],
+          "ruleId": "pl.gram.v-present-2"
+        },
+        {
+          "pl": "Oni ___ dzieci do szkoły.",
+          "lemma": "wozić",
+          "answers": [
+            "wożą"
+          ],
+          "distractors": [
+            "wożę",
+            "wozicie",
+            "wozimy"
+          ],
+          "ruleId": "pl.gram.v-present-2"
+        },
+        {
+          "pl": "Ja ___ kawę w termosie.",
+          "lemma": "nosić",
+          "answers": [
+            "noszę"
+          ],
+          "distractors": [
+            "nosisz",
+            "nosi",
+            "noszą"
+          ],
+          "ruleId": "pl.gram.v-present-2"
+        },
+        {
+          "pl": "Ona ___ do mamy.",
+          "lemma": "dzwonić",
+          "answers": [
+            "dzwoni"
+          ],
+          "distractors": [
+            "dzwonię",
+            "dzwonisz",
+            "dzwonią"
+          ],
+          "ruleId": "pl.gram.v-present-2"
+        }
+      ],
+      "responses": [
+        {
+          "question": "Uzupełnij: Ja (płacić) za kawę.",
+          "answers": [
+            "Ja płacę za kawę"
+          ],
+          "ruleId": "pl.gram.v-present-2"
+        },
+        {
+          "question": "Uzupełnij: Oni (mówić) po polsku.",
+          "answers": [
+            "Oni mówią po polsku"
+          ],
+          "ruleId": "pl.gram.v-present-2"
+        },
+        {
+          "question": "Uzupełnij: Ty (budzić się) rano.",
+          "answers": [
+            "Ty budzisz się rano",
+            "Ty się budzisz rano"
+          ],
+          "ruleId": "pl.gram.v-reflexive"
+        },
+        {
+          "question": "Uzupełnij: My (wiedzieć), co robić.",
+          "answers": [
+            "My wiemy, co robić"
+          ],
+          "ruleId": "pl.gram.v-present-irregular"
+        }
+      ]
+    },
+    "1006": {
+      "gaps": [
+        {
+          "pl": "Ja ___ o podróży.",
+          "lemma": "marzyć",
+          "answers": [
+            "marzę"
+          ],
+          "distractors": [
+            "marzysz",
+            "marzy",
+            "marzą"
+          ],
+          "ruleId": "pl.gram.v-present-2"
+        },
+        {
+          "pl": "Ja ___ osiem godzin.",
+          "lemma": "spać",
+          "answers": [
+            "śpię"
+          ],
+          "distractors": [
+            "śpisz",
+            "śpi",
+            "śpią"
+          ],
+          "ruleId": "pl.gram.v-present-irregular"
+        },
+        {
+          "pl": "Ona ___ się polskiego.",
+          "lemma": "uczyć",
+          "answers": [
+            "uczy"
+          ],
+          "distractors": [
+            "uczę",
+            "uczysz",
+            "uczą"
+          ],
+          "ruleId": "pl.gram.v-reflexive"
+        },
+        {
+          "pl": "Ty ___ na imprezie.",
+          "lemma": "tańczyć",
+          "answers": [
+            "tańczysz"
+          ],
+          "distractors": [
+            "tańczę",
+            "tańczy",
+            "tańczą"
+          ],
+          "ruleId": "pl.gram.v-present-2"
+        },
+        {
+          "pl": "Ty ___ odpocząć.",
+          "lemma": "chcieć",
+          "answers": [
+            "chcesz"
+          ],
+          "distractors": [
+            "chcę",
+            "chce",
+            "chcą"
+          ],
+          "ruleId": "pl.gram.v-present-irregular"
+        },
+        {
+          "pl": "Ja ___ się na twój widok.",
+          "lemma": "cieszyć",
+          "answers": [
+            "cieszę"
+          ],
+          "distractors": [
+            "cieszysz",
+            "cieszy",
+            "cieszą"
+          ],
+          "ruleId": "pl.gram.v-reflexive"
+        },
+        {
+          "pl": "Ona ___ rybę na patelni.",
+          "lemma": "smażyć",
+          "answers": [
+            "smaży"
+          ],
+          "distractors": [
+            "smażę",
+            "smażysz",
+            "smażą"
+          ],
+          "ruleId": "pl.gram.v-present-2"
+        },
+        {
+          "pl": "Ona ___ herbatę.",
+          "lemma": "woleć",
+          "answers": [
+            "woli"
+          ],
+          "distractors": [
+            "wolę",
+            "wolisz",
+            "wolą"
+          ],
+          "ruleId": "pl.gram.v-present-irregular"
+        },
+        {
+          "pl": "My ___ się od dawna.",
+          "lemma": "przyjaźnić",
+          "answers": [
+            "przyjaźnimy"
+          ],
+          "distractors": [
+            "przyjaźnicie",
+            "przyjaźnią",
+            "przyjaźnię"
+          ],
+          "ruleId": "pl.gram.v-reflexive"
+        },
+        {
+          "pl": "My ___ pracę o piątej.",
+          "lemma": "kończyć",
+          "answers": [
+            "kończymy"
+          ],
+          "distractors": [
+            "kończycie",
+            "kończą",
+            "kończę"
+          ],
+          "ruleId": "pl.gram.v-present-2"
+        },
+        {
+          "pl": "Kot ___ na kanapie.",
+          "lemma": "leżeć",
+          "answers": [
+            "leży"
+          ],
+          "distractors": [
+            "leżę",
+            "leżysz",
+            "leżą"
+          ],
+          "ruleId": "pl.gram.v-present-irregular"
+        },
+        {
+          "pl": "Dzieci ___ się na placu zabaw.",
+          "lemma": "bawić",
+          "answers": [
+            "bawią"
+          ],
+          "distractors": [
+            "bawię",
+            "bawisz",
+            "bawi"
+          ],
+          "ruleId": "pl.gram.v-reflexive"
+        },
+        {
+          "pl": "Oni ___ warzywa.",
+          "lemma": "dusić",
+          "answers": [
+            "duszą"
+          ],
+          "distractors": [
+            "duszę",
+            "dusicie",
+            "dusimy"
+          ],
+          "ruleId": "pl.gram.v-present-2"
+        },
+        {
+          "pl": "Dzieci ___ w swoim pokoju.",
+          "lemma": "spać",
+          "answers": [
+            "śpią"
+          ],
+          "distractors": [
+            "śpię",
+            "śpisz",
+            "śpimy"
+          ],
+          "ruleId": "pl.gram.v-present-irregular"
+        },
+        {
+          "pl": "Wy ___ ryby.",
+          "lemma": "wędzić",
+          "answers": [
+            "wędzicie"
+          ],
+          "distractors": [
+            "wędzimy",
+            "wędzą",
+            "wędzę"
+          ],
+          "ruleId": "pl.gram.v-present-2"
+        },
+        {
+          "pl": "My ___ iść na spacer.",
+          "lemma": "chcieć",
+          "answers": [
+            "chcemy"
+          ],
+          "distractors": [
+            "chcecie",
+            "chcą",
+            "chcę"
+          ],
+          "ruleId": "pl.gram.v-present-irregular"
+        }
+      ],
+      "responses": [
+        {
+          "question": "Uzupełnij: Ja (woleć) kawę.",
+          "answers": [
+            "Ja wolę kawę"
+          ],
+          "ruleId": "pl.gram.v-present-irregular"
+        },
+        {
+          "question": "Uzupełnij: Dzieci (spać) w domu.",
+          "answers": [
+            "Dzieci śpią w domu"
+          ],
+          "ruleId": "pl.gram.v-present-irregular"
+        },
+        {
+          "question": "Uzupełnij: Ty (uczyć się) polskiego.",
+          "answers": [
+            "Ty uczysz się polskiego",
+            "Ty się uczysz polskiego"
+          ],
+          "ruleId": "pl.gram.v-reflexive"
+        },
+        {
+          "question": "Uzupełnij: My (smażyć) rybę.",
+          "answers": [
+            "My smażymy rybę"
+          ],
+          "ruleId": "pl.gram.v-present-2"
+        }
+      ]
+    },
+    "1007": {
+      "gaps": [
+        {
+          "pl": "Zamawiam ___.",
+          "lemma": "pizza",
+          "answers": [
+            "pizzę"
+          ],
+          "distractors": [
+            "pizza",
+            "pizzy",
+            "pizzą"
+          ],
+          "ruleId": "pl.gram.c-acc"
+        },
+        {
+          "pl": "Widzę ___.",
+          "lemma": "kot",
+          "answers": [
+            "kota"
+          ],
+          "distractors": [
+            "kot",
+            "kotem",
+            "kocie"
+          ],
+          "ruleId": "pl.gram.animacy"
+        },
+        {
+          "pl": "Piję sok ___.",
+          "lemma": "jabłkowy",
+          "answers": [
+            "jabłkowy"
+          ],
+          "distractors": [
+            "jabłkowego",
+            "jabłkowym",
+            "jabłkowa"
+          ],
+          "ruleId": "pl.gram.k-adj-agreement"
+        },
+        {
+          "pl": "Czytam ___.",
+          "lemma": "gazeta",
+          "answers": [
+            "gazetę"
+          ],
+          "distractors": [
+            "gazeta",
+            "gazety",
+            "gazetą"
+          ],
+          "ruleId": "pl.gram.c-acc"
+        },
+        {
+          "pl": "Spotykam ___.",
+          "lemma": "chłopak",
+          "answers": [
+            "chłopaka"
+          ],
+          "distractors": [
+            "chłopak",
+            "chłopakiem",
+            "chłopaku"
+          ],
+          "ruleId": "pl.gram.animacy"
+        },
+        {
+          "pl": "Kupuję ___ sukienkę.",
+          "lemma": "zielony",
+          "answers": [
+            "zieloną"
+          ],
+          "distractors": [
+            "zielona",
+            "zielonej",
+            "zielonym"
+          ],
+          "ruleId": "pl.gram.k-adj-agreement"
+        },
+        {
+          "pl": "Lubię ___.",
+          "lemma": "muzyka",
+          "answers": [
+            "muzykę"
+          ],
+          "distractors": [
+            "muzyka",
+            "muzyki",
+            "muzyką"
+          ],
+          "ruleId": "pl.gram.c-acc"
+        },
+        {
+          "pl": "Kupuję nowy ___.",
+          "lemma": "telefon",
+          "answers": [
+            "telefon"
+          ],
+          "distractors": [
+            "telefonu",
+            "telefonem",
+            "telefonie"
+          ],
+          "ruleId": "pl.gram.animacy"
+        },
+        {
+          "pl": "Mam ___ kota.",
+          "lemma": "mały",
+          "answers": [
+            "małego"
+          ],
+          "distractors": [
+            "mały",
+            "małym",
+            "małej"
+          ],
+          "ruleId": "pl.gram.k-adj-agreement"
+        },
+        {
+          "pl": "Kupuję ___.",
+          "lemma": "sukienka",
+          "answers": [
+            "sukienkę"
+          ],
+          "distractors": [
+            "sukienka",
+            "sukienki",
+            "sukienką"
+          ],
+          "ruleId": "pl.gram.c-acc"
+        },
+        {
+          "pl": "Czytam ___ od mamy.",
+          "lemma": "list",
+          "answers": [
+            "list"
+          ],
+          "distractors": [
+            "listu",
+            "listem",
+            "liście"
+          ],
+          "ruleId": "pl.gram.animacy"
+        },
+        {
+          "pl": "Zamawiam ___ piwo.",
+          "lemma": "zimny",
+          "answers": [
+            "zimne"
+          ],
+          "distractors": [
+            "zimnego",
+            "zimnym",
+            "zimną"
+          ],
+          "ruleId": "pl.gram.k-adj-agreement"
+        },
+        {
+          "pl": "Piję ___.",
+          "lemma": "piwo",
+          "answers": [
+            "piwo"
+          ],
+          "distractors": [
+            "piwa",
+            "piwem",
+            "piwie"
+          ],
+          "ruleId": "pl.gram.c-acc"
+        },
+        {
+          "pl": "Czytam ___ gazetę.",
+          "lemma": "nowy",
+          "answers": [
+            "nową"
+          ],
+          "distractors": [
+            "nowa",
+            "nowej",
+            "nowe"
+          ],
+          "ruleId": "pl.gram.k-adj-agreement"
+        },
+        {
+          "pl": "Oglądam ___.",
+          "lemma": "zdjęcie",
+          "answers": [
+            "zdjęcie"
+          ],
+          "distractors": [
+            "zdjęcia",
+            "zdjęciem",
+            "zdjęciu"
+          ],
+          "ruleId": "pl.gram.c-acc"
+        },
+        {
+          "pl": "Widzę ___ chłopaka.",
+          "lemma": "wysoki",
+          "answers": [
+            "wysokiego"
+          ],
+          "distractors": [
+            "wysoki",
+            "wysokim",
+            "wysokiej"
+          ],
+          "ruleId": "pl.gram.k-adj-agreement"
+        }
+      ],
+      "responses": [
+        {
+          "question": "Uzupełnij: Kupuję (biała sukienka).",
+          "answers": [
+            "Kupuję białą sukienkę"
+          ],
+          "ruleId": "pl.gram.k-adj-agreement"
+        },
+        {
+          "question": "Uzupełnij: Widzę (czarny kot).",
+          "answers": [
+            "Widzę czarnego kota"
+          ],
+          "ruleId": "pl.gram.k-adj-agreement"
+        },
+        {
+          "question": "Uzupełnij: Czytam (ciekawa gazeta).",
+          "answers": [
+            "Czytam ciekawą gazetę"
+          ],
+          "ruleId": "pl.gram.k-adj-agreement"
+        },
+        {
+          "question": "Uzupełnij: Piję (zimny sok).",
+          "answers": [
+            "Piję zimny sok"
+          ],
+          "ruleId": "pl.gram.k-adj-agreement"
+        }
+      ]
+    },
+    "1008": {
+      "gaps": [
+        {
+          "pl": "Kupuję ___.",
+          "lemma": "spódnica",
+          "answers": [
+            "spódnicę"
+          ],
+          "distractors": [
+            "spódnica",
+            "spódnicy",
+            "spódnicą"
+          ],
+          "ruleId": "pl.gram.c-acc"
+        },
+        {
+          "pl": "Wybieram ___ płaszcz.",
+          "lemma": "ten",
+          "answers": [
+            "ten"
+          ],
+          "distractors": [
+            "tę",
+            "to",
+            "tego"
+          ],
+          "ruleId": "pl.gram.p-demonstrative"
+        },
+        {
+          "pl": "Noszę ___ ulubioną bluzę.",
+          "lemma": "mój",
+          "answers": [
+            "moją"
+          ],
+          "distractors": [
+            "moja",
+            "mojej",
+            "moje"
+          ],
+          "ruleId": "pl.gram.p-possessive"
+        },
+        {
+          "pl": "___ sukienkę wybierasz?",
+          "lemma": "jaki",
+          "answers": [
+            "Jaką"
+          ],
+          "distractors": [
+            "Jaka",
+            "Jakie",
+            "Jaki"
+          ],
+          "ruleId": "pl.gram.p-interrogative"
+        },
+        {
+          "pl": "Mam nową ___.",
+          "lemma": "bluza",
+          "answers": [
+            "bluzę"
+          ],
+          "distractors": [
+            "bluza",
+            "bluzy",
+            "bluzą"
+          ],
+          "ruleId": "pl.gram.c-acc"
+        },
+        {
+          "pl": "Przymierzam ___ czapkę (forma wzorcowa).",
+          "lemma": "ta",
+          "answers": [
+            "tę"
+          ],
+          "distractors": [
+            "ta",
+            "tej",
+            "tym"
+          ],
+          "ruleId": "pl.gram.p-demonstrative"
+        },
+        {
+          "pl": "Czy widzisz ___ torebkę?",
+          "lemma": "twój",
+          "answers": [
+            "twoją"
+          ],
+          "distractors": [
+            "twoja",
+            "twojej",
+            "twój"
+          ],
+          "ruleId": "pl.gram.p-possessive"
+        },
+        {
+          "pl": "___ płaszcz kupujesz?",
+          "lemma": "jaki",
+          "answers": [
+            "Jaki"
+          ],
+          "distractors": [
+            "Jaka",
+            "Jakiego",
+            "Jaką"
+          ],
+          "ruleId": "pl.gram.p-interrogative"
+        },
+        {
+          "pl": "Przymierzam ___.",
+          "lemma": "kurtka",
+          "answers": [
+            "kurtkę"
+          ],
+          "distractors": [
+            "kurtka",
+            "kurtki",
+            "kurtką"
+          ],
+          "ruleId": "pl.gram.c-acc"
+        },
+        {
+          "pl": "Kupuję ___ okulary.",
+          "lemma": "te",
+          "answers": [
+            "te"
+          ],
+          "distractors": [
+            "ten",
+            "tym",
+            "tych"
+          ],
+          "ruleId": "pl.gram.p-demonstrative"
+        },
+        {
+          "pl": "Gdzie kładziesz ___ rękawiczki?",
+          "lemma": "nasz",
+          "answers": [
+            "nasze"
+          ],
+          "distractors": [
+            "naszych",
+            "naszą",
+            "naszym"
+          ],
+          "ruleId": "pl.gram.p-possessive"
+        },
+        {
+          "pl": "___ spodnie nosisz?",
+          "lemma": "jaki",
+          "answers": [
+            "Jakie"
+          ],
+          "distractors": [
+            "Jaki",
+            "Jaką",
+            "Jakich"
+          ],
+          "ruleId": "pl.gram.p-interrogative"
+        },
+        {
+          "pl": "Kupuję kolorowe ___.",
+          "lemma": "skarpety",
+          "answers": [
+            "skarpety"
+          ],
+          "distractors": [
+            "skarpet",
+            "skarpetami",
+            "skarpetach"
+          ],
+          "ruleId": "pl.gram.c-acc"
+        },
+        {
+          "pl": "Biorę ___ szalik.",
+          "lemma": "ten",
+          "answers": [
+            "ten"
+          ],
+          "distractors": [
+            "tę",
+            "tego",
+            "tym"
+          ],
+          "ruleId": "pl.gram.p-demonstrative"
+        },
+        {
+          "pl": "Ona zakłada ___ sweter (własny).",
+          "lemma": "swój",
+          "answers": [
+            "swój"
+          ],
+          "distractors": [
+            "swojego",
+            "swoją",
+            "swoim"
+          ],
+          "ruleId": "pl.gram.p-possessive"
+        },
+        {
+          "pl": "___ kolczyki chcesz kupić?",
+          "lemma": "jaki",
+          "answers": [
+            "Jakie"
+          ],
+          "distractors": [
+            "Jaka",
+            "Jaką",
+            "Jakich"
+          ],
+          "ruleId": "pl.gram.p-interrogative"
+        }
+      ],
+      "responses": [
+        {
+          "question": "Uzupełnij: Kupuję (ta czerwona spódnica).",
+          "answers": [
+            "Kupuję tę czerwoną spódnicę"
+          ],
+          "ruleId": "pl.gram.p-demonstrative"
+        },
+        {
+          "question": "Uzupełnij: Mam (mój nowy szalik).",
+          "answers": [
+            "Mam mój nowy szalik",
+            "Mam swój nowy szalik"
+          ],
+          "ruleId": "pl.gram.p-possessive"
+        },
+        {
+          "question": "Uzupełnij: Przymierzam (te czarne spodnie).",
+          "answers": [
+            "Przymierzam te czarne spodnie"
+          ],
+          "ruleId": "pl.gram.p-demonstrative"
+        },
+        {
+          "question": "Uzupełnij pytanie: (jaki) kurtkę wybierasz?",
+          "answers": [
+            "Jaką kurtkę wybierasz"
+          ],
+          "ruleId": "pl.gram.p-interrogative"
+        }
+      ]
+    },
+    "1009": {
+      "gaps": [
+        {
+          "pl": "Widzę Annę. Widzę ___.",
+          "lemma": "ona",
+          "answers": [
+            "ją"
+          ],
+          "distractors": [
+            "jej",
+            "nią",
+            "ona"
+          ],
+          "ruleId": "pl.gram.p-personal"
+        },
+        {
+          "pl": "Martwię się o Annę. Martwię się o ___.",
+          "lemma": "ona",
+          "answers": [
+            "nią"
+          ],
+          "distractors": [
+            "ją",
+            "jej",
+            "niej"
+          ],
+          "ruleId": "pl.gram.c-acc-prepositions"
+        },
+        {
+          "pl": "Zapraszam ___ na spotkanie.",
+          "lemma": "koleżanka",
+          "answers": [
+            "koleżankę"
+          ],
+          "distractors": [
+            "koleżanka",
+            "koleżanki",
+            "koleżanką"
+          ],
+          "ruleId": "pl.gram.c-acc"
+        },
+        {
+          "pl": "Znam Marka. Znam ___.",
+          "lemma": "on",
+          "answers": [
+            "go"
+          ],
+          "distractors": [
+            "mu",
+            "nim",
+            "niego"
+          ],
+          "ruleId": "pl.gram.p-personal"
+        },
+        {
+          "pl": "Czekam na Annę. Czekam na ___.",
+          "lemma": "ona",
+          "answers": [
+            "nią"
+          ],
+          "distractors": [
+            "ją",
+            "jej",
+            "niej"
+          ],
+          "ruleId": "pl.gram.c-acc-prepositions"
+        },
+        {
+          "pl": "Odbieram ___ z pracy.",
+          "lemma": "brat",
+          "answers": [
+            "brata"
+          ],
+          "distractors": [
+            "brat",
+            "bratem",
+            "bracie"
+          ],
+          "ruleId": "pl.gram.c-acc"
+        },
+        {
+          "pl": "Mam umowę. Mam ___.",
+          "lemma": "ona",
+          "answers": [
+            "ją"
+          ],
+          "distractors": [
+            "jej",
+            "nią",
+            "ona"
+          ],
+          "ruleId": "pl.gram.p-personal"
+        },
+        {
+          "pl": "Patrzę na Marka. Patrzę na ___.",
+          "lemma": "on",
+          "answers": [
+            "niego"
+          ],
+          "distractors": [
+            "go",
+            "nim",
+            "mu"
+          ],
+          "ruleId": "pl.gram.c-acc-prepositions"
+        },
+        {
+          "pl": "Trzymam ___ w ręce.",
+          "lemma": "umowa",
+          "answers": [
+            "umowę"
+          ],
+          "distractors": [
+            "umowa",
+            "umowy",
+            "umową"
+          ],
+          "ruleId": "pl.gram.c-acc"
+        },
+        {
+          "pl": "Widzę dzieci. Widzę ___.",
+          "lemma": "one",
+          "answers": [
+            "je"
+          ],
+          "distractors": [
+            "im",
+            "nich",
+            "nimi"
+          ],
+          "ruleId": "pl.gram.p-personal"
+        },
+        {
+          "pl": "Martwię się o dzieci. Martwię się o ___.",
+          "lemma": "one",
+          "answers": [
+            "nie"
+          ],
+          "distractors": [
+            "je",
+            "nich",
+            "im"
+          ],
+          "ruleId": "pl.gram.c-acc-prepositions"
+        },
+        {
+          "pl": "Spotykam ___ na ulicy.",
+          "lemma": "sąsiad",
+          "answers": [
+            "sąsiada"
+          ],
+          "distractors": [
+            "sąsiad",
+            "sąsiadem",
+            "sąsiedzie"
+          ],
+          "ruleId": "pl.gram.c-acc"
+        },
+        {
+          "pl": "Znam tych lekarzy. Znam ___.",
+          "lemma": "oni",
+          "answers": [
+            "ich"
+          ],
+          "distractors": [
+            "je",
+            "im",
+            "nich"
+          ],
+          "ruleId": "pl.gram.p-personal"
+        },
+        {
+          "pl": "Czekam na kolegów. Czekam na ___.",
+          "lemma": "oni",
+          "answers": [
+            "nich"
+          ],
+          "distractors": [
+            "ich",
+            "nimi",
+            "im"
+          ],
+          "ruleId": "pl.gram.c-acc-prepositions"
+        },
+        {
+          "pl": "Widzisz ___, a nie Marka.",
+          "lemma": "ja",
+          "answers": [
+            "mnie"
+          ],
+          "distractors": [
+            "mi",
+            "mną",
+            "mój"
+          ],
+          "ruleId": "pl.gram.p-personal"
+        },
+        {
+          "pl": "Martwię się o ___.",
+          "lemma": "siostra",
+          "answers": [
+            "siostrę"
+          ],
+          "distractors": [
+            "siostra",
+            "siostry",
+            "siostrą"
+          ],
+          "ruleId": "pl.gram.c-acc-prepositions"
+        }
+      ],
+      "responses": [
+        {
+          "question": "Zastąp Annę zaimkiem: Zapraszam Annę.",
+          "answers": [
+            "Zapraszam ją"
+          ],
+          "ruleId": "pl.gram.p-personal"
+        },
+        {
+          "question": "Zastąp Marka zaimkiem: Czekam na Marka.",
+          "answers": [
+            "Czekam na niego"
+          ],
+          "ruleId": "pl.gram.c-acc-prepositions"
+        },
+        {
+          "question": "Zastąp dzieci zaimkiem: Widzę dzieci.",
+          "answers": [
+            "Widzę je"
+          ],
+          "ruleId": "pl.gram.p-personal"
+        },
+        {
+          "question": "Zastąp kolegów zaimkiem: Martwię się o kolegów.",
+          "answers": [
+            "Martwię się o nich"
+          ],
+          "ruleId": "pl.gram.c-acc-prepositions"
+        }
+      ]
+    },
+    "1010": {
+      "gaps": [
+        {
+          "pl": "Ja ___ w domu.",
+          "lemma": "pracować",
+          "answers": [
+            "pracuję"
+          ],
+          "distractors": [
+            "pracujesz",
+            "pracuje",
+            "pracują"
+          ],
+          "ruleId": "pl.gram.v-present-1"
+        },
+        {
+          "pl": "Ja ___ ręce.",
+          "lemma": "myć",
+          "answers": [
+            "myję"
+          ],
+          "distractors": [
+            "myjesz",
+            "myje",
+            "myją"
+          ],
+          "ruleId": "pl.gram.v-present-irregular"
+        },
+        {
+          "pl": "Nie ma tu ___ (żadnej osoby).",
+          "lemma": "nikt",
+          "answers": [
+            "nikogo"
+          ],
+          "distractors": [
+            "ktoś",
+            "kogoś",
+            "nikt"
+          ],
+          "ruleId": "pl.gram.p-indefinite-negative"
+        },
+        {
+          "pl": "Ty ___ obraz.",
+          "lemma": "malować",
+          "answers": [
+            "malujesz"
+          ],
+          "distractors": [
+            "maluję",
+            "maluje",
+            "malują"
+          ],
+          "ruleId": "pl.gram.v-present-1"
+        },
+        {
+          "pl": "Ty ___ wodę.",
+          "lemma": "pić",
+          "answers": [
+            "pijesz"
+          ],
+          "distractors": [
+            "piję",
+            "pije",
+            "piją"
+          ],
+          "ruleId": "pl.gram.v-present-irregular"
+        },
+        {
+          "pl": "Nie mam ___ do dodania (żadnej rzeczy).",
+          "lemma": "nic",
+          "answers": [
+            "nic",
+            "niczego"
+          ],
+          "distractors": [
+            "czegoś",
+            "coś",
+            "wszystko"
+          ],
+          "ruleId": "pl.gram.p-indefinite-negative"
+        },
+        {
+          "pl": "Ona ___ dom.",
+          "lemma": "budować",
+          "answers": [
+            "buduje"
+          ],
+          "distractors": [
+            "buduję",
+            "budujesz",
+            "budują"
+          ],
+          "ruleId": "pl.gram.v-present-1"
+        },
+        {
+          "pl": "Ona ___ w Warszawie.",
+          "lemma": "żyć",
+          "answers": [
+            "żyje"
+          ],
+          "distractors": [
+            "żyję",
+            "żyjesz",
+            "żyją"
+          ],
+          "ruleId": "pl.gram.v-present-irregular"
+        },
+        {
+          "pl": "___ puka do drzwi (jakaś osoba).",
+          "lemma": "ktoś",
+          "answers": [
+            "Ktoś"
+          ],
+          "distractors": [
+            "Kogoś",
+            "Nikogo",
+            "Komuś"
+          ],
+          "ruleId": "pl.gram.p-indefinite-negative"
+        },
+        {
+          "pl": "My ___ po Europie.",
+          "lemma": "podróżować",
+          "answers": [
+            "podróżujemy"
+          ],
+          "distractors": [
+            "podróżujecie",
+            "podróżują",
+            "podróżuję"
+          ],
+          "ruleId": "pl.gram.v-present-1"
+        },
+        {
+          "pl": "My ___ się dobrze.",
+          "lemma": "czuć",
+          "answers": [
+            "czujemy"
+          ],
+          "distractors": [
+            "czujecie",
+            "czują",
+            "czuję"
+          ],
+          "ruleId": "pl.gram.v-present-irregular"
+        },
+        {
+          "pl": "Wy ___ za pomoc.",
+          "lemma": "dziękować",
+          "answers": [
+            "dziękujecie"
+          ],
+          "distractors": [
+            "dziękujemy",
+            "dziękują",
+            "dziękuję"
+          ],
+          "ruleId": "pl.gram.v-present-1"
+        },
+        {
+          "pl": "Krawcowa ___ sukienkę.",
+          "lemma": "szyć",
+          "answers": [
+            "szyje"
+          ],
+          "distractors": [
+            "szyję",
+            "szyjesz",
+            "szyją"
+          ],
+          "ruleId": "pl.gram.v-present-irregular"
+        },
+        {
+          "pl": "Oni ___ dokumenty.",
+          "lemma": "przygotowywać",
+          "answers": [
+            "przygotowują"
+          ],
+          "distractors": [
+            "przygotowuję",
+            "przygotowujecie",
+            "przygotowujemy"
+          ],
+          "ruleId": "pl.gram.v-present-1"
+        },
+        {
+          "pl": "Ja ___ nowe zadanie.",
+          "lemma": "wykonywać",
+          "answers": [
+            "wykonuję"
+          ],
+          "distractors": [
+            "wykonujesz",
+            "wykonuje",
+            "wykonują"
+          ],
+          "ruleId": "pl.gram.v-present-1"
+        },
+        {
+          "pl": "Ona ___ problem.",
+          "lemma": "opisywać",
+          "answers": [
+            "opisuje"
+          ],
+          "distractors": [
+            "opisuję",
+            "opisujesz",
+            "opisują"
+          ],
+          "ruleId": "pl.gram.v-present-1"
+        }
+      ],
+      "responses": [
+        {
+          "question": "Uzupełnij: Ja (przygotowywać) obiad.",
+          "answers": [
+            "Ja przygotowuję obiad"
+          ],
+          "ruleId": "pl.gram.v-present-1"
+        },
+        {
+          "question": "Uzupełnij: Wy (pić) kawę.",
+          "answers": [
+            "Wy pijecie kawę"
+          ],
+          "ruleId": "pl.gram.v-present-irregular"
+        },
+        {
+          "question": "Uzupełnij: Ona (myć) naczynia.",
+          "answers": [
+            "Ona myje naczynia"
+          ],
+          "ruleId": "pl.gram.v-present-irregular"
+        },
+        {
+          "question": "Uzupełnij: My (podróżować) po Polsce.",
+          "answers": [
+            "My podróżujemy po Polsce"
+          ],
+          "ruleId": "pl.gram.v-present-1"
+        }
+      ]
+    },
+    "1011": {
+      "gaps": [
+        {
+          "pl": "Wczoraj ja (mężczyzna) ___ w domu.",
+          "lemma": "być",
+          "answers": [
+            "byłem"
+          ],
+          "distractors": [
+            "byłam",
+            "jestem",
+            "byłeś"
+          ],
+          "ruleId": "pl.gram.v-past-sg"
+        },
+        {
+          "pl": "Wczoraj zwiedzałem ___.",
+          "lemma": "zamek",
+          "answers": [
+            "zamek"
+          ],
+          "distractors": [
+            "zamku",
+            "zamkiem",
+            "zamkowi"
+          ],
+          "ruleId": "pl.gram.c-acc"
+        },
+        {
+          "pl": "Do Krakowa jechałem ___.",
+          "lemma": "pociąg",
+          "answers": [
+            "pociągiem"
+          ],
+          "distractors": [
+            "pociąg",
+            "pociągu",
+            "pociągowi"
+          ],
+          "ruleId": "pl.gram.c-instr"
+        },
+        {
+          "pl": "Przedwczoraj ja (kobieta) ___ w muzeum.",
+          "lemma": "być",
+          "answers": [
+            "byłam"
+          ],
+          "distractors": [
+            "byłem",
+            "byłaś",
+            "jestem"
+          ],
+          "ruleId": "pl.gram.v-past-sg"
+        },
+        {
+          "pl": "Wczoraj odwiedziłam ___.",
+          "lemma": "koleżanka",
+          "answers": [
+            "koleżankę"
+          ],
+          "distractors": [
+            "koleżanką",
+            "koleżanki",
+            "koleżanka"
+          ],
+          "ruleId": "pl.gram.c-acc"
+        },
+        {
+          "pl": "Jechałam z ___.",
+          "lemma": "mama",
+          "answers": [
+            "mamą"
+          ],
+          "distractors": [
+            "mamę",
+            "mamy",
+            "mama"
+          ],
+          "ruleId": "pl.gram.c-instr"
+        },
+        {
+          "pl": "Tydzień temu Marek ___ w Gdańsku.",
+          "lemma": "być",
+          "answers": [
+            "był"
+          ],
+          "distractors": [
+            "była",
+            "było",
+            "jest"
+          ],
+          "ruleId": "pl.gram.v-past-sg"
+        },
+        {
+          "pl": "Anna zwiedzała stary ___.",
+          "lemma": "kościół",
+          "answers": [
+            "kościół"
+          ],
+          "distractors": [
+            "kościoła",
+            "kościołem",
+            "kościele"
+          ],
+          "ruleId": "pl.gram.c-acc"
+        },
+        {
+          "pl": "Byłem w muzeum z ___.",
+          "lemma": "kolega",
+          "answers": [
+            "kolegą"
+          ],
+          "distractors": [
+            "kolegę",
+            "kolegi",
+            "kolega"
+          ],
+          "ruleId": "pl.gram.c-instr"
+        },
+        {
+          "pl": "Miesiąc temu Anna ___ w Krakowie.",
+          "lemma": "być",
+          "answers": [
+            "była"
+          ],
+          "distractors": [
+            "był",
+            "było",
+            "jest"
+          ],
+          "ruleId": "pl.gram.v-past-sg"
+        },
+        {
+          "pl": "W zeszłym tygodniu kupiłem ___.",
+          "lemma": "bilet",
+          "answers": [
+            "bilet"
+          ],
+          "distractors": [
+            "biletu",
+            "biletem",
+            "biletowi"
+          ],
+          "ruleId": "pl.gram.c-acc"
+        },
+        {
+          "pl": "Wczoraj jechałam ___.",
+          "lemma": "tramwaj",
+          "answers": [
+            "tramwajem"
+          ],
+          "distractors": [
+            "tramwaju",
+            "tramwaj",
+            "tramwajowi"
+          ],
+          "ruleId": "pl.gram.c-instr"
+        },
+        {
+          "pl": "W zeszłym tygodniu dziecko ___ chore.",
+          "lemma": "być",
+          "answers": [
+            "było"
+          ],
+          "distractors": [
+            "był",
+            "była",
+            "jest"
+          ],
+          "ruleId": "pl.gram.v-past-sg"
+        },
+        {
+          "pl": "Wczoraj ty (mężczyzna) ___ w pracy.",
+          "lemma": "być",
+          "answers": [
+            "byłeś"
+          ],
+          "distractors": [
+            "byłaś",
+            "byłem",
+            "jesteś"
+          ],
+          "ruleId": "pl.gram.v-past-sg"
+        },
+        {
+          "pl": "Wczoraj ty (kobieta) ___ na spacerze.",
+          "lemma": "być",
+          "answers": [
+            "byłaś"
+          ],
+          "distractors": [
+            "byłeś",
+            "byłam",
+            "jesteś"
+          ],
+          "ruleId": "pl.gram.v-past-sg"
+        },
+        {
+          "pl": "Wczoraj ona ___ zamek.",
+          "lemma": "odwiedzać",
+          "answers": [
+            "odwiedzała"
+          ],
+          "distractors": [
+            "odwiedzał",
+            "odwiedzało",
+            "odwiedza"
+          ],
+          "ruleId": "pl.gram.v-past-sg"
+        }
+      ],
+      "responses": [
+        {
+          "question": "Uzupełnij: Wczoraj ja (mężczyzna, być) w domu.",
+          "answers": [
+            "Wczoraj ja byłem w domu",
+            "Wczoraj byłem w domu"
+          ],
+          "ruleId": "pl.gram.v-past-sg"
+        },
+        {
+          "question": "Uzupełnij: Anna tydzień temu (być) w Gdańsku.",
+          "answers": [
+            "Anna tydzień temu była w Gdańsku"
+          ],
+          "ruleId": "pl.gram.v-past-sg"
+        },
+        {
+          "question": "Uzupełnij: Do Warszawy jechałem (pociąg).",
+          "answers": [
+            "Do Warszawy jechałem pociągiem"
+          ],
+          "ruleId": "pl.gram.c-instr"
+        },
+        {
+          "question": "Uzupełnij: Wczoraj widziałem (koleżanka).",
+          "answers": [
+            "Wczoraj widziałem koleżankę"
+          ],
+          "ruleId": "pl.gram.c-acc"
+        }
+      ]
+    },
+    "1012": {
+      "gaps": [
+        {
+          "pl": "Wczoraj ja (mężczyzna) ___ książkę.",
+          "lemma": "czytać",
+          "answers": [
+            "czytałem"
+          ],
+          "distractors": [
+            "czytałam",
+            "czytałeś",
+            "czytam"
+          ],
+          "ruleId": "pl.gram.v-past-sg"
+        },
+        {
+          "pl": "Wczoraj my (same kobiety) ___ naczynia.",
+          "lemma": "myć",
+          "answers": [
+            "myłyśmy"
+          ],
+          "distractors": [
+            "myliśmy",
+            "myłyście",
+            "myją"
+          ],
+          "ruleId": "pl.gram.v-past-pl"
+        },
+        {
+          "pl": "Dziewczyny ___ wczoraj ubrania.",
+          "lemma": "prasować",
+          "answers": [
+            "prasowały"
+          ],
+          "distractors": [
+            "prasowali",
+            "prasuje",
+            "prasują"
+          ],
+          "ruleId": "pl.gram.masc-personal"
+        },
+        {
+          "pl": "Do pracy jechałem ___.",
+          "lemma": "samochód",
+          "answers": [
+            "samochodem"
+          ],
+          "distractors": [
+            "samochodu",
+            "samochód",
+            "samochodzie"
+          ],
+          "ruleId": "pl.gram.c-instr"
+        },
+        {
+          "pl": "Wczoraj ja (kobieta) ___ pranie.",
+          "lemma": "robić",
+          "answers": [
+            "robiłam"
+          ],
+          "distractors": [
+            "robiłem",
+            "robiłaś",
+            "robię"
+          ],
+          "ruleId": "pl.gram.v-past-sg"
+        },
+        {
+          "pl": "Wczoraj my (mężczyźni) ___ obiad.",
+          "lemma": "gotować",
+          "answers": [
+            "gotowaliśmy"
+          ],
+          "distractors": [
+            "gotowałyśmy",
+            "gotowaliście",
+            "gotujemy"
+          ],
+          "ruleId": "pl.gram.v-past-pl"
+        },
+        {
+          "pl": "Chłopcy ___ wczoraj pokój.",
+          "lemma": "odkurzać",
+          "answers": [
+            "odkurzali"
+          ],
+          "distractors": [
+            "odkurzały",
+            "odkurza",
+            "odkurzają"
+          ],
+          "ruleId": "pl.gram.masc-personal"
+        },
+        {
+          "pl": "Do Gdańska jechałyśmy ___.",
+          "lemma": "pociąg",
+          "answers": [
+            "pociągiem"
+          ],
+          "distractors": [
+            "pociągu",
+            "pociąg",
+            "pociągowi"
+          ],
+          "ruleId": "pl.gram.c-instr"
+        },
+        {
+          "pl": "Wczoraj Tomek ___ dużo czasu.",
+          "lemma": "mieć",
+          "answers": [
+            "miał"
+          ],
+          "distractors": [
+            "miała",
+            "miało",
+            "ma"
+          ],
+          "ruleId": "pl.gram.v-past-sg"
+        },
+        {
+          "pl": "Wczoraj wy (same kobiety) ___ mieszkanie.",
+          "lemma": "sprzątać",
+          "answers": [
+            "sprzątałyście"
+          ],
+          "distractors": [
+            "sprzątaliście",
+            "sprzątałyśmy",
+            "sprzątacie"
+          ],
+          "ruleId": "pl.gram.v-past-pl"
+        },
+        {
+          "pl": "Wczoraj Kasia i Tomek ___ miasto.",
+          "lemma": "zwiedzać",
+          "answers": [
+            "zwiedzali"
+          ],
+          "distractors": [
+            "zwiedzały",
+            "zwiedza",
+            "zwiedzamy"
+          ],
+          "ruleId": "pl.gram.masc-personal"
+        },
+        {
+          "pl": "Wczoraj Ola ___ śniadanie.",
+          "lemma": "jeść",
+          "answers": [
+            "jadła"
+          ],
+          "distractors": [
+            "jadł",
+            "jadło",
+            "je"
+          ],
+          "ruleId": "pl.gram.v-past-sg"
+        },
+        {
+          "pl": "Wczoraj wy (mężczyźni) ___ zakupy.",
+          "lemma": "robić",
+          "answers": [
+            "robiliście"
+          ],
+          "distractors": [
+            "robiłyście",
+            "robiliśmy",
+            "robicie"
+          ],
+          "ruleId": "pl.gram.v-past-pl"
+        },
+        {
+          "pl": "Wczoraj dzieci ___ śniadanie.",
+          "lemma": "jeść",
+          "answers": [
+            "jadły"
+          ],
+          "distractors": [
+            "jedli",
+            "jadło",
+            "jedzą"
+          ],
+          "ruleId": "pl.gram.masc-personal"
+        },
+        {
+          "pl": "Wczoraj dziecko ___ iść do parku.",
+          "lemma": "chcieć",
+          "answers": [
+            "chciało"
+          ],
+          "distractors": [
+            "chciała",
+            "chciał",
+            "chce"
+          ],
+          "ruleId": "pl.gram.v-past-sg"
+        },
+        {
+          "pl": "Wczoraj Marek ___ do sklepu.",
+          "lemma": "iść",
+          "answers": [
+            "szedł"
+          ],
+          "distractors": [
+            "szła",
+            "szło",
+            "idzie"
+          ],
+          "ruleId": "pl.gram.v-past-sg"
+        }
+      ],
+      "responses": [
+        {
+          "question": "Uzupełnij: Wczoraj Ola (iść) do sklepu.",
+          "answers": [
+            "Wczoraj Ola szła do sklepu"
+          ],
+          "ruleId": "pl.gram.v-past-sg"
+        },
+        {
+          "question": "Uzupełnij: Wczoraj my (mężczyźni, jeść) obiad.",
+          "answers": [
+            "Wczoraj my jedliśmy obiad",
+            "Wczoraj jedliśmy obiad"
+          ],
+          "ruleId": "pl.gram.v-past-pl"
+        },
+        {
+          "question": "Uzupełnij: Wczoraj dziewczyny (myć) naczynia.",
+          "answers": [
+            "Wczoraj dziewczyny myły naczynia"
+          ],
+          "ruleId": "pl.gram.masc-personal"
+        },
+        {
+          "question": "Uzupełnij: Wczoraj jechałem (autobus).",
+          "answers": [
+            "Wczoraj jechałem autobusem"
+          ],
+          "ruleId": "pl.gram.c-instr"
+        }
+      ]
+    },
+    "1013": {
+      "gaps": [
+        {
+          "pl": "Marek jest znanym ___.",
+          "lemma": "aktor",
+          "answers": [
+            "aktorem"
+          ],
+          "distractors": [
+            "aktor",
+            "aktora",
+            "aktorze"
+          ],
+          "ruleId": "pl.gram.c-instr"
+        },
+        {
+          "pl": "Widzę znanego ___.",
+          "lemma": "aktor",
+          "answers": [
+            "aktora"
+          ],
+          "distractors": [
+            "aktor",
+            "aktorem",
+            "aktorze"
+          ],
+          "ruleId": "pl.gram.c-acc"
+        },
+        {
+          "pl": "Widziałem Marka. Widziałem ___.",
+          "lemma": "on",
+          "answers": [
+            "go"
+          ],
+          "distractors": [
+            "jego",
+            "nim",
+            "niego"
+          ],
+          "ruleId": "pl.gram.p-personal"
+        },
+        {
+          "pl": "Wczoraj ja (mężczyzna) ___ film.",
+          "lemma": "widzieć",
+          "answers": [
+            "widziałem"
+          ],
+          "distractors": [
+            "widziałam",
+            "widziałeś",
+            "widzę"
+          ],
+          "ruleId": "pl.gram.v-past-sg"
+        },
+        {
+          "pl": "Rozmawiam z ładną ___.",
+          "lemma": "dziewczyna",
+          "answers": [
+            "dziewczyną"
+          ],
+          "distractors": [
+            "dziewczynę",
+            "dziewczyny",
+            "dziewczyna"
+          ],
+          "ruleId": "pl.gram.c-instr"
+        },
+        {
+          "pl": "Spotykam ładną ___.",
+          "lemma": "dziewczyna",
+          "answers": [
+            "dziewczynę"
+          ],
+          "distractors": [
+            "dziewczyna",
+            "dziewczyny",
+            "dziewczyną"
+          ],
+          "ruleId": "pl.gram.c-acc"
+        },
+        {
+          "pl": "Byłem z Anną. Byłem z ___.",
+          "lemma": "ona",
+          "answers": [
+            "nią"
+          ],
+          "distractors": [
+            "ją",
+            "jej",
+            "niej"
+          ],
+          "ruleId": "pl.gram.p-personal"
+        },
+        {
+          "pl": "Wczoraj Ola ___ w kinie.",
+          "lemma": "być",
+          "answers": [
+            "była"
+          ],
+          "distractors": [
+            "był",
+            "było",
+            "jest"
+          ],
+          "ruleId": "pl.gram.v-past-sg"
+        },
+        {
+          "pl": "Do kina jadę ___.",
+          "lemma": "tramwaj",
+          "answers": [
+            "tramwajem"
+          ],
+          "distractors": [
+            "tramwaj",
+            "tramwaju",
+            "tramwajowi"
+          ],
+          "ruleId": "pl.gram.c-instr"
+        },
+        {
+          "pl": "Kupuję ___ do kina.",
+          "lemma": "bilet",
+          "answers": [
+            "bilet"
+          ],
+          "distractors": [
+            "biletu",
+            "biletem",
+            "biletowi"
+          ],
+          "ruleId": "pl.gram.c-acc"
+        },
+        {
+          "pl": "Patrzę na dzieci. Patrzę na ___.",
+          "lemma": "one",
+          "answers": [
+            "nie"
+          ],
+          "distractors": [
+            "je",
+            "nich",
+            "im"
+          ],
+          "ruleId": "pl.gram.p-personal"
+        },
+        {
+          "pl": "Wczoraj ty (kobieta) ___ do kina.",
+          "lemma": "iść",
+          "answers": [
+            "szłaś"
+          ],
+          "distractors": [
+            "szedłeś",
+            "szłam",
+            "idziesz"
+          ],
+          "ruleId": "pl.gram.v-past-sg"
+        },
+        {
+          "pl": "Jestem dobrym ___.",
+          "lemma": "uczeń",
+          "answers": [
+            "uczniem"
+          ],
+          "distractors": [
+            "uczeń",
+            "ucznia",
+            "uczniu"
+          ],
+          "ruleId": "pl.gram.c-instr"
+        },
+        {
+          "pl": "Lubię polskie ___.",
+          "lemma": "kino",
+          "answers": [
+            "kino"
+          ],
+          "distractors": [
+            "kina",
+            "kinem",
+            "kinie"
+          ],
+          "ruleId": "pl.gram.c-acc"
+        },
+        {
+          "pl": "Spotkałam koleżanki. Spotkałam ___.",
+          "lemma": "one",
+          "answers": [
+            "je"
+          ],
+          "distractors": [
+            "ich",
+            "im",
+            "nimi"
+          ],
+          "ruleId": "pl.gram.p-personal"
+        },
+        {
+          "pl": "Tomek ___ bilet wczoraj.",
+          "lemma": "kupić",
+          "answers": [
+            "kupił"
+          ],
+          "distractors": [
+            "kupiła",
+            "kupiło",
+            "kupi"
+          ],
+          "ruleId": "pl.gram.v-past-sg"
+        }
+      ],
+      "responses": [
+        {
+          "question": "Uzupełnij: To jest aktor. On jest (znany aktor).",
+          "answers": [
+            "On jest znanym aktorem"
+          ],
+          "ruleId": "pl.gram.c-instr"
+        },
+        {
+          "question": "Uzupełnij: Wczoraj widziałem (znany aktor).",
+          "answers": [
+            "Wczoraj widziałem znanego aktora"
+          ],
+          "ruleId": "pl.gram.c-acc"
+        },
+        {
+          "question": "Zastąp Annę zaimkiem: Rozmawiam z Anną.",
+          "answers": [
+            "Rozmawiam z nią"
+          ],
+          "ruleId": "pl.gram.p-personal"
+        },
+        {
+          "question": "Uzupełnij: Ona wczoraj (być) w kinie.",
+          "answers": [
+            "Ona wczoraj była w kinie"
+          ],
+          "ruleId": "pl.gram.v-past-sg"
+        }
+      ]
+    },
+    "1014": {
+      "gaps": [
+        {
+          "pl": "To ___ brat.",
+          "lemma": "mój",
+          "answers": [
+            "mój"
+          ],
+          "distractors": [
+            "moja",
+            "moje",
+            "mojego"
+          ],
+          "ruleId": "pl.gram.p-possessive"
+        },
+        {
+          "pl": "To moja ___.",
+          "lemma": "rodzina",
+          "answers": [
+            "rodzina"
+          ],
+          "distractors": [
+            "rodzinę",
+            "rodziną",
+            "rodziny"
+          ],
+          "ruleId": "pl.gram.c-nom"
+        },
+        {
+          "pl": "Odwiedzam ___.",
+          "lemma": "babcia",
+          "answers": [
+            "babcię"
+          ],
+          "distractors": [
+            "babcią",
+            "babcia",
+            "babci"
+          ],
+          "ruleId": "pl.gram.c-acc"
+        },
+        {
+          "pl": "Rozmawiam z moją ___.",
+          "lemma": "mama",
+          "answers": [
+            "mamą"
+          ],
+          "distractors": [
+            "mamę",
+            "mamy",
+            "mama"
+          ],
+          "ruleId": "pl.gram.c-instr"
+        },
+        {
+          "pl": "W dzieciństwie mama ___ w małym mieście.",
+          "lemma": "mieszkać",
+          "answers": [
+            "mieszkała"
+          ],
+          "distractors": [
+            "mieszkał",
+            "mieszkało",
+            "mieszka"
+          ],
+          "ruleId": "pl.gram.v-past-sg"
+        },
+        {
+          "pl": "To ___ mama.",
+          "lemma": "twój",
+          "answers": [
+            "twoja"
+          ],
+          "distractors": [
+            "twój",
+            "twoje",
+            "twojej"
+          ],
+          "ruleId": "pl.gram.p-possessive"
+        },
+        {
+          "pl": "To mój ___.",
+          "lemma": "tata",
+          "answers": [
+            "tata"
+          ],
+          "distractors": [
+            "tatę",
+            "tatą",
+            "taty"
+          ],
+          "ruleId": "pl.gram.c-nom"
+        },
+        {
+          "pl": "Widzę mojego ___.",
+          "lemma": "brat",
+          "answers": [
+            "brata"
+          ],
+          "distractors": [
+            "brat",
+            "bratem",
+            "bracie"
+          ],
+          "ruleId": "pl.gram.c-acc"
+        },
+        {
+          "pl": "Idę z moim ___.",
+          "lemma": "tata",
+          "answers": [
+            "tatą"
+          ],
+          "distractors": [
+            "tatę",
+            "taty",
+            "tata"
+          ],
+          "ruleId": "pl.gram.c-instr"
+        },
+        {
+          "pl": "W dzieciństwie tata ___ w piłkę.",
+          "lemma": "grać",
+          "answers": [
+            "grał"
+          ],
+          "distractors": [
+            "grała",
+            "grało",
+            "gra"
+          ],
+          "ruleId": "pl.gram.v-past-sg"
+        },
+        {
+          "pl": "To ___ dziecko.",
+          "lemma": "nasz",
+          "answers": [
+            "nasze"
+          ],
+          "distractors": [
+            "nasz",
+            "nasza",
+            "naszego"
+          ],
+          "ruleId": "pl.gram.p-possessive"
+        },
+        {
+          "pl": "To moje ___.",
+          "lemma": "dziecko",
+          "answers": [
+            "dziecko"
+          ],
+          "distractors": [
+            "dziecka",
+            "dzieckiem",
+            "dziecku"
+          ],
+          "ruleId": "pl.gram.c-nom"
+        },
+        {
+          "pl": "Kocham moją ___.",
+          "lemma": "rodzina",
+          "answers": [
+            "rodzinę"
+          ],
+          "distractors": [
+            "rodziną",
+            "rodzina",
+            "rodziny"
+          ],
+          "ruleId": "pl.gram.c-acc"
+        },
+        {
+          "pl": "Ona jest moją ___.",
+          "lemma": "siostra",
+          "answers": [
+            "siostrą"
+          ],
+          "distractors": [
+            "siostrę",
+            "siostry",
+            "siostra"
+          ],
+          "ruleId": "pl.gram.c-instr"
+        },
+        {
+          "pl": "Jako dziecko ja (kobieta) ___ z babcią.",
+          "lemma": "mieszkać",
+          "answers": [
+            "mieszkałam"
+          ],
+          "distractors": [
+            "mieszkałem",
+            "mieszkałaś",
+            "mieszkam"
+          ],
+          "ruleId": "pl.gram.v-past-sg"
+        },
+        {
+          "pl": "Widzę ___ babcię.",
+          "lemma": "mój",
+          "answers": [
+            "moją"
+          ],
+          "distractors": [
+            "moja",
+            "mojej",
+            "moje"
+          ],
+          "ruleId": "pl.gram.p-possessive"
+        }
+      ],
+      "responses": [
+        {
+          "question": "Uzupełnij: To (mój) (babcia).",
+          "answers": [
+            "To moja babcia"
+          ],
+          "ruleId": "pl.gram.p-possessive"
+        },
+        {
+          "question": "Uzupełnij: Widzę (mój brat).",
+          "answers": [
+            "Widzę mojego brata"
+          ],
+          "ruleId": "pl.gram.c-acc"
+        },
+        {
+          "question": "Uzupełnij: Rozmawiam z (mój tata).",
+          "answers": [
+            "Rozmawiam z moim tatą"
+          ],
+          "ruleId": "pl.gram.c-instr"
+        },
+        {
+          "question": "Uzupełnij: Babcia w dzieciństwie (mieszkać) na wsi.",
+          "answers": [
+            "Babcia w dzieciństwie mieszkała na wsi"
+          ],
+          "ruleId": "pl.gram.v-past-sg"
+        }
+      ]
+    },
+    "1015": {
+      "gaps": [
+        {
+          "pl": "Kupuję czarną ___.",
+          "lemma": "kurtka",
+          "answers": [
+            "kurtkę"
+          ],
+          "distractors": [
+            "kurtka",
+            "kurtki",
+            "kurtką"
+          ],
+          "ruleId": "pl.gram.c-acc"
+        },
+        {
+          "pl": "Ubieram się w ___.",
+          "lemma": "dres",
+          "answers": [
+            "dres"
+          ],
+          "distractors": [
+            "dresu",
+            "dresem",
+            "dresie"
+          ],
+          "ruleId": "pl.gram.c-acc-prepositions"
+        },
+        {
+          "pl": "Te buty są za ___.",
+          "lemma": "mały",
+          "answers": [
+            "małe"
+          ],
+          "distractors": [
+            "mała",
+            "mały",
+            "małego"
+          ],
+          "ruleId": "pl.gram.k-adj-agreement"
+        },
+        {
+          "pl": "Ja ___ się rano.",
+          "lemma": "ubierać",
+          "answers": [
+            "ubieram"
+          ],
+          "distractors": [
+            "ubierasz",
+            "ubiera",
+            "ubierają"
+          ],
+          "ruleId": "pl.gram.v-reflexive"
+        },
+        {
+          "pl": "Mam dwie ___.",
+          "lemma": "czapka",
+          "answers": [
+            "czapki"
+          ],
+          "distractors": [
+            "czapek",
+            "czapkę",
+            "czapką"
+          ],
+          "ruleId": "pl.gram.number"
+        },
+        {
+          "pl": "Przymierzam niebieskie ___.",
+          "lemma": "spodnie",
+          "answers": [
+            "spodnie"
+          ],
+          "distractors": [
+            "spodni",
+            "spodniami",
+            "spodniach"
+          ],
+          "ruleId": "pl.gram.c-acc"
+        },
+        {
+          "pl": "Ona ubiera się w długą ___.",
+          "lemma": "sukienka",
+          "answers": [
+            "sukienkę"
+          ],
+          "distractors": [
+            "sukienka",
+            "sukienki",
+            "sukienką"
+          ],
+          "ruleId": "pl.gram.c-acc-prepositions"
+        },
+        {
+          "pl": "Ta kurtka jest zbyt ___.",
+          "lemma": "duży",
+          "answers": [
+            "duża"
+          ],
+          "distractors": [
+            "duży",
+            "duże",
+            "dużego"
+          ],
+          "ruleId": "pl.gram.k-adj-agreement"
+        },
+        {
+          "pl": "Ty ___ się szybko.",
+          "lemma": "ubierać",
+          "answers": [
+            "ubierasz"
+          ],
+          "distractors": [
+            "ubieram",
+            "ubiera",
+            "ubierają"
+          ],
+          "ruleId": "pl.gram.v-reflexive"
+        },
+        {
+          "pl": "Kupuję trzy ___.",
+          "lemma": "szalik",
+          "answers": [
+            "szaliki"
+          ],
+          "distractors": [
+            "szalików",
+            "szalika",
+            "szalikiem"
+          ],
+          "ruleId": "pl.gram.number"
+        },
+        {
+          "pl": "Zakładam białą ___.",
+          "lemma": "koszulka",
+          "answers": [
+            "koszulkę"
+          ],
+          "distractors": [
+            "koszulka",
+            "koszulki",
+            "koszulką"
+          ],
+          "ruleId": "pl.gram.c-acc"
+        },
+        {
+          "pl": "Dziecko ubiera się w ciepły ___.",
+          "lemma": "sweter",
+          "answers": [
+            "sweter"
+          ],
+          "distractors": [
+            "swetra",
+            "swetrem",
+            "swetrze"
+          ],
+          "ruleId": "pl.gram.c-acc-prepositions"
+        },
+        {
+          "pl": "Ten płaszcz jest za ___.",
+          "lemma": "długi",
+          "answers": [
+            "długi"
+          ],
+          "distractors": [
+            "długa",
+            "długie",
+            "długiego"
+          ],
+          "ruleId": "pl.gram.k-adj-agreement"
+        },
+        {
+          "pl": "Oni ___ się na spacer.",
+          "lemma": "ubierać",
+          "answers": [
+            "ubierają"
+          ],
+          "distractors": [
+            "ubiera",
+            "ubieramy",
+            "ubieracie"
+          ],
+          "ruleId": "pl.gram.v-reflexive"
+        },
+        {
+          "pl": "W szafie wiszą cztery ___.",
+          "lemma": "płaszcz",
+          "answers": [
+            "płaszcze"
+          ],
+          "distractors": [
+            "płaszczy",
+            "płaszczem",
+            "płaszcza"
+          ],
+          "ruleId": "pl.gram.number"
+        },
+        {
+          "pl": "Noszę ___ spodnie.",
+          "lemma": "czarny",
+          "answers": [
+            "czarne"
+          ],
+          "distractors": [
+            "czarna",
+            "czarny",
+            "czarnych"
+          ],
+          "ruleId": "pl.gram.k-adj-agreement"
+        }
+      ],
+      "responses": [
+        {
+          "question": "Uzupełnij: Ubieram się w (czarny dres).",
+          "answers": [
+            "Ubieram się w czarny dres"
+          ],
+          "ruleId": "pl.gram.c-acc-prepositions"
+        },
+        {
+          "question": "Uzupełnij: Ta bluza jest za (mały).",
+          "answers": [
+            "Ta bluza jest za mała"
+          ],
+          "ruleId": "pl.gram.k-adj-agreement"
+        },
+        {
+          "question": "Zmień na liczbę mnogą: To jest ciepła kurtka.",
+          "answers": [
+            "To są ciepłe kurtki"
+          ],
+          "ruleId": "pl.gram.number"
+        },
+        {
+          "question": "Zapisz słowami: Kupuję 2 (czapka).",
+          "answers": [
+            "Kupuję dwie czapki"
+          ],
+          "ruleId": "pl.gram.number"
+        }
+      ]
+    },
+    "1016": {
+      "gaps": [
+        {
+          "pl": "Dzisiaj jest ___ stycznia (1).",
+          "lemma": "1",
+          "answers": [
+            "pierwszy"
+          ],
+          "distractors": [
+            "pierwszego",
+            "pierwsza",
+            "pierwszej"
+          ],
+          "ruleId": "pl.gram.n-ordinal"
+        },
+        {
+          "pl": "Spotkamy się ___ maja (5).",
+          "lemma": "5",
+          "answers": [
+            "piątego"
+          ],
+          "distractors": [
+            "piąty",
+            "piąta",
+            "piątej"
+          ],
+          "ruleId": "pl.gram.n-date-time"
+        },
+        {
+          "pl": "Dzisiaj jest ___ lutego (12).",
+          "lemma": "12",
+          "answers": [
+            "dwunasty"
+          ],
+          "distractors": [
+            "dwunastego",
+            "dwunasta",
+            "dwunastej"
+          ],
+          "ruleId": "pl.gram.n-ordinal"
+        },
+        {
+          "pl": "Mam urodziny ___ lipca (12).",
+          "lemma": "12",
+          "answers": [
+            "dwunastego"
+          ],
+          "distractors": [
+            "dwunasty",
+            "dwunasta",
+            "dwunastej"
+          ],
+          "ruleId": "pl.gram.n-date-time"
+        },
+        {
+          "pl": "Jutro będzie ___ marca (20).",
+          "lemma": "20",
+          "answers": [
+            "dwudziesty"
+          ],
+          "distractors": [
+            "dwudziestego",
+            "dwudziesta",
+            "dwudziestej"
+          ],
+          "ruleId": "pl.gram.n-ordinal"
+        },
+        {
+          "pl": "Wyjeżdżam ___ sierpnia (8).",
+          "lemma": "8",
+          "answers": [
+            "ósmego"
+          ],
+          "distractors": [
+            "ósmy",
+            "ósma",
+            "ósmej"
+          ],
+          "ruleId": "pl.gram.n-date-time"
+        },
+        {
+          "pl": "Dzisiaj jest ___ maja (3).",
+          "lemma": "3",
+          "answers": [
+            "trzeci"
+          ],
+          "distractors": [
+            "trzeciego",
+            "trzecia",
+            "trzeciej"
+          ],
+          "ruleId": "pl.gram.n-ordinal"
+        },
+        {
+          "pl": "Wrócę ___ października (21).",
+          "lemma": "21",
+          "answers": [
+            "dwudziestego pierwszego"
+          ],
+          "distractors": [
+            "dwudziesty pierwszy",
+            "dwudziesta pierwsza",
+            "dwudziestej pierwszej"
+          ],
+          "ruleId": "pl.gram.n-date-time"
+        },
+        {
+          "pl": "Wczoraj był ___ lipca (2).",
+          "lemma": "2",
+          "answers": [
+            "drugi"
+          ],
+          "distractors": [
+            "drugiego",
+            "druga",
+            "drugiej"
+          ],
+          "ruleId": "pl.gram.n-ordinal"
+        },
+        {
+          "pl": "Dzisiaj jest szósty ___.",
+          "lemma": "marzec",
+          "answers": [
+            "marca"
+          ],
+          "distractors": [
+            "marzec",
+            "marcem",
+            "marcu"
+          ],
+          "ruleId": "pl.gram.n-date-time"
+        },
+        {
+          "pl": "Dzisiaj jest ___ listopada (11).",
+          "lemma": "11",
+          "answers": [
+            "jedenasty"
+          ],
+          "distractors": [
+            "jedenastego",
+            "jedenasta",
+            "jedenastej"
+          ],
+          "ruleId": "pl.gram.n-ordinal"
+        },
+        {
+          "pl": "Spotkanie jest piątego ___.",
+          "lemma": "wrzesień",
+          "answers": [
+            "września"
+          ],
+          "distractors": [
+            "wrzesień",
+            "wrześniem",
+            "wrześniu"
+          ],
+          "ruleId": "pl.gram.n-date-time"
+        },
+        {
+          "pl": "Dzisiaj jest ___ grudnia (24).",
+          "lemma": "24",
+          "answers": [
+            "dwudziesty czwarty"
+          ],
+          "distractors": [
+            "dwudziestego czwartego",
+            "dwudziesta czwarta",
+            "dwudziestej czwartej"
+          ],
+          "ruleId": "pl.gram.n-ordinal"
+        },
+        {
+          "pl": "Dzisiaj jest pierwszy ___.",
+          "lemma": "czerwiec",
+          "answers": [
+            "czerwca"
+          ],
+          "distractors": [
+            "czerwiec",
+            "czerwcu",
+            "czerwcem"
+          ],
+          "ruleId": "pl.gram.n-date-time"
+        },
+        {
+          "pl": "Jutro będzie ___ kwietnia (30).",
+          "lemma": "30",
+          "answers": [
+            "trzydziesty"
+          ],
+          "distractors": [
+            "trzydziestego",
+            "trzydziesta",
+            "trzydziestej"
+          ],
+          "ruleId": "pl.gram.n-ordinal"
+        },
+        {
+          "pl": "Wyjazd jest trzeciego ___.",
+          "lemma": "luty",
+          "answers": [
+            "lutego"
+          ],
+          "distractors": [
+            "luty",
+            "lutym",
+            "lutemu"
+          ],
+          "ruleId": "pl.gram.n-date-time"
+        }
+      ],
+      "responses": [
+        {
+          "question": "Zapisz datę słownie: Dzisiaj jest 12.02.",
+          "answers": [
+            "Dzisiaj jest dwunasty lutego"
+          ],
+          "ruleId": "pl.gram.n-date-time"
+        },
+        {
+          "question": "Zapisz datę słownie: Spotkamy się 14.03.",
+          "answers": [
+            "Spotkamy się czternastego marca"
+          ],
+          "ruleId": "pl.gram.n-date-time"
+        },
+        {
+          "question": "Zapisz datę słownie: Wyjeżdżam 01.08.",
+          "answers": [
+            "Wyjeżdżam pierwszego sierpnia"
+          ],
+          "ruleId": "pl.gram.n-date-time"
+        },
+        {
+          "question": "Zapisz datę słownie: Dzisiaj jest 21.11.",
+          "answers": [
+            "Dzisiaj jest dwudziesty pierwszy listopada"
+          ],
+          "ruleId": "pl.gram.n-date-time"
+        }
+      ]
+    },
+    "1017": {
+      "gaps": [
+        {
+          "pl": "Jest ___ (8:00).",
+          "lemma": "8",
+          "answers": [
+            "ósma"
+          ],
+          "distractors": [
+            "ósmy",
+            "ósmej",
+            "ósmego"
+          ],
+          "ruleId": "pl.gram.n-date-time"
+        },
+        {
+          "pl": "To ___ godzina spotkania (3).",
+          "lemma": "3",
+          "answers": [
+            "trzecia"
+          ],
+          "distractors": [
+            "trzeci",
+            "trzeciego",
+            "trzeciej"
+          ],
+          "ruleId": "pl.gram.n-ordinal"
+        },
+        {
+          "pl": "Jest ___ piętnaście (9:15).",
+          "lemma": "9",
+          "answers": [
+            "dziewiąta"
+          ],
+          "distractors": [
+            "dziewiątej",
+            "dziewiąty",
+            "dziewiątego"
+          ],
+          "ruleId": "pl.gram.n-date-time"
+        },
+        {
+          "pl": "Jest ___ trzydzieści (11:30).",
+          "lemma": "11",
+          "answers": [
+            "jedenasta"
+          ],
+          "distractors": [
+            "jedenasty",
+            "jedenastej",
+            "jedenastego"
+          ],
+          "ruleId": "pl.gram.n-ordinal"
+        },
+        {
+          "pl": "Jest ___ trzydzieści (7:30).",
+          "lemma": "7",
+          "answers": [
+            "siódma"
+          ],
+          "distractors": [
+            "siódmy",
+            "siódmej",
+            "siódmego"
+          ],
+          "ruleId": "pl.gram.n-date-time"
+        },
+        {
+          "pl": "Jest ___ piętnaście (12:15).",
+          "lemma": "12",
+          "answers": [
+            "dwunasta"
+          ],
+          "distractors": [
+            "dwunasty",
+            "dwunastej",
+            "dwunastego"
+          ],
+          "ruleId": "pl.gram.n-ordinal"
+        },
+        {
+          "pl": "Zaczynam pracę o ___ (8:00).",
+          "lemma": "8",
+          "answers": [
+            "ósmej"
+          ],
+          "distractors": [
+            "ósma",
+            "ósmy",
+            "ósmego"
+          ],
+          "ruleId": "pl.gram.n-date-time"
+        },
+        {
+          "pl": "Pociąg odjeżdża o ___ piętnaście (10:15).",
+          "lemma": "10",
+          "answers": [
+            "dziesiątej"
+          ],
+          "distractors": [
+            "dziesiąta",
+            "dziesiąty",
+            "dziesiątego"
+          ],
+          "ruleId": "pl.gram.n-date-time"
+        },
+        {
+          "pl": "Spotkamy się o ___ trzydzieści (6:30).",
+          "lemma": "6",
+          "answers": [
+            "szóstej"
+          ],
+          "distractors": [
+            "szósta",
+            "szósty",
+            "szóstego"
+          ],
+          "ruleId": "pl.gram.n-date-time"
+        },
+        {
+          "pl": "Jest dziesiąta ___ (10:20).",
+          "lemma": "20",
+          "answers": [
+            "dwadzieścia"
+          ],
+          "distractors": [
+            "dwudziesta",
+            "dwudziestej",
+            "dwudziesty"
+          ],
+          "ruleId": "pl.gram.n-date-time"
+        },
+        {
+          "pl": "Jadę o dziewiątej ___ (9:10).",
+          "lemma": "10",
+          "answers": [
+            "dziesięć"
+          ],
+          "distractors": [
+            "dziesiąta",
+            "dziesiątej",
+            "dziesiąty"
+          ],
+          "ruleId": "pl.gram.n-date-time"
+        },
+        {
+          "pl": "Jest dwunasta ___ (12:45).",
+          "lemma": "45",
+          "answers": [
+            "czterdzieści pięć"
+          ],
+          "distractors": [
+            "czterdziesta piąta",
+            "czterdziestej piątej",
+            "czterdziesty piąty"
+          ],
+          "ruleId": "pl.gram.n-date-time"
+        },
+        {
+          "pl": "Wstaję o ___ (5:00).",
+          "lemma": "5",
+          "answers": [
+            "piątej"
+          ],
+          "distractors": [
+            "piąta",
+            "piąty",
+            "piątego"
+          ],
+          "ruleId": "pl.gram.n-date-time"
+        },
+        {
+          "pl": "Zegar wskazuje ___ (4:00).",
+          "lemma": "4",
+          "answers": [
+            "czwartą"
+          ],
+          "distractors": [
+            "czwarta",
+            "czwartej",
+            "czwarty"
+          ],
+          "ruleId": "pl.gram.n-date-time"
+        },
+        {
+          "pl": "Lekcja jest o ___ (13:00).",
+          "lemma": "13",
+          "answers": [
+            "trzynastej"
+          ],
+          "distractors": [
+            "trzynasta",
+            "trzynasty",
+            "trzynastego"
+          ],
+          "ruleId": "pl.gram.n-date-time"
+        },
+        {
+          "pl": "Budzik dzwoni o ___ (7:00).",
+          "lemma": "7",
+          "answers": [
+            "siódmej"
+          ],
+          "distractors": [
+            "siódma",
+            "siódmy",
+            "siódmego"
+          ],
+          "ruleId": "pl.gram.n-date-time"
+        }
+      ],
+      "responses": [
+        {
+          "question": "Zapisz słowami: Jest 8:15.",
+          "answers": [
+            "Jest ósma piętnaście"
+          ],
+          "ruleId": "pl.gram.n-date-time"
+        },
+        {
+          "question": "Zapisz słowami: Zaczynam pracę o 9:30.",
+          "answers": [
+            "Zaczynam pracę o dziewiątej trzydzieści"
+          ],
+          "ruleId": "pl.gram.n-date-time"
+        },
+        {
+          "question": "Zapisz słowami: Pociąg odjeżdża o 10:20.",
+          "answers": [
+            "Pociąg odjeżdża o dziesiątej dwadzieścia"
+          ],
+          "ruleId": "pl.gram.n-date-time"
+        },
+        {
+          "question": "Zapisz słowami: Jest 12:45.",
+          "answers": [
+            "Jest dwunasta czterdzieści pięć"
+          ],
+          "ruleId": "pl.gram.n-date-time"
+        }
+      ]
+    },
+    "1018": {
+      "gaps": [
+        {
+          "pl": "Mam filiżankę. Nie mam ___.",
+          "lemma": "filiżanka",
+          "answers": [
+            "filiżanki"
+          ],
+          "distractors": [
+            "filiżankę",
+            "filiżanka",
+            "filiżanką"
+          ],
+          "ruleId": "pl.gram.c-gen-negation"
+        },
+        {
+          "pl": "W kuchni nie ma ___.",
+          "lemma": "patelnia",
+          "answers": [
+            "patelni"
+          ],
+          "distractors": [
+            "patelnię",
+            "patelnia",
+            "patelnią"
+          ],
+          "ruleId": "pl.gram.c-gen"
+        },
+        {
+          "pl": "Mam ___ do zupy.",
+          "lemma": "łyżka",
+          "answers": [
+            "łyżkę"
+          ],
+          "distractors": [
+            "łyżki",
+            "łyżka",
+            "łyżką"
+          ],
+          "ruleId": "pl.gram.c-acc"
+        },
+        {
+          "pl": "Jem zupę. Nie jem ___.",
+          "lemma": "zupa",
+          "answers": [
+            "zupy"
+          ],
+          "distractors": [
+            "zupę",
+            "zupa",
+            "zupą"
+          ],
+          "ruleId": "pl.gram.c-gen-negation"
+        },
+        {
+          "pl": "Na stole nie ma ___.",
+          "lemma": "talerz",
+          "answers": [
+            "talerza"
+          ],
+          "distractors": [
+            "talerz",
+            "talerzem",
+            "talerzu"
+          ],
+          "ruleId": "pl.gram.c-gen"
+        },
+        {
+          "pl": "Lubię ___ herbatę.",
+          "lemma": "słodki",
+          "answers": [
+            "słodką"
+          ],
+          "distractors": [
+            "słodkiej",
+            "słodka",
+            "słodkie"
+          ],
+          "ruleId": "pl.gram.c-acc"
+        },
+        {
+          "pl": "Lubię kawę. Nie lubię ___.",
+          "lemma": "kawa",
+          "answers": [
+            "kawy"
+          ],
+          "distractors": [
+            "kawę",
+            "kawa",
+            "kawą"
+          ],
+          "ruleId": "pl.gram.c-gen-negation"
+        },
+        {
+          "pl": "W domu nie ma ___.",
+          "lemma": "cukier",
+          "answers": [
+            "cukru"
+          ],
+          "distractors": [
+            "cukier",
+            "cukrem",
+            "cukrze"
+          ],
+          "ruleId": "pl.gram.c-gen"
+        },
+        {
+          "pl": "Jem ___ ogórek.",
+          "lemma": "kwaśny",
+          "answers": [
+            "kwaśny"
+          ],
+          "distractors": [
+            "kwaśnego",
+            "kwaśnym",
+            "kwaśna"
+          ],
+          "ruleId": "pl.gram.c-acc"
+        },
+        {
+          "pl": "Mam widelec. Nie mam ___.",
+          "lemma": "widelec",
+          "answers": [
+            "widelca"
+          ],
+          "distractors": [
+            "widelec",
+            "widelcem",
+            "widelcu"
+          ],
+          "ruleId": "pl.gram.c-gen-negation"
+        },
+        {
+          "pl": "Nie ma ___ kawy.",
+          "lemma": "gorzki",
+          "answers": [
+            "gorzkiej"
+          ],
+          "distractors": [
+            "gorzką",
+            "gorzka",
+            "gorzkie"
+          ],
+          "ruleId": "pl.gram.c-gen"
+        },
+        {
+          "pl": "Piję ___ wodę.",
+          "lemma": "zimny",
+          "answers": [
+            "zimną"
+          ],
+          "distractors": [
+            "zimnej",
+            "zimna",
+            "zimne"
+          ],
+          "ruleId": "pl.gram.c-acc"
+        },
+        {
+          "pl": "Mam nóż. Nie mam ___.",
+          "lemma": "nóż",
+          "answers": [
+            "noża"
+          ],
+          "distractors": [
+            "nóż",
+            "nożem",
+            "nożu"
+          ],
+          "ruleId": "pl.gram.c-gen-negation"
+        },
+        {
+          "pl": "Nie ma ___ mleka.",
+          "lemma": "zimny",
+          "answers": [
+            "zimnego"
+          ],
+          "distractors": [
+            "zimne",
+            "zimnym",
+            "zimnej"
+          ],
+          "ruleId": "pl.gram.c-gen"
+        },
+        {
+          "pl": "Kupuję mleko. Nie kupuję ___.",
+          "lemma": "mleko",
+          "answers": [
+            "mleka"
+          ],
+          "distractors": [
+            "mleko",
+            "mlekiem",
+            "mleku"
+          ],
+          "ruleId": "pl.gram.c-gen-negation"
+        },
+        {
+          "pl": "Nie ma ___ chleba.",
+          "lemma": "świeży",
+          "answers": [
+            "świeżego"
+          ],
+          "distractors": [
+            "świeży",
+            "świeżym",
+            "świeżej"
+          ],
+          "ruleId": "pl.gram.c-gen"
+        }
+      ],
+      "responses": [
+        {
+          "question": "Zmień na przeczenie: Mam szklankę.",
+          "answers": [
+            "Nie mam szklanki"
+          ],
+          "ruleId": "pl.gram.c-gen-negation"
+        },
+        {
+          "question": "Zmień na przeczenie: Lubię gorzką kawę.",
+          "answers": [
+            "Nie lubię gorzkiej kawy"
+          ],
+          "ruleId": "pl.gram.c-gen-negation"
+        },
+        {
+          "question": "Zmień na przeczenie: Jest cukier.",
+          "answers": [
+            "Nie ma cukru"
+          ],
+          "ruleId": "pl.gram.c-gen"
+        },
+        {
+          "question": "Zmień na przeczenie: Kupuję świeży chleb.",
+          "answers": [
+            "Nie kupuję świeżego chleba"
+          ],
+          "ruleId": "pl.gram.c-gen-negation"
+        }
+      ]
+    },
+    "1019": {
+      "gaps": [
+        {
+          "pl": "W szafie nie ma ___ płaszcza.",
+          "lemma": "nowy",
+          "answers": [
+            "nowego"
+          ],
+          "distractors": [
+            "nowy",
+            "nowym",
+            "nowej"
+          ],
+          "ruleId": "pl.gram.c-gen"
+        },
+        {
+          "pl": "Kupuję nowy ___.",
+          "lemma": "płaszcz",
+          "answers": [
+            "płaszcz"
+          ],
+          "distractors": [
+            "płaszcza",
+            "płaszczem",
+            "płaszczu"
+          ],
+          "ruleId": "pl.gram.c-acc"
+        },
+        {
+          "pl": "Nie kupuję ___ kurtki.",
+          "lemma": "drogi",
+          "answers": [
+            "drogiej"
+          ],
+          "distractors": [
+            "drogą",
+            "droga",
+            "drogie"
+          ],
+          "ruleId": "pl.gram.c-gen-negation"
+        },
+        {
+          "pl": "Potrzebuję nowej ___.",
+          "lemma": "kurtka",
+          "answers": [
+            "kurtki"
+          ],
+          "distractors": [
+            "kurtkę",
+            "kurtką",
+            "kurtka"
+          ],
+          "ruleId": "pl.gram.v-government"
+        },
+        {
+          "pl": "Spotkanie zaczyna się o ___ (8:00).",
+          "lemma": "8",
+          "answers": [
+            "ósmej"
+          ],
+          "distractors": [
+            "ósma",
+            "ósmy",
+            "ósmego"
+          ],
+          "ruleId": "pl.gram.n-date-time"
+        },
+        {
+          "pl": "W kuchni nie ma ___.",
+          "lemma": "łyżka",
+          "answers": [
+            "łyżki"
+          ],
+          "distractors": [
+            "łyżkę",
+            "łyżką",
+            "łyżka"
+          ],
+          "ruleId": "pl.gram.c-gen"
+        },
+        {
+          "pl": "Mam srebrną ___.",
+          "lemma": "łyżka",
+          "answers": [
+            "łyżkę"
+          ],
+          "distractors": [
+            "łyżki",
+            "łyżką",
+            "łyżka"
+          ],
+          "ruleId": "pl.gram.c-acc"
+        },
+        {
+          "pl": "Nie mam ___.",
+          "lemma": "czas",
+          "answers": [
+            "czasu"
+          ],
+          "distractors": [
+            "czas",
+            "czasem",
+            "czasowi"
+          ],
+          "ruleId": "pl.gram.c-gen-negation"
+        },
+        {
+          "pl": "Potrzebujemy ___.",
+          "lemma": "pomoc",
+          "answers": [
+            "pomocy"
+          ],
+          "distractors": [
+            "pomoc",
+            "pomocą",
+            "pomoce"
+          ],
+          "ruleId": "pl.gram.v-government"
+        },
+        {
+          "pl": "Dzisiaj jest ___ stycznia (7).",
+          "lemma": "7",
+          "answers": [
+            "siódmy"
+          ],
+          "distractors": [
+            "siódmego",
+            "siódma",
+            "siódmej"
+          ],
+          "ruleId": "pl.gram.n-date-time"
+        },
+        {
+          "pl": "Nie ma czarnych ___.",
+          "lemma": "spodnie",
+          "answers": [
+            "spodni"
+          ],
+          "distractors": [
+            "spodnie",
+            "spodniami",
+            "spodniach"
+          ],
+          "ruleId": "pl.gram.c-gen"
+        },
+        {
+          "pl": "Przymierzam czarne ___.",
+          "lemma": "spodnie",
+          "answers": [
+            "spodnie"
+          ],
+          "distractors": [
+            "spodni",
+            "spodniami",
+            "spodniach"
+          ],
+          "ruleId": "pl.gram.c-acc"
+        },
+        {
+          "pl": "Nie noszę długiego ___.",
+          "lemma": "szalik",
+          "answers": [
+            "szalika"
+          ],
+          "distractors": [
+            "szalik",
+            "szalikiem",
+            "szaliku"
+          ],
+          "ruleId": "pl.gram.c-gen-negation"
+        },
+        {
+          "pl": "Szukam ciepłego ___.",
+          "lemma": "płaszcz",
+          "answers": [
+            "płaszcza"
+          ],
+          "distractors": [
+            "płaszcz",
+            "płaszczem",
+            "płaszczu"
+          ],
+          "ruleId": "pl.gram.v-government"
+        },
+        {
+          "pl": "Spotkamy się ___ grudnia (15).",
+          "lemma": "15",
+          "answers": [
+            "piętnastego"
+          ],
+          "distractors": [
+            "piętnasty",
+            "piętnasta",
+            "piętnastej"
+          ],
+          "ruleId": "pl.gram.n-date-time"
+        },
+        {
+          "pl": "Sklep jest czynny do ___ (10:00).",
+          "lemma": "10",
+          "answers": [
+            "dziesiątej"
+          ],
+          "distractors": [
+            "dziesiąta",
+            "dziesiąty",
+            "dziesiątego"
+          ],
+          "ruleId": "pl.gram.n-date-time"
+        }
+      ],
+      "responses": [
+        {
+          "question": "Zmień na przeczenie: Mam czarne spodnie.",
+          "answers": [
+            "Nie mam czarnych spodni"
+          ],
+          "ruleId": "pl.gram.c-gen-negation"
+        },
+        {
+          "question": "Uzupełnij: Potrzebuję (nowy płaszcz).",
+          "answers": [
+            "Potrzebuję nowego płaszcza"
+          ],
+          "ruleId": "pl.gram.v-government"
+        },
+        {
+          "question": "Uzupełnij: Kupuję (nowa kurtka).",
+          "answers": [
+            "Kupuję nową kurtkę"
+          ],
+          "ruleId": "pl.gram.c-acc"
+        },
+        {
+          "question": "Zapisz datę słownie: Spotkamy się 5.05.",
+          "answers": [
+            "Spotkamy się piątego maja"
+          ],
+          "ruleId": "pl.gram.n-date-time"
+        }
+      ]
+    },
+    "1020": {
+      "gaps": [
+        {
+          "pl": "Idę do ___.",
+          "lemma": "apteka",
+          "answers": [
+            "apteki"
+          ],
+          "distractors": [
+            "aptekę",
+            "apteką",
+            "apteka"
+          ],
+          "ruleId": "pl.gram.c-gen-prepositions"
+        },
+        {
+          "pl": "Szukam ___.",
+          "lemma": "piekarnia",
+          "answers": [
+            "piekarni"
+          ],
+          "distractors": [
+            "piekarnię",
+            "piekarnią",
+            "piekarnia"
+          ],
+          "ruleId": "pl.gram.c-gen-verbs"
+        },
+        {
+          "pl": "To dla Anny. To dla ___.",
+          "lemma": "ona",
+          "answers": [
+            "niej"
+          ],
+          "distractors": [
+            "jej",
+            "nią",
+            "ją"
+          ],
+          "ruleId": "pl.gram.p-personal"
+        },
+        {
+          "pl": "Wracam z ___.",
+          "lemma": "biuro",
+          "answers": [
+            "biura"
+          ],
+          "distractors": [
+            "biuro",
+            "biurem",
+            "biurze"
+          ],
+          "ruleId": "pl.gram.c-gen-prepositions"
+        },
+        {
+          "pl": "Potrzebuję ___.",
+          "lemma": "pomoc",
+          "answers": [
+            "pomocy"
+          ],
+          "distractors": [
+            "pomoc",
+            "pomocą",
+            "pomoce"
+          ],
+          "ruleId": "pl.gram.c-gen-verbs"
+        },
+        {
+          "pl": "Wracam od Marka. Wracam od ___.",
+          "lemma": "on",
+          "answers": [
+            "niego"
+          ],
+          "distractors": [
+            "go",
+            "nim",
+            "mu"
+          ],
+          "ruleId": "pl.gram.p-personal"
+        },
+        {
+          "pl": "Mieszkam obok ___.",
+          "lemma": "bank",
+          "answers": [
+            "banku"
+          ],
+          "distractors": [
+            "bank",
+            "bankiem",
+            "bankowi"
+          ],
+          "ruleId": "pl.gram.c-gen-prepositions"
+        },
+        {
+          "pl": "Unikam ___.",
+          "lemma": "hałas",
+          "answers": [
+            "hałasu"
+          ],
+          "distractors": [
+            "hałas",
+            "hałasem",
+            "hałasie"
+          ],
+          "ruleId": "pl.gram.c-gen-verbs"
+        },
+        {
+          "pl": "Nie chcę jechać bez ___.",
+          "lemma": "ty",
+          "answers": [
+            "ciebie"
+          ],
+          "distractors": [
+            "ci",
+            "tobą",
+            "twój"
+          ],
+          "ruleId": "pl.gram.p-personal"
+        },
+        {
+          "pl": "Piję kawę bez ___.",
+          "lemma": "cukier",
+          "answers": [
+            "cukru"
+          ],
+          "distractors": [
+            "cukier",
+            "cukrem",
+            "cukrze"
+          ],
+          "ruleId": "pl.gram.c-gen-prepositions"
+        },
+        {
+          "pl": "Słucham ___.",
+          "lemma": "muzyka",
+          "answers": [
+            "muzyki"
+          ],
+          "distractors": [
+            "muzykę",
+            "muzyką",
+            "muzyka"
+          ],
+          "ruleId": "pl.gram.c-gen-verbs"
+        },
+        {
+          "pl": "To prezent dla ___.",
+          "lemma": "kolega",
+          "answers": [
+            "kolegi"
+          ],
+          "distractors": [
+            "kolegę",
+            "kolegą",
+            "kolega"
+          ],
+          "ruleId": "pl.gram.c-gen-prepositions"
+        },
+        {
+          "pl": "Idziemy wzdłuż ___.",
+          "lemma": "ulica",
+          "answers": [
+            "ulicy"
+          ],
+          "distractors": [
+            "ulicę",
+            "ulicą",
+            "ulica"
+          ],
+          "ruleId": "pl.gram.c-gen-prepositions"
+        },
+        {
+          "pl": "Spotkanie jest niedaleko ___.",
+          "lemma": "dworzec",
+          "answers": [
+            "dworca"
+          ],
+          "distractors": [
+            "dworzec",
+            "dworcem",
+            "dworcu"
+          ],
+          "ruleId": "pl.gram.c-gen-prepositions"
+        },
+        {
+          "pl": "Wracam od ___.",
+          "lemma": "dentysta",
+          "answers": [
+            "dentysty"
+          ],
+          "distractors": [
+            "dentystę",
+            "dentystą",
+            "dentysta"
+          ],
+          "ruleId": "pl.gram.c-gen-prepositions"
+        },
+        {
+          "pl": "Jadę do ___.",
+          "lemma": "teatr",
+          "answers": [
+            "teatru"
+          ],
+          "distractors": [
+            "teatr",
+            "teatrem",
+            "teatrze"
+          ],
+          "ruleId": "pl.gram.c-gen-prepositions"
+        }
+      ],
+      "responses": [
+        {
+          "question": "Uzupełnij: Idę do (kawiarnia).",
+          "answers": [
+            "Idę do kawiarni"
+          ],
+          "ruleId": "pl.gram.c-gen-prepositions"
+        },
+        {
+          "question": "Uzupełnij: Wracam z (szpital).",
+          "answers": [
+            "Wracam ze szpitala"
+          ],
+          "ruleId": "pl.gram.c-gen-prepositions"
+        },
+        {
+          "question": "Zastąp Marka zaimkiem: To prezent dla Marka.",
+          "answers": [
+            "To prezent dla niego"
+          ],
+          "ruleId": "pl.gram.p-personal"
+        },
+        {
+          "question": "Uzupełnij: Życzę ci (zdrowie).",
+          "answers": [
+            "Życzę ci zdrowia"
+          ],
+          "ruleId": "pl.gram.c-gen-verbs"
+        }
+      ]
+    },
+    "1021": {
+      "gaps": [
+        {
+          "pl": "Szukam ___.",
+          "lemma": "telefon",
+          "answers": [
+            "telefonu"
+          ],
+          "distractors": [
+            "telefon",
+            "telefonem",
+            "telefonie"
+          ],
+          "ruleId": "pl.gram.c-gen-verbs"
+        },
+        {
+          "pl": "Na półce nie ma ___.",
+          "lemma": "książka",
+          "answers": [
+            "książki"
+          ],
+          "distractors": [
+            "książkę",
+            "książką",
+            "książka"
+          ],
+          "ruleId": "pl.gram.c-gen-negation"
+        },
+        {
+          "pl": "Szukam Anny. Szukam ___.",
+          "lemma": "ona",
+          "answers": [
+            "jej"
+          ],
+          "distractors": [
+            "ją",
+            "nią",
+            "niej"
+          ],
+          "ruleId": "pl.gram.p-personal"
+        },
+        {
+          "pl": "Ja ___ po polsku.",
+          "lemma": "mówić",
+          "answers": [
+            "mówię"
+          ],
+          "distractors": [
+            "mówisz",
+            "mówi",
+            "mówią"
+          ],
+          "ruleId": "pl.gram.v-present-2"
+        },
+        {
+          "pl": "Pociąg odjeżdża o ___ (8:00).",
+          "lemma": "8",
+          "answers": [
+            "ósmej"
+          ],
+          "distractors": [
+            "ósma",
+            "ósmy",
+            "ósmego"
+          ],
+          "ruleId": "pl.gram.n-date-time"
+        },
+        {
+          "pl": "Potrzebuję ___.",
+          "lemma": "czas",
+          "answers": [
+            "czasu"
+          ],
+          "distractors": [
+            "czas",
+            "czasem",
+            "czasowi"
+          ],
+          "ruleId": "pl.gram.c-gen-verbs"
+        },
+        {
+          "pl": "Nie widzę ___ z biletami.",
+          "lemma": "automat",
+          "answers": [
+            "automatu"
+          ],
+          "distractors": [
+            "automat",
+            "automatem",
+            "automacie"
+          ],
+          "ruleId": "pl.gram.c-gen-negation"
+        },
+        {
+          "pl": "Potrzebuję Marka. Potrzebuję ___.",
+          "lemma": "on",
+          "answers": [
+            "go",
+            "jego"
+          ],
+          "distractors": [
+            "mu",
+            "nim",
+            "niego"
+          ],
+          "ruleId": "pl.gram.p-personal"
+        },
+        {
+          "pl": "Ty ___ w domu.",
+          "lemma": "siedzieć",
+          "answers": [
+            "siedzisz"
+          ],
+          "distractors": [
+            "siedzę",
+            "siedzi",
+            "siedzą"
+          ],
+          "ruleId": "pl.gram.v-present-2"
+        },
+        {
+          "pl": "Jest ___ piętnaście (9:15).",
+          "lemma": "9",
+          "answers": [
+            "dziewiąta"
+          ],
+          "distractors": [
+            "dziewiątej",
+            "dziewiąty",
+            "dziewiątego"
+          ],
+          "ruleId": "pl.gram.n-date-time"
+        },
+        {
+          "pl": "Używam ___.",
+          "lemma": "komputer",
+          "answers": [
+            "komputera"
+          ],
+          "distractors": [
+            "komputer",
+            "komputerem",
+            "komputerze"
+          ],
+          "ruleId": "pl.gram.c-gen-verbs"
+        },
+        {
+          "pl": "Nie kupuję ___.",
+          "lemma": "gazeta",
+          "answers": [
+            "gazety"
+          ],
+          "distractors": [
+            "gazetę",
+            "gazetą",
+            "gazeta"
+          ],
+          "ruleId": "pl.gram.c-gen-negation"
+        },
+        {
+          "pl": "To dla rodziców. To dla ___.",
+          "lemma": "oni",
+          "answers": [
+            "nich"
+          ],
+          "distractors": [
+            "ich",
+            "nimi",
+            "im"
+          ],
+          "ruleId": "pl.gram.p-personal"
+        },
+        {
+          "pl": "Oni ___ do szkoły.",
+          "lemma": "chodzić",
+          "answers": [
+            "chodzą"
+          ],
+          "distractors": [
+            "chodzę",
+            "chodzicie",
+            "chodzimy"
+          ],
+          "ruleId": "pl.gram.v-present-2"
+        },
+        {
+          "pl": "Słucham ___.",
+          "lemma": "radio",
+          "answers": [
+            "radia"
+          ],
+          "distractors": [
+            "radio",
+            "radiem",
+            "radiu"
+          ],
+          "ruleId": "pl.gram.c-gen-verbs"
+        },
+        {
+          "pl": "Unikam ___.",
+          "lemma": "cukier",
+          "answers": [
+            "cukru"
+          ],
+          "distractors": [
+            "cukier",
+            "cukrem",
+            "cukrze"
+          ],
+          "ruleId": "pl.gram.c-gen-verbs"
+        }
+      ],
+      "responses": [
+        {
+          "question": "Uzupełnij: Używam (nowy komputer).",
+          "answers": [
+            "Używam nowego komputera"
+          ],
+          "ruleId": "pl.gram.c-gen-verbs"
+        },
+        {
+          "question": "Zmień na przeczenie: Mam bilet.",
+          "answers": [
+            "Nie mam biletu"
+          ],
+          "ruleId": "pl.gram.c-gen-negation"
+        },
+        {
+          "question": "Zastąp Annę zaimkiem: Szukam Anny.",
+          "answers": [
+            "Szukam jej"
+          ],
+          "ruleId": "pl.gram.p-personal"
+        },
+        {
+          "question": "Zapisz czas słownie: Pociąg odjeżdża o 7:30.",
+          "answers": [
+            "Pociąg odjeżdża o siódmej trzydzieści"
+          ],
+          "ruleId": "pl.gram.n-date-time"
+        }
+      ]
     }
   }
 }

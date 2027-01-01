@@ -1,0 +1,76 @@
+{
+  "id": "pl-b1.reading.revision-1013",
+  "day": 1013,
+  "level": "A2",
+  "genre": "opowiadanie",
+  "title": "Spotkanie w kinie",
+  "text": "Wczoraj jechałam tramwajem do kina. Spotkałam tam znanego aktora i jego koleżankę. Rozmawiałam z nimi chwilę. Potem kupiłam bilet na film, bo chciałam obejrzeć nową komedię. Koleżanka aktora też oglądała ją wczoraj.",
+  "questions": [
+    {
+      "id": "main-idea",
+      "skill": "main-idea",
+      "question": "O czym jest tekst?",
+      "answer": "O wizycie w kinie.",
+      "options": [
+        "O nauce aktorstwa.",
+        "O wizycie w kinie.",
+        "O zakupie tramwaju."
+      ],
+      "evidence": "Wczoraj jechałam tramwajem do kina. Spotkałam tam znanego aktora i jego koleżankę. Rozmawiałam z nimi chwilę. Potem kupiłam bilet na film, bo chciałam obejrzeć nową komedię. Koleżanka aktora też oglądała ją wczoraj.",
+      "explanation": "O wizycie w kinie."
+    },
+    {
+      "id": "detail",
+      "skill": "detail",
+      "question": "Kogo autorka spotkała?",
+      "answer": "Aktora i jego koleżankę.",
+      "options": [
+        "Dzieci i nauczyciela.",
+        "Tylko aktora.",
+        "Aktora i jego koleżankę."
+      ],
+      "evidence": "Spotkałam tam znanego aktora i jego koleżankę.",
+      "explanation": "Aktora i jego koleżankę."
+    },
+    {
+      "id": "cause",
+      "skill": "cause",
+      "question": "Dlaczego kupiła bilet?",
+      "answer": "Chciała obejrzeć komedię.",
+      "options": [
+        "Chciała obejrzeć komedię.",
+        "Chciała jechać tramwajem.",
+        "Chciała spotkać nauczyciela."
+      ],
+      "evidence": "Potem kupiłam bilet na film, bo chciałam obejrzeć nową komedię.",
+      "explanation": "Chciała obejrzeć komedię."
+    },
+    {
+      "id": "inference",
+      "skill": "inference",
+      "question": "Czy koleżanka aktora i autorka oglądały tę samą komedię?",
+      "answer": "Tak, koleżanka aktora też ją oglądała.",
+      "options": [
+        "Nie.",
+        "Tak, koleżanka aktora też ją oglądała.",
+        "Autorka nie kupiła biletu."
+      ],
+      "evidence": "Koleżanka aktora też oglądała ją wczoraj.",
+      "explanation": "Tak, koleżanka aktora też ją oglądała."
+    },
+    {
+      "id": "vocabulary",
+      "skill": "vocabulary",
+      "question": "Do czego odnosi się „nimi”?",
+      "answer": "Do aktora i koleżanki.",
+      "options": [
+        "Do biletów.",
+        "Do tramwajów.",
+        "Do aktora i koleżanki."
+      ],
+      "evidence": "Rozmawiałam z nimi chwilę.",
+      "explanation": "Do aktora i koleżanki."
+    }
+  ],
+  "publicationStatus": "practice"
+}

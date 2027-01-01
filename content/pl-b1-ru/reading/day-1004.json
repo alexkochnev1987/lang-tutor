@@ -1,0 +1,76 @@
+{
+  "id": "pl-b1.reading.revision-1004",
+  "day": 1004,
+  "level": "A2",
+  "genre": "opowiadanie",
+  "title": "Sobota z rodziną",
+  "text": "Rano jadę tramwajem do siostry. Jem z nią kanapkę z masłem i dżemem. Jej syn interesuje się fizyką, a córka zajmuje się muzyką. Po śniadaniu opiekuję się ich chomikiem, bo siostra musi wyjść. Wieczorem wracam autobusem.",
+  "questions": [
+    {
+      "id": "main-idea",
+      "skill": "main-idea",
+      "question": "O czym jest tekst?",
+      "answer": "O wizycie u siostry.",
+      "options": [
+        "O pracy w sklepie.",
+        "O wizycie u siostry.",
+        "O wakacjach nad morzem."
+      ],
+      "evidence": "Rano jadę tramwajem do siostry. Jem z nią kanapkę z masłem i dżemem. Jej syn interesuje się fizyką, a córka zajmuje się muzyką. Po śniadaniu opiekuję się ich chomikiem, bo siostra musi wyjść. Wieczorem wracam autobusem.",
+      "explanation": "O wizycie u siostry."
+    },
+    {
+      "id": "detail",
+      "skill": "detail",
+      "question": "Czym autor jedzie rano?",
+      "answer": "Tramwajem.",
+      "options": [
+        "Autobusem.",
+        "Pociągiem.",
+        "Tramwajem."
+      ],
+      "evidence": "Rano jadę tramwajem do siostry.",
+      "explanation": "Tramwajem."
+    },
+    {
+      "id": "cause",
+      "skill": "cause",
+      "question": "Dlaczego autor opiekuje się chomikiem?",
+      "answer": "Siostra musi wyjść.",
+      "options": [
+        "Siostra musi wyjść.",
+        "Chomik jest w sklepie.",
+        "Syn ma lekcję muzyki."
+      ],
+      "evidence": "Po śniadaniu opiekuję się ich chomikiem, bo siostra musi wyjść.",
+      "explanation": "Siostra musi wyjść."
+    },
+    {
+      "id": "inference",
+      "skill": "inference",
+      "question": "Czy autor wraca tym samym środkiem transportu?",
+      "answer": "Nie.",
+      "options": [
+        "Tak.",
+        "Nie.",
+        "Wraca pieszo."
+      ],
+      "evidence": "Wieczorem wracam autobusem.",
+      "explanation": "Nie."
+    },
+    {
+      "id": "vocabulary",
+      "skill": "vocabulary",
+      "question": "Co znaczy „opiekować się”?",
+      "answer": "Dbać o kogoś lub coś.",
+      "options": [
+        "Interesować się fizyką.",
+        "Jechać tramwajem.",
+        "Dbać o kogoś lub coś."
+      ],
+      "evidence": "Po śniadaniu opiekuję się ich chomikiem, bo siostra musi wyjść.",
+      "explanation": "Dbać o kogoś lub coś."
+    }
+  ],
+  "publicationStatus": "practice"
+}

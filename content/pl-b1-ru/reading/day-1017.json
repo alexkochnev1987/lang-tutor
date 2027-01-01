@@ -1,0 +1,76 @@
+{
+  "id": "pl-b1.reading.revision-1017",
+  "day": 1017,
+  "level": "A2",
+  "genre": "opowiadanie",
+  "title": "Plan dnia",
+  "text": "Wstaję o siódmej. Jest siódma piętnaście, kiedy jem śniadanie. Zaczynam pracę o ósmej trzydzieści. O dwunastej mam przerwę. Kończę pracę o szesnastej, więc mogę iść na trening o siedemnastej. Spotkanie z kolegą jest o dziewiętnastej piętnaście.",
+  "questions": [
+    {
+      "id": "main-idea",
+      "skill": "main-idea",
+      "question": "O czym jest tekst?",
+      "answer": "O godzinach codziennych zajęć.",
+      "options": [
+        "O datach urodzin.",
+        "O godzinach codziennych zajęć.",
+        "O kupowaniu zegarka."
+      ],
+      "evidence": "Wstaję o siódmej. Jest siódma piętnaście, kiedy jem śniadanie. Zaczynam pracę o ósmej trzydzieści. O dwunastej mam przerwę. Kończę pracę o szesnastej, więc mogę iść na trening o siedemnastej. Spotkanie z kolegą jest o dziewiętnastej piętnaście.",
+      "explanation": "O godzinach codziennych zajęć."
+    },
+    {
+      "id": "detail",
+      "skill": "detail",
+      "question": "O której zaczyna pracę autor?",
+      "answer": "O ósmej trzydzieści.",
+      "options": [
+        "O ósmej trzydzieści.",
+        "O siódmej.",
+        "O dwunastej."
+      ],
+      "evidence": "Zaczynam pracę o ósmej trzydzieści.",
+      "explanation": "O ósmej trzydzieści."
+    },
+    {
+      "id": "cause",
+      "skill": "cause",
+      "question": "Dlaczego może iść na trening o siedemnastej?",
+      "answer": "Kończy pracę wcześniej.",
+      "options": [
+        "Nie pracuje rano.",
+        "Kończy pracę wcześniej.",
+        "Trening jest w biurze."
+      ],
+      "evidence": "Kończę pracę o szesnastej, więc mogę iść na trening o siedemnastej.",
+      "explanation": "Kończy pracę wcześniej."
+    },
+    {
+      "id": "inference",
+      "skill": "inference",
+      "question": "Ile czasu mija od końca pracy do treningu?",
+      "answer": "Godzina.",
+      "options": [
+        "Dwie godziny.",
+        "Piętnaście minut.",
+        "Godzina."
+      ],
+      "evidence": "Kończę pracę o szesnastej, więc mogę iść na trening o siedemnastej.",
+      "explanation": "Godzina."
+    },
+    {
+      "id": "vocabulary",
+      "skill": "vocabulary",
+      "question": "Co znaczy „przerwa”?",
+      "answer": "Czas odpoczynku między zajęciami.",
+      "options": [
+        "Czas odpoczynku między zajęciami.",
+        "Początek pracy.",
+        "Spóźnienie."
+      ],
+      "evidence": "O dwunastej mam przerwę.",
+      "explanation": "Czas odpoczynku między zajęciami."
+    }
+  ],
+  "publicationStatus": "practice"
+}

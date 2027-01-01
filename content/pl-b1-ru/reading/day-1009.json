@@ -1,0 +1,76 @@
+{
+  "id": "pl-b1.reading.revision-1009",
+  "day": 1009,
+  "level": "A2",
+  "genre": "opowiadanie",
+  "title": "Umowa i spotkanie",
+  "text": "Marek ma dzisiaj spotkanie z Anną. Czeka na nią przed biurem. Anna przynosi umowę, a Marek czyta ją uważnie. Potem widzą kolegów i zapraszają ich na kawę. Anna martwi się o dzieci, bo czeka na wyniki badań krwi. Marek proponuje, że odbierze je po szkole.",
+  "questions": [
+    {
+      "id": "main-idea",
+      "skill": "main-idea",
+      "question": "O czym jest tekst?",
+      "answer": "O spotkaniu i planach.",
+      "options": [
+        "O wycieczce rowerowej.",
+        "O spotkaniu i planach.",
+        "O kupnie butów."
+      ],
+      "evidence": "Marek ma dzisiaj spotkanie z Anną. Czeka na nią przed biurem. Anna przynosi umowę, a Marek czyta ją uważnie. Potem widzą kolegów i zapraszają ich na kawę. Anna martwi się o dzieci, bo czeka na wyniki badań krwi. Marek proponuje, że odbierze je po szkole.",
+      "explanation": "O spotkaniu i planach."
+    },
+    {
+      "id": "detail",
+      "skill": "detail",
+      "question": "Na kogo czeka Marek?",
+      "answer": "Na Annę.",
+      "options": [
+        "Na dzieci.",
+        "Na Annę.",
+        "Na lekarza."
+      ],
+      "evidence": "Marek ma dzisiaj spotkanie z Anną. Czeka na nią przed biurem.",
+      "explanation": "Na Annę."
+    },
+    {
+      "id": "cause",
+      "skill": "cause",
+      "question": "Dlaczego Anna martwi się o dzieci?",
+      "answer": "Czeka na wyniki badań.",
+      "options": [
+        "Dzieci zgubiły umowę.",
+        "Nie może kupić kawy.",
+        "Czeka na wyniki badań."
+      ],
+      "evidence": "Anna martwi się o dzieci, bo czeka na wyniki badań krwi.",
+      "explanation": "Czeka na wyniki badań."
+    },
+    {
+      "id": "inference",
+      "skill": "inference",
+      "question": "Co Marek proponuje zrobić dla Anny?",
+      "answer": "Odebrać dzieci po szkole.",
+      "options": [
+        "Odebrać dzieci po szkole.",
+        "Napisać nową umowę.",
+        "Zrobić badania."
+      ],
+      "evidence": "Marek proponuje, że odbierze je po szkole.",
+      "explanation": "Odebrać dzieci po szkole."
+    },
+    {
+      "id": "vocabulary",
+      "skill": "vocabulary",
+      "question": "Do czego odnosi się „ją” w zdaniu „Marek czyta ją uważnie”?",
+      "answer": "Do umowy.",
+      "options": [
+        "Do Anny.",
+        "Do umowy.",
+        "Do kawy."
+      ],
+      "evidence": "Anna przynosi umowę, a Marek czyta ją uważnie.",
+      "explanation": "Do umowy."
+    }
+  ],
+  "publicationStatus": "practice"
+}

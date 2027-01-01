@@ -204,8 +204,9 @@ export async function buildTodayPlan(persistAssignments = false): Promise<TodayP
   let readingUnavailable = false;
   if (readingCount > 0) {
     try {
-      const texts = topic
-        ? await Promise.all((await loadLiveReadingCatalog()).filter(entry => entry.day === topic.dayNumber).slice(0, readingCount).map(loadLiveReadingText))
+      const targeted = topic ? (await loadLiveReadingCatalog()).filter(entry => entry.day === topic.dayNumber) : [];
+      const texts = targeted.length
+        ? await Promise.all(targeted.slice(0, readingCount).map(loadLiveReadingText))
         : await loadDailyReadingTexts(baseDayNumber, readingCount, state.exerciseResults);
       readingSteps = texts.flatMap(text => buildReadingSteps(text, day.day, exerciseIdsOf(drillSteps)));
       readingUnavailable = readingSteps.length === 0;

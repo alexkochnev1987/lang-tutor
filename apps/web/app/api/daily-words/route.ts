@@ -11,10 +11,9 @@ export const dynamic = 'force-dynamic'
 const courseId = process.env.NEXT_PUBLIC_COURSE_ID ?? vocabulary.courseId
 const lexemeIds = [...new Set([...vocabulary.items, ...revisionVocabulary].map(({ id }) => id))]
 const lexemes = new Set(lexemeIds)
-const revisionIds = revisionVocabulary.map(({ id }) => id)
 
 function calendar(userId: string) {
-  return sql`SELECT statement_timestamp() AS now, COALESCE(settings->'topicRevision' = 'true'::jsonb, false) AS topic_revision,
+  return sql`SELECT statement_timestamp() AS now,
     COALESCE(settings->>'timeZone', 'Europe/Warsaw') AS zone,
     (statement_timestamp() AT TIME ZONE COALESCE(settings->>'timeZone', 'Europe/Warsaw'))::date AS day
     FROM users WHERE id = ${userId}`
@@ -43,8 +42,6 @@ export const GET = withUser(async ({ userId }) => {
     LEFT JOIN skills ON skills.ref_id = pool.id
     LEFT JOIN lexeme_status AS known ON known.user_id = ${userId} AND known.course_id = ${courseId}
       AND known.lexeme_id = pool.id AND known.status = 'known'
-    WHERE calendar.topic_revision OR skills.ref_id IS NOT NULL OR known.lexeme_id IS NOT NULL
-      OR NOT (pool.id IN (SELECT jsonb_array_elements_text(${JSON.stringify(revisionIds)}::jsonb)))
     ORDER BY skills.due NULLS LAST, pool.id
   `)
   const activity = await pg.execute<{ learned: number; practiced: number }>(sql`

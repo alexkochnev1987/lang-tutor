@@ -1,0 +1,76 @@
+{
+  "id": "pl-b1.reading.revision-1011",
+  "day": 1011,
+  "level": "A2",
+  "genre": "opowiadanie",
+  "title": "Wycieczka do Krakowa",
+  "text": "W zeszłym tygodniu byłem w Krakowie. Jechałem pociągiem z kolegą. W sobotę zwiedzaliśmy zamek, a w niedzielę odwiedziliśmy stary kościół. Wczoraj wróciłem do Warszawy. Byłem zmęczony, więc zostałem w domu. Dzisiaj pokazuję znajomym zdjęcia.",
+  "questions": [
+    {
+      "id": "main-idea",
+      "skill": "main-idea",
+      "question": "O czym jest tekst?",
+      "answer": "O niedawnej wycieczce.",
+      "options": [
+        "O przyszłych zakupach.",
+        "O niedawnej wycieczce.",
+        "O codziennej pracy."
+      ],
+      "evidence": "W zeszłym tygodniu byłem w Krakowie. Jechałem pociągiem z kolegą. W sobotę zwiedzaliśmy zamek, a w niedzielę odwiedziliśmy stary kościół. Wczoraj wróciłem do Warszawy. Byłem zmęczony, więc zostałem w domu. Dzisiaj pokazuję znajomym zdjęcia.",
+      "explanation": "O niedawnej wycieczce."
+    },
+    {
+      "id": "detail",
+      "skill": "detail",
+      "question": "Czym autor jechał do Krakowa?",
+      "answer": "Pociągiem.",
+      "options": [
+        "Pociągiem.",
+        "Autobusem.",
+        "Tramwajem."
+      ],
+      "evidence": "Jechałem pociągiem z kolegą.",
+      "explanation": "Pociągiem."
+    },
+    {
+      "id": "cause",
+      "skill": "cause",
+      "question": "Dlaczego został w domu?",
+      "answer": "Był zmęczony.",
+      "options": [
+        "Nie miał biletu.",
+        "Był zmęczony.",
+        "Kolega był chory."
+      ],
+      "evidence": "Byłem zmęczony, więc zostałem w domu.",
+      "explanation": "Był zmęczony."
+    },
+    {
+      "id": "inference",
+      "skill": "inference",
+      "question": "Czy autor jest jeszcze w Krakowie?",
+      "answer": "Nie, wrócił do Warszawy.",
+      "options": [
+        "Tak, jest w kościele.",
+        "Nie wiadomo.",
+        "Nie, wrócił do Warszawy."
+      ],
+      "evidence": "Wczoraj wróciłem do Warszawy.",
+      "explanation": "Nie, wrócił do Warszawy."
+    },
+    {
+      "id": "vocabulary",
+      "skill": "vocabulary",
+      "question": "Co znaczy „zwiedzać”?",
+      "answer": "Oglądać ciekawe miejsca.",
+      "options": [
+        "Oglądać ciekawe miejsca.",
+        "Kupować bilety.",
+        "Spać w hotelu."
+      ],
+      "evidence": "W sobotę zwiedzaliśmy zamek, a w niedzielę odwiedziliśmy stary kościół.",
+      "explanation": "Oglądać ciekawe miejsca."
+    }
+  ],
+  "publicationStatus": "practice"
+}

@@ -1,0 +1,76 @@
+{
+  "id": "pl-b1.reading.revision-1012",
+  "day": 1012,
+  "level": "A2",
+  "genre": "opowiadanie",
+  "title": "Domowe obowiązki",
+  "text": "W sobotę miałam dużo pracy w domu. Rano zrobiłam pranie, a moje siostry myły naczynia. Brat odkurzał pokój, potem gotował obiad. Po południu poszliśmy wszyscy razem na zakupy. Wieczorem wszyscy byliśmy zmęczeni, bo od rana dużo robiliśmy.",
+  "questions": [
+    {
+      "id": "main-idea",
+      "skill": "main-idea",
+      "question": "O czym jest tekst?",
+      "answer": "O obowiązkach domowych w przeszłości.",
+      "options": [
+        "O planowaniu wyjazdu.",
+        "O obowiązkach domowych w przeszłości.",
+        "O opiece nad kotem."
+      ],
+      "evidence": "W sobotę miałam dużo pracy w domu. Rano zrobiłam pranie, a moje siostry myły naczynia. Brat odkurzał pokój, potem gotował obiad. Po południu poszliśmy wszyscy razem na zakupy. Wieczorem wszyscy byliśmy zmęczeni, bo od rana dużo robiliśmy.",
+      "explanation": "O obowiązkach domowych w przeszłości."
+    },
+    {
+      "id": "detail",
+      "skill": "detail",
+      "question": "Kto mył naczynia?",
+      "answer": "Siostry autorki.",
+      "options": [
+        "Brat.",
+        "Siostry autorki.",
+        "Autorka."
+      ],
+      "evidence": "Rano zrobiłam pranie, a moje siostry myły naczynia.",
+      "explanation": "Siostry autorki."
+    },
+    {
+      "id": "cause",
+      "skill": "cause",
+      "question": "Dlaczego wszyscy byli zmęczeni?",
+      "answer": "Dużo robili od rana.",
+      "options": [
+        "Nie jedli obiadu.",
+        "Nie robili zakupów.",
+        "Dużo robili od rana."
+      ],
+      "evidence": "Wieczorem wszyscy byliśmy zmęczeni, bo od rana dużo robiliśmy.",
+      "explanation": "Dużo robili od rana."
+    },
+    {
+      "id": "inference",
+      "skill": "inference",
+      "question": "Czy w zakupach uczestniczył brat?",
+      "answer": "Tak.",
+      "options": [
+        "Tak.",
+        "Nie.",
+        "Nie wiadomo."
+      ],
+      "evidence": "Po południu poszliśmy wszyscy razem na zakupy.",
+      "explanation": "Tak."
+    },
+    {
+      "id": "vocabulary",
+      "skill": "vocabulary",
+      "question": "Co znaczy „odkurzał”?",
+      "answer": "Czyścił podłogę odkurzaczem.",
+      "options": [
+        "Mył talerze.",
+        "Czyścił podłogę odkurzaczem.",
+        "Gotował zupę."
+      ],
+      "evidence": "Brat odkurzał pokój, potem gotował obiad.",
+      "explanation": "Czyścił podłogę odkurzaczem."
+    }
+  ],
+  "publicationStatus": "practice"
+}

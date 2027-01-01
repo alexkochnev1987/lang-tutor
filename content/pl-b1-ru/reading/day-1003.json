@@ -1,0 +1,76 @@
+{
+  "id": "pl-b1.reading.revision-1003",
+  "day": 1003,
+  "level": "A2",
+  "genre": "opowiadanie",
+  "title": "Kim jesteśmy?",
+  "text": "Mam na imię Adam i jestem mechanikiem. Moja żona jest lekarką, a mój brat jest studentem. Nasze dzieci są uczniami. W sobotę odwiedzamy dziadka. Dziadek jest emerytem, dlatego ma wtedy dużo czasu. Często gramy razem w piłkę nożną.",
+  "questions": [
+    {
+      "id": "main-idea",
+      "skill": "main-idea",
+      "question": "O czym jest tekst?",
+      "answer": "O rodzinie i zawodach.",
+      "options": [
+        "O kupowaniu samochodu.",
+        "O rodzinie i zawodach.",
+        "O pogodzie."
+      ],
+      "evidence": "Mam na imię Adam i jestem mechanikiem. Moja żona jest lekarką, a mój brat jest studentem. Nasze dzieci są uczniami. W sobotę odwiedzamy dziadka. Dziadek jest emerytem, dlatego ma wtedy dużo czasu. Często gramy razem w piłkę nożną.",
+      "explanation": "O rodzinie i zawodach."
+    },
+    {
+      "id": "detail",
+      "skill": "detail",
+      "question": "Kim jest żona Adama?",
+      "answer": "Lekarką.",
+      "options": [
+        "Studentką.",
+        "Lekarką.",
+        "Mechanikiem."
+      ],
+      "evidence": "Moja żona jest lekarką, a mój brat jest studentem.",
+      "explanation": "Lekarką."
+    },
+    {
+      "id": "cause",
+      "skill": "cause",
+      "question": "Dlaczego dziadek ma dużo czasu?",
+      "answer": "Jest emerytem.",
+      "options": [
+        "Jest uczniem.",
+        "Jest mechanikiem.",
+        "Jest emerytem."
+      ],
+      "evidence": "Dziadek jest emerytem, dlatego ma wtedy dużo czasu.",
+      "explanation": "Jest emerytem."
+    },
+    {
+      "id": "inference",
+      "skill": "inference",
+      "question": "Kto z rodziny uczy się w szkole?",
+      "answer": "Dzieci.",
+      "options": [
+        "Dzieci.",
+        "Żona.",
+        "Dziadek."
+      ],
+      "evidence": "Nasze dzieci są uczniami.",
+      "explanation": "Dzieci."
+    },
+    {
+      "id": "vocabulary",
+      "skill": "vocabulary",
+      "question": "Co to znaczy „emeryt”?",
+      "answer": "Osoba, która pobiera emeryturę.",
+      "options": [
+        "Osoba ucząca się w szkole.",
+        "Osoba, która pobiera emeryturę.",
+        "Osoba naprawiająca auta."
+      ],
+      "evidence": "Dziadek jest emerytem, dlatego ma wtedy dużo czasu.",
+      "explanation": "Osoba, która pobiera emeryturę."
+    }
+  ],
+  "publicationStatus": "practice"
+}

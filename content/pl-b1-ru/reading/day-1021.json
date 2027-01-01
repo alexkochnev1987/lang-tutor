@@ -1,0 +1,76 @@
+{
+  "id": "pl-b1.reading.revision-1021",
+  "day": 1021,
+  "level": "A2",
+  "genre": "opowiadanie",
+  "title": "Na dworcu",
+  "text": "Szukam automatu z biletami. Nie mam biletu, a pociąg odjeżdża o ósmej trzydzieści. Potrzebuję pomocy, więc pytam pracownika dworca. Pokazuje mi automat obok wejścia. Używam karty, kupuję bilet i spokojnie idę na peron. Jest ósma piętnaście.",
+  "questions": [
+    {
+      "id": "main-idea",
+      "skill": "main-idea",
+      "question": "O czym jest tekst?",
+      "answer": "O kupowaniu biletu na dworcu.",
+      "options": [
+        "O zakupach spożywczych.",
+        "O kupowaniu biletu na dworcu.",
+        "O pracy w biurze."
+      ],
+      "evidence": "Szukam automatu z biletami. Nie mam biletu, a pociąg odjeżdża o ósmej trzydzieści. Potrzebuję pomocy, więc pytam pracownika dworca. Pokazuje mi automat obok wejścia. Używam karty, kupuję bilet i spokojnie idę na peron. Jest ósma piętnaście.",
+      "explanation": "O kupowaniu biletu na dworcu."
+    },
+    {
+      "id": "detail",
+      "skill": "detail",
+      "question": "O której odjeżdża pociąg?",
+      "answer": "O ósmej trzydzieści.",
+      "options": [
+        "O ósmej piętnaście.",
+        "O ósmej trzydzieści.",
+        "O dziewiątej."
+      ],
+      "evidence": "Nie mam biletu, a pociąg odjeżdża o ósmej trzydzieści.",
+      "explanation": "O ósmej trzydzieści."
+    },
+    {
+      "id": "cause",
+      "skill": "cause",
+      "question": "Dlaczego autor pyta pracownika?",
+      "answer": "Potrzebuje pomocy.",
+      "options": [
+        "Chce oddać kartę.",
+        "Pociąg już odjechał.",
+        "Potrzebuje pomocy."
+      ],
+      "evidence": "Potrzebuję pomocy, więc pytam pracownika dworca.",
+      "explanation": "Potrzebuje pomocy."
+    },
+    {
+      "id": "inference",
+      "skill": "inference",
+      "question": "Ile minut ma do odjazdu po zakupie biletu?",
+      "answer": "Piętnaście minut.",
+      "options": [
+        "Piętnaście minut.",
+        "Trzydzieści minut.",
+        "Pięć minut."
+      ],
+      "evidence": "Jest ósma piętnaście.",
+      "explanation": "Piętnaście minut."
+    },
+    {
+      "id": "vocabulary",
+      "skill": "vocabulary",
+      "question": "Co znaczy „peron”?",
+      "answer": "Miejsce na stacji, z którego wsiadamy do pociągu.",
+      "options": [
+        "Automat do biletów.",
+        "Miejsce na stacji, z którego wsiadamy do pociągu.",
+        "Wejście do banku."
+      ],
+      "evidence": "Używam karty, kupuję bilet i spokojnie idę na peron.",
+      "explanation": "Miejsce na stacji, z którego wsiadamy do pociągu."
+    }
+  ],
+  "publicationStatus": "practice"
+}

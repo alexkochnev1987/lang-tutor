@@ -1,0 +1,76 @@
+{
+  "id": "pl-b1.reading.revision-1015",
+  "day": 1015,
+  "level": "A2",
+  "genre": "opowiadanie",
+  "title": "Zakupy przed treningiem",
+  "text": "Przed treningiem ubieram się w czarny dres. Moje buty są za małe, więc idę do sklepu. Przymierzam dwie pary butów. Pierwsze są zbyt duże, drugie są dobre. Kupuję drugą parę i trzy koszulki. Kurtkę zostawiam w sklepie, bo jest za droga.",
+  "questions": [
+    {
+      "id": "main-idea",
+      "skill": "main-idea",
+      "question": "O czym jest tekst?",
+      "answer": "O zakupie odzieży sportowej.",
+      "options": [
+        "O podróży do pracy.",
+        "O zakupie odzieży sportowej.",
+        "O przygotowaniu kolacji."
+      ],
+      "evidence": "Przed treningiem ubieram się w czarny dres. Moje buty są za małe, więc idę do sklepu. Przymierzam dwie pary butów. Pierwsze są zbyt duże, drugie są dobre. Kupuję drugą parę i trzy koszulki. Kurtkę zostawiam w sklepie, bo jest za droga.",
+      "explanation": "O zakupie odzieży sportowej."
+    },
+    {
+      "id": "detail",
+      "skill": "detail",
+      "question": "Ile koszulek kupuje autor?",
+      "answer": "Trzy.",
+      "options": [
+        "Dwie.",
+        "Trzy.",
+        "Cztery."
+      ],
+      "evidence": "Kupuję drugą parę i trzy koszulki.",
+      "explanation": "Trzy."
+    },
+    {
+      "id": "cause",
+      "skill": "cause",
+      "question": "Dlaczego idzie do sklepu?",
+      "answer": "Buty są za małe.",
+      "options": [
+        "Dres jest czarny.",
+        "Nie lubi treningu.",
+        "Buty są za małe."
+      ],
+      "evidence": "Moje buty są za małe, więc idę do sklepu.",
+      "explanation": "Buty są za małe."
+    },
+    {
+      "id": "inference",
+      "skill": "inference",
+      "question": "Która para butów pasuje?",
+      "answer": "Druga.",
+      "options": [
+        "Druga.",
+        "Pierwsza.",
+        "Żadna."
+      ],
+      "evidence": "Pierwsze są zbyt duże, drugie są dobre.",
+      "explanation": "Druga."
+    },
+    {
+      "id": "vocabulary",
+      "skill": "vocabulary",
+      "question": "Co znaczy „zbyt duże”?",
+      "answer": "Większe, niż potrzeba.",
+      "options": [
+        "Bardzo tanie.",
+        "Większe, niż potrzeba.",
+        "Idealnie dopasowane."
+      ],
+      "evidence": "Pierwsze są zbyt duże, drugie są dobre.",
+      "explanation": "Większe, niż potrzeba."
+    }
+  ],
+  "publicationStatus": "practice"
+}

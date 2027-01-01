@@ -1,0 +1,76 @@
+{
+  "id": "pl-b1.reading.revision-1002",
+  "day": 1002,
+  "level": "A2",
+  "genre": "opowiadanie",
+  "title": "Nowe biuro",
+  "text": "W poniedziałek Ola zaczyna pracę w małym biurze. Są tam trzy biurka, cztery krzesła i dwa nowe komputery. Na ścianie wiszą dwa ładne zdjęcia. Lampy są stare, więc Ola kupi dwie nowe lampy. W biurze pracują też dwie lektorki.",
+  "questions": [
+    {
+      "id": "main-idea",
+      "skill": "main-idea",
+      "question": "O czym jest tekst?",
+      "answer": "O wyposażeniu nowego biura.",
+      "options": [
+        "O wycieczce.",
+        "O wyposażeniu nowego biura.",
+        "O przygotowaniu obiadu."
+      ],
+      "evidence": "W poniedziałek Ola zaczyna pracę w małym biurze. Są tam trzy biurka, cztery krzesła i dwa nowe komputery. Na ścianie wiszą dwa ładne zdjęcia. Lampy są stare, więc Ola kupi dwie nowe lampy. W biurze pracują też dwie lektorki.",
+      "explanation": "O wyposażeniu nowego biura."
+    },
+    {
+      "id": "detail",
+      "skill": "detail",
+      "question": "Ile komputerów jest w biurze?",
+      "answer": "Dwa.",
+      "options": [
+        "Dwa.",
+        "Trzy.",
+        "Cztery."
+      ],
+      "evidence": "Są tam trzy biurka, cztery krzesła i dwa nowe komputery.",
+      "explanation": "Dwa."
+    },
+    {
+      "id": "cause",
+      "skill": "cause",
+      "question": "Dlaczego Ola kupi lampy?",
+      "answer": "Bo lampy są stare.",
+      "options": [
+        "Bo brakuje komputerów.",
+        "Bo lampy są stare.",
+        "Bo nie ma biurek."
+      ],
+      "evidence": "Lampy są stare, więc Ola kupi dwie nowe lampy.",
+      "explanation": "Bo lampy są stare."
+    },
+    {
+      "id": "inference",
+      "skill": "inference",
+      "question": "Czy Ola kupuje całe wyposażenie biura od nowa?",
+      "answer": "Nie, tylko lampy.",
+      "options": [
+        "Tak, także komputery.",
+        "Nie, tylko lampy.",
+        "Tak, także biurka."
+      ],
+      "evidence": "Lampy są stare, więc Ola kupi dwie nowe lampy.",
+      "explanation": "Ola kupuje tylko lampy, ponieważ są stare."
+    },
+    {
+      "id": "vocabulary",
+      "skill": "vocabulary",
+      "question": "Co oznacza „biurko”?",
+      "answer": "Stół do pracy.",
+      "options": [
+        "Stół do pracy.",
+        "Mały komputer.",
+        "Lampę."
+      ],
+      "evidence": "Są tam trzy biurka, cztery krzesła i dwa nowe komputery.",
+      "explanation": "Stół do pracy."
+    }
+  ],
+  "publicationStatus": "practice"
+}

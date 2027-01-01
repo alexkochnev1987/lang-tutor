@@ -1,0 +1,76 @@
+{
+  "id": "pl-b1.reading.revision-1016",
+  "day": 1016,
+  "level": "A2",
+  "genre": "opowiadanie",
+  "title": "Kartka z kalendarza",
+  "text": "Dzisiaj jest poniedziałek, trzeci maja. Jutro jest czwarty maja. Moja siostra ma urodziny piątego maja, ale świętujemy ósmego maja w sobotę. W czwartek kupię prezent, bo w piątek sklep jest zamknięty. Na początku czerwca jedziemy razem nad morze.",
+  "questions": [
+    {
+      "id": "main-idea",
+      "skill": "main-idea",
+      "question": "O czym jest tekst?",
+      "answer": "O datach i planach.",
+      "options": [
+        "O sportowym treningu.",
+        "O datach i planach.",
+        "O pracy w kawiarni."
+      ],
+      "evidence": "Dzisiaj jest poniedziałek, trzeci maja. Jutro jest czwarty maja. Moja siostra ma urodziny piątego maja, ale świętujemy ósmego maja w sobotę. W czwartek kupię prezent, bo w piątek sklep jest zamknięty. Na początku czerwca jedziemy razem nad morze.",
+      "explanation": "O datach i planach."
+    },
+    {
+      "id": "detail",
+      "skill": "detail",
+      "question": "Kiedy siostra ma urodziny?",
+      "answer": "Piątego maja.",
+      "options": [
+        "Ósmego maja.",
+        "Trzeciego maja.",
+        "Piątego maja."
+      ],
+      "evidence": "Moja siostra ma urodziny piątego maja, ale świętujemy ósmego maja w sobotę.",
+      "explanation": "Piątego maja."
+    },
+    {
+      "id": "cause",
+      "skill": "cause",
+      "question": "Dlaczego autor kupi prezent w czwartek?",
+      "answer": "W piątek sklep jest zamknięty.",
+      "options": [
+        "W piątek sklep jest zamknięty.",
+        "W czwartek są urodziny.",
+        "Wyjeżdża w piątek nad morze."
+      ],
+      "evidence": "W czwartek kupię prezent, bo w piątek sklep jest zamknięty.",
+      "explanation": "W piątek sklep jest zamknięty."
+    },
+    {
+      "id": "inference",
+      "skill": "inference",
+      "question": "Jaki dzień tygodnia jest jutro?",
+      "answer": "Wtorek.",
+      "options": [
+        "Środa.",
+        "Wtorek.",
+        "Sobota."
+      ],
+      "evidence": "Dzisiaj jest poniedziałek, trzeci maja. Jutro jest czwarty maja.",
+      "explanation": "Wtorek."
+    },
+    {
+      "id": "vocabulary",
+      "skill": "vocabulary",
+      "question": "Co znaczy „na początku czerwca”?",
+      "answer": "W pierwszych dniach czerwca.",
+      "options": [
+        "Pod koniec maja.",
+        "W środku lipca.",
+        "W pierwszych dniach czerwca."
+      ],
+      "evidence": "Na początku czerwca jedziemy razem nad morze.",
+      "explanation": "W pierwszych dniach czerwca."
+    }
+  ],
+  "publicationStatus": "practice"
+}
