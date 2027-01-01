@@ -3,7 +3,17 @@ import extraVocabulary from '../../../../content/pl-b1-ru/topic-revision-vocabul
 import type { CurriculumDay, Lexeme } from './curriculum'
 import type { LessonSessionRow, Settings } from '../data/types'
 
-export type RevisionTopic = typeof pack.topics[number]
+export interface RevisionTopic {
+  dayNumber: number
+  title: string
+  themeRu: string
+  ruleIds: string[]
+  lexemeIds: string[]
+  summaryRu: string
+  summaryPl: string | null
+  examples: {pl: string; gloss: string}[]
+  expectedOutcome?: string
+}
 export const revisionTopics: readonly RevisionTopic[] = pack.topics
 export const revisionVocabulary = extraVocabulary.items as Lexeme[]
 
@@ -19,7 +29,7 @@ export function revisionDay(base: CurriculumDay, topic: RevisionTopic): Curricul
     themeRu: topic.themeRu, grammarRuleIds: topic.ruleIds, lexemeIds: topic.lexemeIds,
     reviewRuleIds: [], isNewRule: false, newWordCount: topic.lexemeIds.length,
     examFocus: 'reading', timeBudgetSec: { ...base.timeBudgetSec, exam: 0 },
-    expectedOutcome: 'Употреблять формы множественного числа в контексте.',
+    expectedOutcome: topic.expectedOutcome ?? 'Употреблять формы множественного числа в контексте.',
   }
 }
 
@@ -34,6 +44,6 @@ export function revisionWordPriority(settings: Pick<Settings, 'topicRevision'>, 
   if (!settings.topicRevision) return []
   const completed = new Set(sessions.filter(s => s.kind === 'topic-revision' && s.completedAt).map(s => s.dayNumber))
   const next = nextRevisionTopic(settings, sessions)
-  const included = revisionTopics.filter(t => t === next || completed.has(t.dayNumber))
+  const included = [...(next ? [next] : []), ...revisionTopics.filter(t => completed.has(t.dayNumber))]
   return [...new Set(included.flatMap(t => topicWords(t, vocabulary)))]
 }

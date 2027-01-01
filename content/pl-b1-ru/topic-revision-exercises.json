@@ -239,5 +239,3423 @@
         }
       ]
     }
+  },
+  "references": {
+    "1002": {
+      "gaps": [
+        {
+          "ruleId": "pl.gram.gender",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.k-adj-agreement",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.number",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.n-cardinal-1-4",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.gender",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.k-adj-agreement",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.number",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.n-cardinal-1-4",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.gender",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.k-adj-agreement",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.number",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.n-cardinal-1-4",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.gender",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.k-adj-agreement",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.number",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.n-cardinal-1-4",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.gender",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.k-adj-agreement",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.number",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.n-cardinal-1-4",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.gender",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.k-adj-agreement",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.number",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.n-cardinal-1-4",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.gender",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.k-adj-agreement",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.number",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.n-cardinal-1-4",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.gender",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.k-adj-agreement",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.number",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.n-cardinal-1-4",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.gender",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.k-adj-agreement",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.number",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.n-cardinal-1-4",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.gender",
+          "index": 9
+        },
+        {
+          "ruleId": "pl.gram.k-adj-agreement",
+          "index": 9
+        },
+        {
+          "ruleId": "pl.gram.number",
+          "index": 9
+        },
+        {
+          "ruleId": "pl.gram.n-cardinal-1-4",
+          "index": 9
+        }
+      ],
+      "responses": [
+        {
+          "ruleId": "pl.gram.gender",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.gender",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.k-adj-agreement",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.k-adj-agreement",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.number",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.number",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.n-cardinal-1-4",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.n-cardinal-1-4",
+          "index": 1
+        }
+      ]
+    },
+    "1003": {
+      "gaps": [
+        {
+          "ruleId": "pl.gram.v-byc",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.v-byc",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.v-byc",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.v-byc",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.v-byc",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.v-byc",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.v-byc",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.v-byc",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.v-byc",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.v-byc",
+          "index": 9
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 9
+        }
+      ],
+      "responses": [
+        {
+          "ruleId": "pl.gram.v-byc",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.v-byc",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 1
+        }
+      ]
+    },
+    "1004": {
+      "gaps": [
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.c-instr-verbs",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.c-instr-verbs",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.c-instr-verbs",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.c-instr-verbs",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.c-instr-verbs",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.c-instr-verbs",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.c-instr-verbs",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.c-instr-verbs",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 9
+        },
+        {
+          "ruleId": "pl.gram.c-instr-verbs",
+          "index": 9
+        },
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 9
+        }
+      ],
+      "responses": [
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.c-instr-verbs",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 1
+        }
+      ]
+    },
+    "1005": {
+      "gaps": [
+        {
+          "ruleId": "pl.gram.v-present-2",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.v-present-irregular",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.v-reflexive",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.v-present-2",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.v-present-irregular",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.v-reflexive",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.v-present-2",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.v-present-irregular",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.v-reflexive",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.v-present-2",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.v-present-irregular",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.v-reflexive",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.v-present-2",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.v-present-irregular",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.v-reflexive",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.v-present-2",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.v-present-irregular",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.v-reflexive",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.v-present-2",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.v-present-irregular",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.v-reflexive",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.v-present-2",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.v-present-irregular",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.v-reflexive",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.v-present-2",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.v-present-irregular",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.v-reflexive",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.v-present-2",
+          "index": 9
+        },
+        {
+          "ruleId": "pl.gram.v-present-irregular",
+          "index": 9
+        },
+        {
+          "ruleId": "pl.gram.v-reflexive",
+          "index": 9
+        }
+      ],
+      "responses": [
+        {
+          "ruleId": "pl.gram.v-present-2",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.v-present-2",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.v-present-irregular",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.v-present-irregular",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.v-reflexive",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.v-reflexive",
+          "index": 1
+        }
+      ]
+    },
+    "1006": {
+      "gaps": [
+        {
+          "ruleId": "pl.gram.v-present-2",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.v-present-irregular",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.v-reflexive",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.v-present-2",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.v-present-irregular",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.v-reflexive",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.v-present-2",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.v-present-irregular",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.v-reflexive",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.v-present-2",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.v-present-irregular",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.v-reflexive",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.v-present-2",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.v-present-irregular",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.v-reflexive",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.v-present-2",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.v-present-irregular",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.v-reflexive",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.v-present-2",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.v-present-irregular",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.v-reflexive",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.v-present-2",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.v-present-irregular",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.v-reflexive",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.v-present-2",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.v-present-irregular",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.v-reflexive",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.v-present-2",
+          "index": 9
+        },
+        {
+          "ruleId": "pl.gram.v-present-irregular",
+          "index": 9
+        },
+        {
+          "ruleId": "pl.gram.v-reflexive",
+          "index": 9
+        }
+      ],
+      "responses": [
+        {
+          "ruleId": "pl.gram.v-present-2",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.v-present-2",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.v-present-irregular",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.v-present-irregular",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.v-reflexive",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.v-reflexive",
+          "index": 1
+        }
+      ]
+    },
+    "1007": {
+      "gaps": [
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.animacy",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.k-adj-agreement",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.animacy",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.k-adj-agreement",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.animacy",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.k-adj-agreement",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.animacy",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.k-adj-agreement",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.animacy",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.k-adj-agreement",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.animacy",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.k-adj-agreement",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.animacy",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.k-adj-agreement",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.animacy",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.k-adj-agreement",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.animacy",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.k-adj-agreement",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 9
+        },
+        {
+          "ruleId": "pl.gram.animacy",
+          "index": 9
+        },
+        {
+          "ruleId": "pl.gram.k-adj-agreement",
+          "index": 9
+        }
+      ],
+      "responses": [
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.animacy",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.animacy",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.k-adj-agreement",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.k-adj-agreement",
+          "index": 1
+        }
+      ]
+    },
+    "1008": {
+      "gaps": [
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.p-demonstrative",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.p-possessive",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.p-interrogative",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.p-demonstrative",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.p-possessive",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.p-interrogative",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.p-demonstrative",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.p-possessive",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.p-interrogative",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.p-demonstrative",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.p-possessive",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.p-interrogative",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.p-demonstrative",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.p-possessive",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.p-interrogative",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.p-demonstrative",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.p-possessive",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.p-interrogative",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.p-demonstrative",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.p-possessive",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.p-interrogative",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.p-demonstrative",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.p-possessive",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.p-interrogative",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.p-demonstrative",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.p-possessive",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.p-interrogative",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 9
+        },
+        {
+          "ruleId": "pl.gram.p-demonstrative",
+          "index": 9
+        },
+        {
+          "ruleId": "pl.gram.p-possessive",
+          "index": 9
+        },
+        {
+          "ruleId": "pl.gram.p-interrogative",
+          "index": 9
+        }
+      ],
+      "responses": [
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.p-demonstrative",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.p-demonstrative",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.p-possessive",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.p-possessive",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.p-interrogative",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.p-interrogative",
+          "index": 1
+        }
+      ]
+    },
+    "1009": {
+      "gaps": [
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.c-acc-prepositions",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.c-acc-prepositions",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.c-acc-prepositions",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.c-acc-prepositions",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.c-acc-prepositions",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.c-acc-prepositions",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.c-acc-prepositions",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.c-acc-prepositions",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.c-acc-prepositions",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 9
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 9
+        },
+        {
+          "ruleId": "pl.gram.c-acc-prepositions",
+          "index": 9
+        }
+      ],
+      "responses": [
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.c-acc-prepositions",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.c-acc-prepositions",
+          "index": 1
+        }
+      ]
+    },
+    "1010": {
+      "gaps": [
+        {
+          "ruleId": "pl.gram.v-present-1",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.v-present-irregular",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.p-indefinite-negative",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.v-present-1",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.v-present-irregular",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.p-indefinite-negative",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.v-present-1",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.v-present-irregular",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.p-indefinite-negative",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.v-present-1",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.v-present-irregular",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.p-indefinite-negative",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.v-present-1",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.v-present-irregular",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.p-indefinite-negative",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.v-present-1",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.v-present-irregular",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.p-indefinite-negative",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.v-present-1",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.v-present-irregular",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.p-indefinite-negative",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.v-present-1",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.v-present-irregular",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.p-indefinite-negative",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.v-present-1",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.v-present-irregular",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.p-indefinite-negative",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.v-present-1",
+          "index": 9
+        },
+        {
+          "ruleId": "pl.gram.v-present-irregular",
+          "index": 9
+        },
+        {
+          "ruleId": "pl.gram.p-indefinite-negative",
+          "index": 9
+        }
+      ],
+      "responses": [
+        {
+          "ruleId": "pl.gram.v-present-1",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.v-present-1",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.v-present-irregular",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.v-present-irregular",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.p-indefinite-negative",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.p-indefinite-negative",
+          "index": 1
+        }
+      ]
+    },
+    "1011": {
+      "gaps": [
+        {
+          "ruleId": "pl.gram.v-past-sg",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.v-past-sg",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.v-past-sg",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.v-past-sg",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.v-past-sg",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.v-past-sg",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.v-past-sg",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.v-past-sg",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.v-past-sg",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.v-past-sg",
+          "index": 9
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 9
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 9
+        }
+      ],
+      "responses": [
+        {
+          "ruleId": "pl.gram.v-past-sg",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.v-past-sg",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 1
+        }
+      ]
+    },
+    "1012": {
+      "gaps": [
+        {
+          "ruleId": "pl.gram.v-past-sg",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.v-past-pl",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.masc-personal",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.v-past-sg",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.v-past-pl",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.masc-personal",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.v-past-sg",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.v-past-pl",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.masc-personal",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.v-past-sg",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.v-past-pl",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.masc-personal",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.v-past-sg",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.v-past-pl",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.masc-personal",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.v-past-sg",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.v-past-pl",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.masc-personal",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.v-past-sg",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.v-past-pl",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.masc-personal",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.v-past-sg",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.v-past-pl",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.masc-personal",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.v-past-sg",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.v-past-pl",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.masc-personal",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.v-past-sg",
+          "index": 9
+        },
+        {
+          "ruleId": "pl.gram.v-past-pl",
+          "index": 9
+        },
+        {
+          "ruleId": "pl.gram.masc-personal",
+          "index": 9
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 9
+        }
+      ],
+      "responses": [
+        {
+          "ruleId": "pl.gram.v-past-sg",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.v-past-sg",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.v-past-pl",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.v-past-pl",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.masc-personal",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.masc-personal",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 1
+        }
+      ]
+    },
+    "1013": {
+      "gaps": [
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.v-past-sg",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.v-past-sg",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.v-past-sg",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.v-past-sg",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.v-past-sg",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.v-past-sg",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.v-past-sg",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.v-past-sg",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.v-past-sg",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 9
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 9
+        },
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 9
+        },
+        {
+          "ruleId": "pl.gram.v-past-sg",
+          "index": 9
+        }
+      ],
+      "responses": [
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.v-past-sg",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.v-past-sg",
+          "index": 1
+        }
+      ]
+    },
+    "1014": {
+      "gaps": [
+        {
+          "ruleId": "pl.gram.p-possessive",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.c-nom",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.v-past-sg",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.p-possessive",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.c-nom",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.v-past-sg",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.p-possessive",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.c-nom",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.v-past-sg",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.p-possessive",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.c-nom",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.v-past-sg",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.p-possessive",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.c-nom",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.v-past-sg",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.p-possessive",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.c-nom",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.v-past-sg",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.p-possessive",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.c-nom",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.v-past-sg",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.p-possessive",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.c-nom",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.v-past-sg",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.p-possessive",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.c-nom",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.v-past-sg",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.p-possessive",
+          "index": 9
+        },
+        {
+          "ruleId": "pl.gram.c-nom",
+          "index": 9
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 9
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 9
+        },
+        {
+          "ruleId": "pl.gram.v-past-sg",
+          "index": 9
+        }
+      ],
+      "responses": [
+        {
+          "ruleId": "pl.gram.p-possessive",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.p-possessive",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.c-nom",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.c-nom",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.c-instr",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.v-past-sg",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.v-past-sg",
+          "index": 1
+        }
+      ]
+    },
+    "1015": {
+      "gaps": [
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.c-acc-prepositions",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.k-adj-agreement",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.v-reflexive",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.number",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.c-acc-prepositions",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.k-adj-agreement",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.v-reflexive",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.number",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.c-acc-prepositions",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.k-adj-agreement",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.v-reflexive",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.number",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.c-acc-prepositions",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.k-adj-agreement",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.v-reflexive",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.number",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.c-acc-prepositions",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.k-adj-agreement",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.v-reflexive",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.number",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.c-acc-prepositions",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.k-adj-agreement",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.v-reflexive",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.number",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.c-acc-prepositions",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.k-adj-agreement",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.v-reflexive",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.number",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.c-acc-prepositions",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.k-adj-agreement",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.v-reflexive",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.number",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.c-acc-prepositions",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.k-adj-agreement",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.v-reflexive",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.number",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 9
+        },
+        {
+          "ruleId": "pl.gram.c-acc-prepositions",
+          "index": 9
+        },
+        {
+          "ruleId": "pl.gram.k-adj-agreement",
+          "index": 9
+        },
+        {
+          "ruleId": "pl.gram.v-reflexive",
+          "index": 9
+        },
+        {
+          "ruleId": "pl.gram.number",
+          "index": 9
+        }
+      ],
+      "responses": [
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.c-acc-prepositions",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.c-acc-prepositions",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.k-adj-agreement",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.k-adj-agreement",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.v-reflexive",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.v-reflexive",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.number",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.number",
+          "index": 1
+        }
+      ]
+    },
+    "1016": {
+      "gaps": [
+        {
+          "ruleId": "pl.gram.n-ordinal",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.n-date-time",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.n-ordinal",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.n-date-time",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.n-ordinal",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.n-date-time",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.n-ordinal",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.n-date-time",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.n-ordinal",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.n-date-time",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.n-ordinal",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.n-date-time",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.n-ordinal",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.n-date-time",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.n-ordinal",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.n-date-time",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.n-ordinal",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.n-date-time",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.n-ordinal",
+          "index": 9
+        },
+        {
+          "ruleId": "pl.gram.n-date-time",
+          "index": 9
+        }
+      ],
+      "responses": [
+        {
+          "ruleId": "pl.gram.n-ordinal",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.n-ordinal",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.n-date-time",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.n-date-time",
+          "index": 1
+        }
+      ]
+    },
+    "1017": {
+      "gaps": [
+        {
+          "ruleId": "pl.gram.n-date-time",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.n-ordinal",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.n-date-time",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.n-ordinal",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.n-date-time",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.n-ordinal",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.n-date-time",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.n-ordinal",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.n-date-time",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.n-ordinal",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.n-date-time",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.n-ordinal",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.n-date-time",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.n-ordinal",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.n-date-time",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.n-ordinal",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.n-date-time",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.n-ordinal",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.n-date-time",
+          "index": 9
+        },
+        {
+          "ruleId": "pl.gram.n-ordinal",
+          "index": 9
+        }
+      ],
+      "responses": [
+        {
+          "ruleId": "pl.gram.n-date-time",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.n-date-time",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.n-ordinal",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.n-ordinal",
+          "index": 1
+        }
+      ]
+    },
+    "1018": {
+      "gaps": [
+        {
+          "ruleId": "pl.gram.c-gen-negation",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.c-gen",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.c-gen-negation",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.c-gen",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.c-gen-negation",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.c-gen",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.c-gen-negation",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.c-gen-negation",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.c-gen",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.c-gen-negation",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.c-gen",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.c-gen-negation",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.c-gen",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.c-gen-negation",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.c-gen",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.c-gen-negation",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.c-gen",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.c-gen-negation",
+          "index": 9
+        },
+        {
+          "ruleId": "pl.gram.c-gen",
+          "index": 9
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 9
+        }
+      ],
+      "responses": [
+        {
+          "ruleId": "pl.gram.c-gen-negation",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.c-gen-negation",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.c-gen",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.c-gen",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 1
+        }
+      ]
+    },
+    "1019": {
+      "gaps": [
+        {
+          "ruleId": "pl.gram.c-gen",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.c-gen-negation",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.v-government",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.n-date-time",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.c-gen",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.c-gen-negation",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.v-government",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.n-date-time",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.c-gen",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.c-gen-negation",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.v-government",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.n-date-time",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.c-gen-negation",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.v-government",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.n-date-time",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.c-gen",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.c-gen-negation",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.v-government",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.n-date-time",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.c-gen",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.c-gen-negation",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.v-government",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.n-date-time",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.c-gen",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.c-gen-negation",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.v-government",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.n-date-time",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.c-gen",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.c-gen-negation",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.v-government",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.n-date-time",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.c-gen",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.c-gen-negation",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.v-government",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.n-date-time",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.c-gen",
+          "index": 9
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 9
+        },
+        {
+          "ruleId": "pl.gram.c-gen-negation",
+          "index": 9
+        },
+        {
+          "ruleId": "pl.gram.v-government",
+          "index": 9
+        },
+        {
+          "ruleId": "pl.gram.n-date-time",
+          "index": 9
+        }
+      ],
+      "responses": [
+        {
+          "ruleId": "pl.gram.c-gen",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.c-gen",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.c-acc",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.c-gen-negation",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.c-gen-negation",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.v-government",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.v-government",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.n-date-time",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.n-date-time",
+          "index": 1
+        }
+      ]
+    },
+    "1020": {
+      "gaps": [
+        {
+          "ruleId": "pl.gram.c-gen-prepositions",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.c-gen-verbs",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.c-gen-prepositions",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.c-gen-verbs",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.c-gen-prepositions",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.c-gen-verbs",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.c-gen-prepositions",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.c-gen-verbs",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.c-gen-prepositions",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.c-gen-verbs",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.c-gen-prepositions",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.c-gen-verbs",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.c-gen-prepositions",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.c-gen-verbs",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.c-gen-prepositions",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.c-gen-verbs",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.c-gen-prepositions",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.c-gen-verbs",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.c-gen-prepositions",
+          "index": 9
+        },
+        {
+          "ruleId": "pl.gram.c-gen-verbs",
+          "index": 9
+        },
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 9
+        }
+      ],
+      "responses": [
+        {
+          "ruleId": "pl.gram.c-gen-prepositions",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.c-gen-prepositions",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.c-gen-verbs",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.c-gen-verbs",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 1
+        }
+      ]
+    },
+    "1021": {
+      "gaps": [
+        {
+          "ruleId": "pl.gram.c-gen-verbs",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.c-gen-negation",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.v-present-2",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.n-date-time",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.c-gen-verbs",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.c-gen-negation",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.v-present-2",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.n-date-time",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.c-gen-verbs",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.c-gen-negation",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.v-present-2",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.n-date-time",
+          "index": 2
+        },
+        {
+          "ruleId": "pl.gram.c-gen-verbs",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.c-gen-negation",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.v-present-2",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.n-date-time",
+          "index": 3
+        },
+        {
+          "ruleId": "pl.gram.c-gen-verbs",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.c-gen-negation",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.v-present-2",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.n-date-time",
+          "index": 4
+        },
+        {
+          "ruleId": "pl.gram.c-gen-verbs",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.c-gen-negation",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.v-present-2",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.n-date-time",
+          "index": 5
+        },
+        {
+          "ruleId": "pl.gram.c-gen-verbs",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.c-gen-negation",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.v-present-2",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.n-date-time",
+          "index": 6
+        },
+        {
+          "ruleId": "pl.gram.c-gen-verbs",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.c-gen-negation",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.v-present-2",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.n-date-time",
+          "index": 7
+        },
+        {
+          "ruleId": "pl.gram.c-gen-verbs",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.c-gen-negation",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.v-present-2",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.n-date-time",
+          "index": 8
+        },
+        {
+          "ruleId": "pl.gram.c-gen-verbs",
+          "index": 9
+        },
+        {
+          "ruleId": "pl.gram.c-gen-negation",
+          "index": 9
+        },
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 9
+        },
+        {
+          "ruleId": "pl.gram.v-present-2",
+          "index": 9
+        },
+        {
+          "ruleId": "pl.gram.n-date-time",
+          "index": 9
+        }
+      ],
+      "responses": [
+        {
+          "ruleId": "pl.gram.c-gen-verbs",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.c-gen-verbs",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.c-gen-negation",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.c-gen-negation",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.p-personal",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.v-present-2",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.v-present-2",
+          "index": 1
+        },
+        {
+          "ruleId": "pl.gram.n-date-time",
+          "index": 0
+        },
+        {
+          "ruleId": "pl.gram.n-date-time",
+          "index": 1
+        }
+      ]
+    }
   }
 }
