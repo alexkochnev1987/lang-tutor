@@ -434,7 +434,7 @@ export default function LessonPage() {
       setStats(finalStats);
       const saved = await lessonSave.save({
         dayNumber: plan.dayNumber,
-        kind: "day",
+        kind: plan.revisionTopic ? "topic-revision" : "day",
         startedAt: new Date(startedAt.current),
         completedAt: new Date(),
         plannedBudgetMs: plan.estimatedSec * 1000,
@@ -456,7 +456,7 @@ export default function LessonPage() {
     </LessonLayout>;
   }
 
-  const phrase = lessonPhraseFor(plan.dayNumber, appState?.settings.targetLanguage ?? "pl");
+  const phrase = plan.revisionTopic ? undefined : lessonPhraseFor(plan.dayNumber, appState?.settings.targetLanguage ?? "pl");
   const phrasePractice = phrase
     ? <LessonPhrasePractice key={plan.dayNumber} day={plan.dayNumber} phrase={phrase} />
     : undefined;
@@ -481,7 +481,7 @@ export default function LessonPage() {
                 {pct >= 70 ? "✓" : "↻"}
               </span>
               <h1 className="text-xl font-semibold">
-                День {plan.dayNumber} пройден
+                {plan.revisionTopic ? "Тема A2+ пройдена" : `День ${plan.dayNumber} пройден`}
               </h1>
               {stats.total > 0 && (
                 <p className="text-sm text-muted">

@@ -49,7 +49,7 @@ export default function ReviewPage() {
     }).then(result => { if (active) setReviewData(result) }).catch(() => { if (active) setError(true) })
     return () => { active = false }
   }, [reload, state?.user.id])
-  const completed = new Set((state?.sessions ?? []).filter(s => s.kind === 'day' && s.completedAt).map(s => s.dayNumber))
+  const completed = new Set((state?.sessions ?? []).filter(s => (s.kind === 'day' || s.kind === 'topic-revision') && s.completedAt).map(s => s.dayNumber))
   const rows = assignmentReviewRows(reviewData?.summaries ?? [], state?.exerciseResults ?? [], completed, reviewData?.archive)
   const reading = catalog && state ? readingBacklog(catalog,state.exerciseResults,completed) : null
   const latest = latestReviewResults([...(reviewData?.archive ?? []), ...(state?.exerciseResults ?? [])])

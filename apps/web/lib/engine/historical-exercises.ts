@@ -1,5 +1,6 @@
 import { check, type Exercise } from '@polski/engine'
 import { loadGrammarSentences, loadMorphology, loadCollocations } from '@/lib/content/curriculum'
+import { restoreRevisionExercise } from './revision-exercises'
 import { contextualizeLegacy } from './contextual-exercises'
 import { collocationDrills, sentenceDrillVariants, sentenceWriteDrills } from './exercises'
 import { sourceExerciseId, type ReviewArchiveRow } from './assignment-progress'
@@ -11,8 +12,8 @@ export async function restoreHistoricalExercise(id: string, row: ReviewArchiveRo
   const source = sourceExerciseId(id)
   const gap = /^ex\.sgap\.(pl\.gram\..+)\.(\d+)\.(choice|typed)$/.exec(source)
   const write = /^ex\.swrite\.(pl\.gram\..+)\.(\d+)$/.exec(source)
-  let exercise: Exercise | null | undefined
-  if (gap) {
+  let exercise: Exercise | null | undefined = restoreRevisionExercise(source)
+  if (exercise) { /* Exact topic-specific source. */ } else if (gap) {
     const [,ruleId,index,mode] = gap
     const [sentences,morphology] = await Promise.all([loadGrammarSentences(),loadMorphology()])
     const item = sentences[ruleId]?.gaps[Number(index)]

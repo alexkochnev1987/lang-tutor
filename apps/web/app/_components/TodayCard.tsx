@@ -126,7 +126,7 @@ function TodayLessonCard({ plan }: { plan?: TodayPlan }) {
         <Stack gap="none">
           <Row gap="sm" justify="between">
             <span className="text-xs tracking-wide text-muted uppercase">
-              {t('today.day', { day: plan.dayNumber, total: plan.totalDays })}
+              {plan.revisionTopic ? 'Повторение A2+' : t('today.day', { day: plan.dayNumber, total: plan.totalDays })}
             </span>
             <span className="rounded-pill bg-card px-2.5 py-1 text-xs font-medium text-muted">
               {KIND_LABEL[day.kind]}
@@ -134,7 +134,7 @@ function TodayLessonCard({ plan }: { plan?: TodayPlan }) {
           </Row>
           <h2 className="mt-1 text-2xl font-semibold leading-tight tracking-tight sm:text-3xl">{day.topic}</h2>
           <span className="text-sm text-muted">
-            Неделя {day.week} · {day.phaseTitle} · тема «{day.themeRu}»
+            {plan.revisionTopic ? day.themeRu : `Неделя ${day.week} · ${day.phaseTitle} · тема «${day.themeRu}»`}
           </span>
         </Stack>
 

@@ -7,6 +7,7 @@ import { useTranslations } from 'next-intl'
 import { AppIcon } from '@/app/_components/AppIcon'
 import { Button, Card, Row, Stack } from '@polski/ui'
 import { hashString, spelling, type CheckResult } from '@polski/engine'
+import { revisionWordPriority } from '@/lib/content/topic-revision'
 import { buildBrainstormBatch, MIN_BRAINSTORM_WORDS } from '@/lib/engine/brainstorm'
 import { BrainstormPractice } from '@/app/_components/BrainstormPractice'
 import { PronunciationExercise } from '@/app/_components/PronunciationExercise'
@@ -184,7 +185,12 @@ function WordPractice({ initialList, initialFormat }: { initialList?: DailyWordL
     try {
       const fresh = await loadDailyWords()
       setQueue(fresh)
-      const ids = wordsForFormat(fresh, batchList, batchFormat).filter((id) => !picked.length || picked.includes(id))
+      const state = getLoadedState()
+      const topicIds = state ? revisionWordPriority(state.settings, state.sessions, vocabulary) : []
+      const queueIds = wordsForFormat(fresh, batchList, batchFormat)
+      const prioritized = batchList === 'learn' && topicIds.length && !picked.length
+        ? [...new Set([...topicIds, ...queueIds])].filter(id => queueIds.includes(id)) : queueIds
+      const ids = prioritized.filter((id) => !picked.length || picked.includes(id))
       const batch = batchFormat === 'brainstorm' ? buildBrainstormBatch(fresh, vocabulary, ids, batchList, SESSION_SIZE[batchFormat]) : null
       const words = batch ? batch.words : ids.slice(0, SESSION_SIZE[batchFormat]).flatMap((id) => vocabulary.get(id) ?? [])
       if (batch && !words.length) {
