@@ -534,6 +534,7 @@ export default function LessonPage() {
       id={brainstormId}
       words={slot.step.words}
       pool={slot.step.pool}
+      reviewFormats={slot.step.reviewFormats}
       dayNumber={plan.dayNumber}
       canContinue
       checking={false}
@@ -815,7 +816,7 @@ function StageStart({ stage, onNext }: { stage: Stage; onNext: () => void }) {
     (count, step) =>
       count +
       (step.kind === "brainstorm"
-        ? step.words.length * 4
+        ? step.words.reduce((sum, word) => sum + (step.reviewFormats[word.id]?.length ?? 0), 0)
         : step.kind === "exercise"
           ? 1
           : step.kind === "exercise-batch"

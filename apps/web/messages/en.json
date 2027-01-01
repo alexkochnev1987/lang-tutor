@@ -158,6 +158,8 @@
       "noSpeech": "No word was recognized. Try again.",
       "recognitionError": "Could not start recognition. Try again."
     },
+    "spacingPractice": "Extra recall practice",
+    "brainstormMinimum": "Brainstorm needs at least 4 words. Not enough new or due words yet.",
     "brainstorm": "Brainstorm",
     "batchWords": "{count, plural, one {# word} other {# words}}",
     "pronounceWord": "Listen to the word",

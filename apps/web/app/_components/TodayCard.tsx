@@ -27,7 +27,10 @@ const KIND_LABEL: Record<CurriculumDay['kind'], string> = {
 
 function stageSummary(stage: Stage, plan: TodayPlan): string {
   const exercises = stage.steps.filter((s) => s.kind === 'exercise').length
-  if (stage.id === 'brainstorm') return `${plan.newWords.length} новых слов`
+  if (stage.id === 'brainstorm') {
+    const count = stage.steps.reduce((sum, step) => sum + (step.kind === 'brainstorm' ? step.words.length : 0), 0)
+    return `${plan.newWords.length} новых · ${count - plan.newWords.length} на повторение`
+  }
   if (stage.id === 'words') {
     const parts: string[] = []
     if (plan.reviewCount) parts.push(`${plan.reviewCount} на повторение`)

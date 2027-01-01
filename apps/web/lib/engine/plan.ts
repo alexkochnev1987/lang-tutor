@@ -34,6 +34,8 @@ import {
 } from "./exercises";
 import { dailyWordExercise, WORD_FORMATS, wordSkill } from "./daily-words";
 import { buildTodayLesson } from "./session";
+import { buildBrainstormBatch } from "./brainstorm";
+import type { WordFormat } from "./daily-words";
 
 export type { SentenceMode } from "./exercises";
 
@@ -48,7 +50,7 @@ export const STAGE_TITLE: Record<StageId, string> = {
   exam: "Экзаменационное задание",
 };
 export type Step =
-  | { kind: "brainstorm"; words: Lexeme[]; pool: Lexeme[] }
+  | { kind: "brainstorm"; words: Lexeme[]; pool: Lexeme[]; reviewFormats: Record<string, WordFormat[]> }
   | { kind: "rule-intro"; rule: LocalizedRule }
   | {
       kind: "exercise-batch";
@@ -155,18 +157,15 @@ export async function buildTodayPlan(persistAssignments = false): Promise<TodayP
 
   const reviewIds = new Set(dailyQueue.review);
   const learnIds = new Set(dailyQueue.learn);
-  const reviewSteps = buildReviewSteps(
-    lesson.activities, state.studyItems, vocabulary, practisedPool, reviewIds,
-  );
-  // Use an ordered curriculum backlog instead of selecting fresh words every
-  // render. Consume only entries still eligible in the shared daily queue.
+  // The shared batch fills short new-word groups with due review words.
   const plannedIds = lesson.activities.find((activity) => activity.kind === "new-words")?.refIds ?? [];
   const curriculumIds = curriculum.days.slice(0, dayNumber).flatMap(({ lexemeIds }) => lexemeIds ?? []);
   const candidates = [...new Set([...curriculumIds, ...plannedIds, ...dailyQueue.learn])];
-  const newWords = candidates
-    .filter((id) => learnIds.has(id))
-    .slice(0, Math.max(0, state.settings.newWordsPerDay - (dailyQueue.learnedToday ?? 0)))
-    .flatMap((id) => vocabulary.get(id) ?? []);
+  const batch = buildBrainstormBatch(dailyQueue, vocabulary, candidates, 'learn',
+    Math.max(0, state.settings.newWordsPerDay - (dailyQueue.learnedToday ?? 0)));
+  const newWords = batch.words.filter(word => learnIds.has(word.id));
+  for (const word of batch.words) reviewIds.delete(word.id);
+  const reviewSteps = buildReviewSteps(lesson.activities, state.studyItems, vocabulary, practisedPool, reviewIds);
 
   const drillRuleIds =
     lesson.activities.find((a) => a.kind === "grammar-drill")?.refIds ?? [];
@@ -216,11 +215,11 @@ export async function buildTodayPlan(persistAssignments = false): Promise<TodayP
 
   const stages: Stage[] = [];
 
-  if (newWords.length) {
+  if (batch.words.length) {
     stages.push({
       id: "brainstorm",
-      steps: [{ kind: "brainstorm", words: newWords, pool: practisedPool }],
-      estimatedSec: newWords.length * 80,
+      steps: [{ kind: "brainstorm", words: batch.words, pool: practisedPool, reviewFormats: batch.reviewFormats }],
+      estimatedSec: batch.words.length * 80,
       rule: null,
       missingContent: null,
     });

@@ -7,6 +7,7 @@ import { useTranslations } from 'next-intl'
 import { AppIcon } from '@/app/_components/AppIcon'
 import { Button, Card, Row, Stack } from '@polski/ui'
 import { hashString, spelling, type CheckResult } from '@polski/engine'
+import { buildBrainstormBatch, MIN_BRAINSTORM_WORDS } from '@/lib/engine/brainstorm'
 import { BrainstormPractice } from '@/app/_components/BrainstormPractice'
 import { PronunciationExercise } from '@/app/_components/PronunciationExercise'
 import { ExerciseView } from '@/app/_components/ExerciseView'
@@ -56,7 +57,8 @@ function WordPractice({ initialList, initialFormat }: { initialList?: DailyWordL
   const [queue, setQueue] = useState<DailyWordQueue | null>(getCachedDailyWords)
   const [dayNumber, setDayNumber] = useState(1)
   const [loadError, setLoadError] = useState(false)
-  const [format, setFormat] = useState<WordPracticeFormat>(initialFormat ?? 'brainstorm')
+  const [minimumError, setMinimumError] = useState(false)
+  const [format, setFormat] = useState<WordPracticeFormat>(initialList === 'review' ? initialFormat ?? 'brainstorm' : 'brainstorm')
   const [list, setList] = useState<DailyWordList>(initialList ?? 'learn')
   const [query, setQuery] = useState('')
   const [limit, setLimit] = useState(PAGE_SIZE)
@@ -94,14 +96,15 @@ function WordPractice({ initialList, initialFormat }: { initialList?: DailyWordL
           const saved = JSON.parse(raw) as Omit<Session, 'words' | 'index' | 'list'> & { ids: string[]; list?: DailyWordList }
           if (saved.day !== nextQueue.day || !WORD_PRACTICE_FORMATS.includes(saved.format)) return
           const restoredList = saved.list ?? (saved.ids.some((id) => nextQueue.review.includes(id)) ? 'review' : 'learn')
-          if ((initialList && initialList !== restoredList) || (initialFormat && initialFormat !== saved.format)) return
-          const available = new Set(wordsForFormat(nextQueue, restoredList, saved.format))
+          if (restoredList === 'learn' && saved.format !== 'brainstorm') return
+          if ((initialList && initialList !== restoredList) || (initialList === 'review' && initialFormat && initialFormat !== saved.format)) return
+          const available = new Set(saved.format === 'brainstorm' ? [...nextQueue.learn, ...wordsForFormat(nextQueue, 'review', 'brainstorm')] : wordsForFormat(nextQueue, restoredList, saved.format))
           const remaining = saved.ids.flatMap((id) => available.has(id) ? words.get(id) ?? [] : [])
-          if (remaining.length) {
+          if (remaining.length && (saved.format !== 'brainstorm' || (saved.reviewFormats && saved.ids.filter(id => words.has(id)).length >= MIN_BRAINSTORM_WORDS))) {
             setList(restoredList)
             setFormat(saved.format)
-            setSession({ ...saved, list: restoredList, words: remaining, index: 0,
-              reviewFormats: restoredList === 'review' ? Object.fromEntries(remaining.map(({ id }) => [id, saved.reviewFormats?.[id] ?? reviewFormatsForWord(nextQueue, id)])) : undefined })
+            setSession({ ...saved, list: restoredList, words: saved.format === 'brainstorm' ? saved.ids.flatMap(id => words.get(id) ?? []) : remaining, index: 0,
+              reviewFormats: saved.reviewFormats ?? (restoredList === 'review' ? Object.fromEntries(remaining.map(({ id }) => [id, reviewFormatsForWord(nextQueue, id)])) : undefined) })
           }
         } catch { /* Session storage may be unavailable. */ }
       })
@@ -176,15 +179,21 @@ function WordPractice({ initialList, initialFormat }: { initialList?: DailyWordL
   async function startBatch(batchList: DailyWordList, batchFormat: WordPracticeFormat, picked: string[] = []) {
     if (!vocabulary || initializing) return
     setLoadError(false)
+    setMinimumError(false)
     setStatus('checking')
     try {
       const fresh = await loadDailyWords()
       setQueue(fresh)
       const ids = wordsForFormat(fresh, batchList, batchFormat).filter((id) => !picked.length || picked.includes(id))
-      const words = ids.slice(0, SESSION_SIZE[batchFormat]).flatMap((id) => vocabulary.get(id) ?? [])
+      const batch = batchFormat === 'brainstorm' ? buildBrainstormBatch(fresh, vocabulary, ids, batchList, SESSION_SIZE[batchFormat]) : null
+      const words = batch ? batch.words : ids.slice(0, SESSION_SIZE[batchFormat]).flatMap((id) => vocabulary.get(id) ?? [])
+      if (batch && !words.length) {
+        try { sessionStorage.removeItem(SESSION_KEY) } catch { /* Storage may be unavailable. */ }
+        setMinimumError(true); setSession(null); return
+      }
       if (words.length) {
         setSession({ format: batchFormat, list: batchList, day: fresh.day, id: crypto.randomUUID(), index: 0, words, correct: 0, answered: 0,
-          reviewFormats: batchList === 'review' ? Object.fromEntries(words.map(({ id }) => [id, reviewFormatsForWord(fresh, id)])) : undefined })
+          reviewFormats: batch?.reviewFormats })
         main.current?.scrollTo({ top: 0 })
       }
     } catch {
@@ -301,7 +310,7 @@ function WordPractice({ initialList, initialFormat }: { initialList?: DailyWordL
         <Row wrap gap="xs">
           {(['learn', 'review'] as const).map((kind) => (
             <Button key={kind} variant={list === kind ? 'primary' : 'outline'} aria-pressed={list === kind}
-              onClick={() => { setList(kind); setSelected([]); setLimit(PAGE_SIZE) }}>
+              onClick={() => { setList(kind); if (kind === 'learn') setFormat('brainstorm'); setSelected([]); setLimit(PAGE_SIZE); setMinimumError(false) }}>
               {t(kind)} {queue ? queue[kind].length : loadError ? '—' : (
                 <SkeletonBlock className="h-4 w-6 bg-current/15" />
               )}
@@ -310,7 +319,7 @@ function WordPractice({ initialList, initialFormat }: { initialList?: DailyWordL
         </Row>
         <fieldset className="grid grid-cols-2 gap-2">
           <legend className="mb-2 text-sm font-medium">{t('choose')}</legend>
-          {WORD_PRACTICE_FORMATS.map((mode) => (
+          {(list === 'learn' ? ['brainstorm'] as const : WORD_PRACTICE_FORMATS).map((mode) => (
             <label key={mode} className={`flex min-h-12 cursor-pointer items-start gap-2 rounded-card border px-3 py-2 focus-within:ring-2 focus-within:ring-primary ${mode === 'brainstorm' ? 'col-span-2' : ''} ${format === mode ? 'border-primary bg-primary/5' : 'border-line bg-card hover:bg-soft'}`}>
               <input type="radio" name="word-format" className="mt-1 shrink-0 accent-primary" checked={format === mode}
                 aria-label={t(mode)} aria-describedby={`word-format-${mode}`}
@@ -326,6 +335,7 @@ function WordPractice({ initialList, initialFormat }: { initialList?: DailyWordL
           ))}
         </fieldset>
         {loadError && <Button variant="outline" onClick={load}>{t('reload')}</Button>}
+        {minimumError && <p role="status">{t('brainstormMinimum')}</p>}
         {!queue || (queue[list].length > 0 && !vocabulary) ? (
           !loadError && <WordSelectionSkeleton label={loading(queue ? 'vocabulary' : 'wordCounts')} />
         ) : !wordsForFormat(queue, list, format).length ? <p role="status">{t('empty')}</p> : (
